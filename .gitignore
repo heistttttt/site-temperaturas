@@ -1,0 +1,5 @@
+node_modules/
+.server.lock
+temperaturas.json
+.env
+.DS_Store

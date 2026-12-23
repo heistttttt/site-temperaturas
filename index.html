@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasil Temperaturas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <span class="logo-icon">🌡️</span>
+        <span>Brasil <strong>Temperaturas</strong></span>
+    </div>
+
+    <div class="status">
+        <span class="status-dot"></span>
+        Monitoramento em tempo real
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-label">🇧🇷 MONITORAMENTO NACIONAL</div>
+
+        <h1>Temperaturas do <span>Brasil</span></h1>
+
+        <p>Acompanhe as maiores temperaturas, menores temperaturas e maiores sensações térmicas do país.</p>
+
+        <div class="update-info">
+            <span class="live-dot"></span>
+            <span id="lastUpdate">Buscando temperaturas...</span>
+        </div>
+
+        <div class="search-container">
+            <input
+                type="search"
+                id="citySearch"
+                placeholder="🔍 Pesquisar cidade ou estado..."
+                autocomplete="off"
+                aria-label="Pesquisar cidade"
+            >
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </section>
+
+    <section class="summary">
+
+        <div class="summary-card hot-card">
+            <div class="summary-icon">🔥</div>
+            <div>
+                <p>Maior temperatura</p>
+                <h2 id="maxTemp">--°C</h2>
+                <span id="maxCity">Carregando...</span>
+            </div>
+        </div>
+
+        <div class="summary-card feels-card">
+            <div class="summary-icon">🥵</div>
+            <div>
+                <p>Maior sensação</p>
+                <h2 id="maxFeels">--°C</h2>
+                <span id="maxFeelsCity">Carregando...</span>
+            </div>
+        </div>
+
+        <div class="summary-card cold-card">
+            <div class="summary-icon">❄️</div>
+            <div>
+                <p>Menor temperatura</p>
+                <h2 id="minTemp">--°C</h2>
+                <span id="minCity">Carregando...</span>
+            </div>
+        </div>
+
+        <div class="summary-card total-card">
+            <div class="summary-icon">📍</div>
+            <div>
+                <p>Cidades monitoradas</p>
+                <h2 id="totalCities">0</h2>
+                <span>Com dados disponíveis</span>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="rankings">
+
+        <!-- CIDADES MAIS QUENTES -->
+        <div class="ranking-card">
+            <div class="ranking-header">
+                <div class="ranking-title">
+                    <span class="ranking-icon hot-icon">🔥</span>
+                    <div>
+                        <h2>Mais quentes</h2>
+                        <p>Maiores temperaturas</p>
+                    </div>
+                </div>
+
+                <select id="hotLimit" class="ranking-select hot-badge" aria-label="Quantidade de cidades mais quentes">
+                    <option value="10">TOP 10</option>
+                    <option value="20" selected>TOP 20</option>
+                    <option value="30">TOP 30</option>
+                    <option value="50">TOP 50</option>
+                </select>
+            </div>
+
+            <div id="hotList" class="city-list">
+                <div class="loading">Carregando temperaturas...</div>
+            </div>
+        </div>
+
+        <!-- MAIOR SENSAÇÃO TÉRMICA -->
+        <div class="ranking-card">
+            <div class="ranking-header">
+                <div class="ranking-title">
+                    <span class="ranking-icon feels-icon">🥵</span>
+                    <div>
+                        <h2>Maior sensação</h2>
+                        <p>Calor + umidade</p>
+                    </div>
+                </div>
+
+                <select id="feelsLimit" class="ranking-select feels-badge" aria-label="Quantidade de cidades com maior sensação térmica">
+                    <option value="10">TOP 10</option>
+                    <option value="20" selected>TOP 20</option>
+                    <option value="30">TOP 30</option>
+                    <option value="50">TOP 50</option>
+                </select>
+            </div>
+
+            <div id="feelsList" class="city-list">
+                <div class="loading">Carregando sensações...</div>
+            </div>
+        </div>
+
+        <!-- CIDADES MAIS FRIAS -->
+        <div class="ranking-card">
+            <div class="ranking-header">
+                <div class="ranking-title">
+                    <span class="ranking-icon cold-icon">❄️</span>
+                    <div>
+                        <h2>Mais frias</h2>
+                        <p>Menores temperaturas</p>
+                    </div>
+                </div>
+
+                <select id="coldLimit" class="ranking-select cold-badge" aria-label="Quantidade de cidades mais frias">
+                    <option value="10">TOP 10</option>
+                    <option value="20" selected>TOP 20</option>
+                    <option value="30">TOP 30</option>
+                    <option value="50">TOP 50</option>
+                </select>
+            </div>
+
+            <div id="coldList" class="city-list">
+                <div class="loading">Carregando temperaturas...</div>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="disclaimer">
+        <strong>ℹ️ Sobre os dados</strong>
+        <p>
+            As temperaturas, umidade e vento são fornecidos pelo MET Norway e podem ser
+            estimativas de modelos meteorológicos. A sensação térmica é calculada a partir
+            de temperatura, umidade relativa (Heat Index) e vento (Wind Chill).
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <div class="logo">
+        🌡️ Brasil <strong>Temperaturas</strong>
+    </div>
+    <p>Dados meteorológicos: MET Norway</p>
+    <p>Atualização automática via GitHub Actions</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
