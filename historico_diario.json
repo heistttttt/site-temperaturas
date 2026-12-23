@@ -2,64 +2,64 @@
   "2026-12-23": {
     "quentes": [
       {
-        "cidade": "Vitória Brasil",
-        "uf": "São Paulo",
-        "valor": 39.6,
-        "hora": "12:05"
+        "cidade": "Olho d'Água",
+        "uf": "Paraíba",
+        "valor": 40.4,
+        "hora": "13:53"
       },
       {
         "cidade": "Pontes Gestal",
         "uf": "São Paulo",
-        "valor": 39.5,
-        "hora": "12:05"
+        "valor": 40.3,
+        "hora": "13:53"
       },
       {
-        "cidade": "Santo Amaro da Imperatriz",
-        "uf": "Santa Catarina",
-        "valor": 39.5,
-        "hora": "12:05"
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 40.3,
+        "hora": "13:53"
       },
       {
-        "cidade": "Santana da Ponte Pensa",
+        "cidade": "Vitória Brasil",
         "uf": "São Paulo",
-        "valor": 39.3,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Dolcinópolis",
-        "uf": "São Paulo",
-        "valor": 39.2,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Olho d'Água",
-        "uf": "Paraíba",
-        "valor": 39.2,
-        "hora": "12:05"
+        "valor": 40.2,
+        "hora": "13:53"
       },
       {
         "cidade": "Orindiúva",
         "uf": "São Paulo",
-        "valor": 39.2,
-        "hora": "12:05"
+        "valor": 40.1,
+        "hora": "13:53"
       },
       {
-        "cidade": "Urânia",
+        "cidade": "Américo de Campos",
         "uf": "São Paulo",
-        "valor": 39.2,
-        "hora": "12:05"
+        "valor": 40.1,
+        "hora": "13:53"
       },
       {
-        "cidade": "Jales",
-        "uf": "São Paulo",
-        "valor": 39,
-        "hora": "12:05"
+        "cidade": "Aroeiras do Itaim",
+        "uf": "Piauí",
+        "valor": 40.1,
+        "hora": "13:53"
       },
       {
-        "cidade": "Marinópolis",
-        "uf": "São Paulo",
-        "valor": 38.9,
-        "hora": "12:05"
+        "cidade": "São Francisco do Piauí",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "13:53"
+      },
+      {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "13:53"
+      },
+      {
+        "cidade": "Pedra Branca",
+        "uf": "Paraíba",
+        "valor": 39.8,
+        "hora": "13:53"
       }
     ],
     "frias": [
@@ -106,6 +106,12 @@
         "hora": "12:05"
       },
       {
+        "cidade": "Senador Amaral",
+        "uf": "Minas Gerais",
+        "valor": 23.7,
+        "hora": "13:53"
+      },
+      {
         "cidade": "Mormaço",
         "uf": "Rio Grande do Sul",
         "valor": 23.9,
@@ -116,15 +122,15 @@
         "uf": "Rio Grande do Sul",
         "valor": 24,
         "hora": "12:05"
-      },
-      {
-        "cidade": "Espumoso",
-        "uf": "Rio Grande do Sul",
-        "valor": 24.1,
-        "hora": "12:05"
       }
     ],
     "sensacao": [
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 54.7,
+        "hora": "13:53"
+      },
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
@@ -138,12 +144,6 @@
         "hora": "12:05"
       },
       {
-        "cidade": "Guarujá",
-        "uf": "São Paulo",
-        "valor": 52.9,
-        "hora": "12:05"
-      },
-      {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
         "valor": 50.8,
@@ -152,8 +152,20 @@
       {
         "cidade": "Morretes",
         "uf": "Paraná",
-        "valor": 50,
-        "hora": "12:05"
+        "valor": 50.1,
+        "hora": "13:53"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 48.9,
+        "hora": "13:53"
+      },
+      {
+        "cidade": "Guaraqueçaba",
+        "uf": "Paraná",
+        "valor": 48.9,
+        "hora": "13:53"
       },
       {
         "cidade": "Barra Velha",
@@ -171,18 +183,6 @@
         "cidade": "Paranaguá",
         "uf": "Paraná",
         "valor": 47.1,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Massaranduba",
-        "uf": "Santa Catarina",
-        "valor": 46.8,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Pomerode",
-        "uf": "Santa Catarina",
-        "valor": 46.2,
         "hora": "12:05"
       }
     ]
