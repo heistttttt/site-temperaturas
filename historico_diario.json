@@ -56,72 +56,72 @@
         "hora": "13:53"
       },
       {
-        "cidade": "Pedra Branca",
-        "uf": "Paraíba",
-        "valor": 39.8,
-        "hora": "13:53"
+        "cidade": "Arraial",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "16:55"
       }
     ],
     "frias": [
       {
-        "cidade": "Soledade",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.3,
-        "hora": "12:05"
+        "cidade": "Calmon",
+        "uf": "Santa Catarina",
+        "valor": 22,
+        "hora": "16:55"
       },
       {
-        "cidade": "Fontoura Xavier",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.4,
-        "hora": "12:05"
+        "cidade": "Fraiburgo",
+        "uf": "Santa Catarina",
+        "valor": 22.1,
+        "hora": "16:55"
       },
       {
-        "cidade": "Ibirubá",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.6,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Lagoa dos Três Cantos",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.7,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Selbach",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.7,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Sério",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.7,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Tapera",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.7,
-        "hora": "12:05"
-      },
-      {
-        "cidade": "Senador Amaral",
+        "cidade": "Santa Rita de Ibitipoca",
         "uf": "Minas Gerais",
-        "valor": 23.7,
-        "hora": "13:53"
+        "valor": 22.3,
+        "hora": "16:55"
       },
       {
-        "cidade": "Mormaço",
-        "uf": "Rio Grande do Sul",
-        "valor": 23.9,
-        "hora": "12:05"
+        "cidade": "Santana do Garambéu",
+        "uf": "Minas Gerais",
+        "valor": 22.3,
+        "hora": "16:55"
       },
       {
-        "cidade": "Quinze de Novembro",
-        "uf": "Rio Grande do Sul",
-        "valor": 24,
-        "hora": "12:05"
+        "cidade": "Carmo de Minas",
+        "uf": "Minas Gerais",
+        "valor": 22.5,
+        "hora": "16:55"
+      },
+      {
+        "cidade": "Maria da Fé",
+        "uf": "Minas Gerais",
+        "valor": 22.5,
+        "hora": "16:55"
+      },
+      {
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 22.5,
+        "hora": "16:55"
+      },
+      {
+        "cidade": "São Pedro da União",
+        "uf": "Minas Gerais",
+        "valor": 22.5,
+        "hora": "16:55"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 22.6,
+        "hora": "16:55"
+      },
+      {
+        "cidade": "Bom Sucesso de Itararé",
+        "uf": "São Paulo",
+        "valor": 22.7,
+        "hora": "16:55"
       }
     ],
     "sensacao": [
