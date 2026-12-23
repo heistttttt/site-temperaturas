@@ -220,10 +220,95 @@ async function main() {
     };
 
     fs.writeFileSync(ARQUIVO_DADOS, JSON.stringify(saida), "utf8");
+    atualizarHistoricoDiario(saida.temperaturas);
 
     console.log(
         `Concluído! Total salvo: ${saida.temperaturas.length} | Atualizadas: ${atualizadas} | Cache: ${reaproveitadas} | Falhas: ${falhas}`
     );
+}
+
+    const HISTORICO_PATH = path.join(__dirname, 'historico_diario.json');
+
+function obterDataHoraBrasilia() {
+  const agora = new Date();
+  const data = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Sao_Paulo',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(agora);
+
+  const hora = new Intl.DateTimeFormat('pt-BR', {
+    timeZone: 'America/Sao_Paulo',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).format(agora);
+
+  return { data, hora };
+}
+
+function atualizarRankingCategoria(listaAtual, novosItens, modo = 'max', limite = 10) {
+  const mapa = new Map();
+
+  for (const item of [...listaAtual, ...novosItens]) {
+    if (typeof item.valor !== 'number' || Number.isNaN(item.valor)) continue;
+    const chave = `${item.cidade}|${item.uf}`;
+    const existente = mapa.get(chave);
+
+    if (!existente) {
+      mapa.set(chave, item);
+    } else if (modo === 'max' && item.valor > existente.valor) {
+      mapa.set(chave, item);
+    } else if (modo === 'min' && item.valor < existente.valor) {
+      mapa.set(chave, item);
+    }
+  }
+
+  return Array.from(mapa.values())
+    .sort((a, b) => (modo === 'max' ? b.valor - a.valor : a.valor - b.valor))
+    .slice(0, limite);
+}
+
+function atualizarHistoricoDiario(registros) {
+  let historico = {};
+  if (fs.existsSync(HISTORICO_PATH)) {
+    try {
+      historico = JSON.parse(fs.readFileSync(HISTORICO_PATH, 'utf8'));
+    } catch {
+      historico = {};
+    }
+  }
+
+  const { data, hora } = obterDataHoraBrasilia();
+  const dia = historico[data] || { quentes: [], frias: [], sensacao: [] };
+
+  const listaTemp = [];
+  const listaSensacao = [];
+
+  for (const r of registros) {
+    // Ajuste os nomes dos campos conforme o seu temperaturas.json
+    const cidade = r.cidade || r.nome;
+    const uf = r.uf || r.estado;
+    const temp = r.temperatura ?? r.temp;
+    const sens = r.sensacao ?? r.sensacaoTermica ?? temp;
+
+    if (typeof temp === 'number') {
+      listaTemp.push({ cidade, uf, valor: temp, hora });
+    }
+    if (typeof sens === 'number') {
+      listaSensacao.push({ cidade, uf, valor: sens, hora });
+    }
+  }
+
+  historico[data] = {
+    quentes: atualizarRankingCategoria(dia.quentes, listaTemp, 'max', 10),
+    frias: atualizarRankingCategoria(dia.frias, listaTemp, 'min', 10),
+    sensacao: atualizarRankingCategoria(dia.sensacao, listaSensacao, 'max', 10),
+  };
+
+  fs.writeFileSync(HISTORICO_PATH, JSON.stringify(historico, null, 2), 'utf8');
+  console.log(`Histórico diário atualizado para ${data}`);
 }
 
 main().catch((erro) => {

@@ -164,6 +164,70 @@
 
     </section>
 
+    <!-- RANKING DIÁRIO (HISTÓRICO POR DATA) -->
+    <section class="daily-section" style="margin-top: 2.5rem;">
+        <div class="ranking-header" style="margin-bottom: 1rem;">
+            <div class="ranking-title">
+                <span class="ranking-icon">📅</span>
+                <div>
+                    <h2>Ranking diário (TOP 10)</h2>
+                    <p>Extremos registrados ao longo do dia</p>
+                </div>
+            </div>
+
+            <select id="historyDate" class="ranking-select" aria-label="Selecionar data do histórico">
+                <option value="">Carregando datas...</option>
+            </select>
+        </div>
+
+        <div class="rankings">
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="ranking-title">
+                        <span class="ranking-icon hot-icon">🔥</span>
+                        <div>
+                            <h2>Mais quentes do dia</h2>
+                            <p>Recorde de máxima</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="dailyHotList" class="city-list">
+                    <div class="loading">Aguardando histórico diário...</div>
+                </div>
+            </div>
+
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="ranking-title">
+                        <span class="ranking-icon feels-icon">🥵</span>
+                        <div>
+                            <h2>Maior sensação do dia</h2>
+                            <p>Recorde de calor + umidade</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="dailyFeelsList" class="city-list">
+                    <div class="loading">Aguardando histórico diário...</div>
+                </div>
+            </div>
+
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="ranking-title">
+                        <span class="ranking-icon cold-icon">❄️</span>
+                        <div>
+                            <h2>Mais frias do dia</h2>
+                            <p>Recorde de mínima</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="dailyColdList" class="city-list">
+                    <div class="loading">Aguardando histórico diário...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <div class="disclaimer">
         <strong>ℹ️ Sobre os dados</strong>
         <p>

@@ -1,4 +1,5 @@
 let cidadesMonitoradas = [];
+let historicoDiario = {};
 
 let limiteQuentes = 20;
 let limiteSensacao = 20;
@@ -22,8 +23,6 @@ async function carregarTemperaturas() {
         }
 
         const dados = await resposta.json();
-
-        // O arquivo JSON armazena as cidades dentro de "temperaturas".
         const cidades = dados.temperaturas;
 
         if (!Array.isArray(cidades)) {
@@ -174,6 +173,104 @@ function formatarTemperatura(temperatura) {
 
 
 // ============================================================
+// RANKING DIÁRIO (HISTORICO_DIARIO.JSON)
+// ============================================================
+
+function formatarDataBR(isoDate) {
+    const partes = String(isoDate).split("-");
+    if (partes.length !== 3) return isoDate;
+    return `${partes[2]}/${partes[1]}/${partes[0]}`;
+}
+
+async function carregarHistoricoDiario() {
+    const selectData = document.getElementById("historyDate");
+    if (!selectData) return;
+
+    try {
+        const resposta = await fetch(`./historico_diario.json?t=${Date.now()}`);
+        if (!resposta.ok) {
+            throw new Error("Histórico ainda não disponível");
+        }
+
+        const dados = await resposta.json();
+        const datas = Object.keys(dados || {}).sort().reverse();
+
+        if (datas.length === 0) {
+            throw new Error("Nenhuma data registrada");
+        }
+
+        historicoDiario = dados;
+        const selecionadaAnterior = selectData.value;
+
+        selectData.innerHTML = datas
+            .map((data) => `<option value="${data}">${formatarDataBR(data)}</option>`)
+            .join("");
+
+        selectData.value = datas.includes(selecionadaAnterior)
+            ? selecionadaAnterior
+            : datas[0];
+
+        renderizarRankingDiario(selectData.value);
+    } catch {
+        selectData.innerHTML = '<option value="">Sem datas ainda</option>';
+        const aviso = '<div class="loading">O histórico diário será exibido após a próxima atualização.</div>';
+        const dailyHot = document.getElementById("dailyHotList");
+        const dailyFeels = document.getElementById("dailyFeelsList");
+        const dailyCold = document.getElementById("dailyColdList");
+        if (dailyHot) dailyHot.innerHTML = aviso;
+        if (dailyFeels) dailyFeels.innerHTML = aviso;
+        if (dailyCold) dailyCold.innerHTML = aviso;
+    }
+}
+
+function mostrarRankingDiario(elementoId, lista, classeCor) {
+    const container = document.getElementById(elementoId);
+    if (!container) return;
+
+    if (!Array.isArray(lista) || lista.length === 0) {
+        container.innerHTML = '<div class="loading">Sem registros para esta data.</div>';
+        return;
+    }
+
+    container.innerHTML = lista
+        .map((item, indice) => {
+            const horaTexto = item.hora ? ` • ${item.hora}` : "";
+            return `
+        <div class="city-row">
+            <div class="position">
+                ${indice + 1}
+            </div>
+
+            <div class="city-info">
+                <div class="city-name">
+                    ${item.cidade}
+                </div>
+
+                <div class="city-state">
+                    ${item.uf}${horaTexto}
+                </div>
+            </div>
+
+            <div class="city-temp ${classeCor}">
+                ${formatarTemperatura(item.valor)}
+            </div>
+        </div>
+    `;
+        })
+        .join("");
+}
+
+function renderizarRankingDiario(data) {
+    const dia = historicoDiario[data];
+    if (!dia) return;
+
+    mostrarRankingDiario("dailyHotList", dia.quentes, "hot-temp");
+    mostrarRankingDiario("dailyFeelsList", dia.sensacao, "feels-temp");
+    mostrarRankingDiario("dailyColdList", dia.frias, "cold-temp");
+}
+
+
+// ============================================================
 // PESQUISA
 // ============================================================
 
@@ -237,7 +334,7 @@ function atualizarPesquisa() {
 
 
 // ============================================================
-// SELETORES DE LIMITE
+// SELETORES DE LIMITE E DATA
 // ============================================================
 
 document.getElementById("hotLimit")?.addEventListener("change", function () {
@@ -255,6 +352,10 @@ document.getElementById("coldLimit")?.addEventListener("change", function () {
     atualizarRankings();
 });
 
+document.getElementById("historyDate")?.addEventListener("change", function () {
+    renderizarRankingDiario(this.value);
+});
+
 
 // ============================================================
 // PESQUISA
@@ -268,4 +369,8 @@ document.getElementById("citySearch")?.addEventListener("input", atualizarPesqui
 // ============================================================
 
 carregarTemperaturas();
-setInterval(carregarTemperaturas, 5 * 60 * 1000);
+carregarHistoricoDiario();
+setInterval(() => {
+    carregarTemperaturas();
+    carregarHistoricoDiario();
+}, 5 * 60 * 1000);
