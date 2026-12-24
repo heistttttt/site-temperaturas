@@ -344,6 +344,18 @@
         "hora": "17:36"
       },
       {
+        "cidade": "Antônio Carlos",
+        "uf": "Santa Catarina",
+        "valor": 49.5,
+        "hora": "18:40"
+      },
+      {
+        "cidade": "Eldorado",
+        "uf": "São Paulo",
+        "valor": 49.4,
+        "hora": "18:40"
+      },
+      {
         "cidade": "Morretes",
         "uf": "Paraná",
         "valor": 49,
@@ -360,18 +372,6 @@
         "uf": "Santa Catarina",
         "valor": 48.5,
         "hora": "16:37"
-      },
-      {
-        "cidade": "Barra Velha",
-        "uf": "Santa Catarina",
-        "valor": 48.3,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Navegantes",
-        "uf": "Santa Catarina",
-        "valor": 48.3,
-        "hora": "12:42"
       }
     ]
   }
