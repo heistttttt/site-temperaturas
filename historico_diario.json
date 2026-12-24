@@ -186,5 +186,193 @@
         "hora": "12:05"
       }
     ]
+  },
+  "2026-12-24": {
+    "quentes": [
+      {
+        "cidade": "Campinas do Piauí",
+        "uf": "Piauí",
+        "valor": 30.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Conceição do Canindé",
+        "uf": "Piauí",
+        "valor": 30.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Paes Landim",
+        "uf": "Piauí",
+        "valor": 30.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 30.3,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Santo Inácio do Piauí",
+        "uf": "Piauí",
+        "valor": 30.3,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 30.1,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 30,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Itainópolis",
+        "uf": "Piauí",
+        "valor": 29.9,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "João Costa",
+        "uf": "Piauí",
+        "valor": 29.7,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Aroeiras do Itaim",
+        "uf": "Piauí",
+        "valor": 29.7,
+        "hora": "04:44"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 15.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Mucugê",
+        "uf": "Bahia",
+        "valor": 15.9,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Barra da Estiva",
+        "uf": "Bahia",
+        "valor": 16.4,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 16.4,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 16.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Divisa Alegre",
+        "uf": "Minas Gerais",
+        "valor": 16.7,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Jeceaba",
+        "uf": "Minas Gerais",
+        "valor": 16.7,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Setubinha",
+        "uf": "Minas Gerais",
+        "valor": 16.7,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Bonito",
+        "uf": "Bahia",
+        "valor": 16.8,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Caraí",
+        "uf": "Minas Gerais",
+        "valor": 16.9,
+        "hora": "04:44"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 32.8,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Porto Murtinho",
+        "uf": "Mato Grosso do Sul",
+        "valor": 32.7,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "São Luís",
+        "uf": "Maranhão",
+        "valor": 32.6,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Salinópolis",
+        "uf": "Pará",
+        "valor": 32.5,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Paço do Lumiar",
+        "uf": "Maranhão",
+        "valor": 32.4,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Raposa",
+        "uf": "Maranhão",
+        "valor": 32.4,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "São José de Ribamar",
+        "uf": "Maranhão",
+        "valor": 32.4,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Paulino Neves",
+        "uf": "Maranhão",
+        "valor": 32.2,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 32.2,
+        "hora": "04:44"
+      },
+      {
+        "cidade": "Santa Maria",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.1,
+        "hora": "04:44"
+      }
+    ]
   }
 }
