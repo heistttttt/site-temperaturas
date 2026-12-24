@@ -226,6 +226,12 @@
         "hora": "13:38"
       },
       {
+        "cidade": "Pedra Branca",
+        "uf": "Paraíba",
+        "valor": 40.1,
+        "hora": "14:37"
+      },
+      {
         "cidade": "Santo Inácio do Piauí",
         "uf": "Piauí",
         "valor": 40,
@@ -238,16 +244,10 @@
         "hora": "13:38"
       },
       {
-        "cidade": "Ibotirama",
-        "uf": "Bahia",
-        "valor": 39.9,
-        "hora": "13:38"
-      },
-      {
-        "cidade": "Pedra Branca",
-        "uf": "Paraíba",
-        "valor": 39.9,
-        "hora": "13:38"
+        "cidade": "Domingos Mourão",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "14:37"
       }
     ],
     "frias": [
@@ -316,8 +316,8 @@
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 55.5,
-        "hora": "13:38"
+        "valor": 56.5,
+        "hora": "14:37"
       },
       {
         "cidade": "Cabo Frio",
