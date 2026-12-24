@@ -190,64 +190,64 @@
   "2026-12-24": {
     "quentes": [
       {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 40.3,
+        "hora": "12:42"
+      },
+      {
         "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 39.4,
-        "hora": "11:30"
+        "valor": 40.2,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "São José do Divino",
+        "uf": "Piauí",
+        "valor": 40.1,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Santo Inácio do Piauí",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Piracuruca",
+        "uf": "Piauí",
+        "valor": 39.9,
+        "hora": "12:42"
       },
       {
         "cidade": "Wall Ferraz",
         "uf": "Piauí",
-        "valor": 39,
-        "hora": "11:30"
+        "valor": 39.8,
+        "hora": "12:42"
       },
       {
-        "cidade": "Vera Mendes",
+        "cidade": "Olho d'Água",
+        "uf": "Paraíba",
+        "valor": 39.8,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Santa Cruz dos Milagres",
         "uf": "Piauí",
-        "valor": 38.9,
-        "hora": "11:30"
+        "valor": 39.7,
+        "hora": "12:42"
       },
       {
-        "cidade": "Vitória Brasil",
-        "uf": "São Paulo",
-        "valor": 38.9,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Isaías Coelho",
+        "cidade": "Picos",
         "uf": "Piauí",
-        "valor": 38.1,
-        "hora": "11:30"
+        "valor": 39.5,
+        "hora": "12:42"
       },
       {
-        "cidade": "Macedônia",
-        "uf": "São Paulo",
-        "valor": 38,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Santo Amaro da Imperatriz",
-        "uf": "Santa Catarina",
-        "valor": 38,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Floresta do Piauí",
+        "cidade": "Sussuapara",
         "uf": "Piauí",
-        "valor": 37.9,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Padre Marcos",
-        "uf": "Piauí",
-        "valor": 37.9,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Presidente Kennedy",
-        "uf": "Espírito Santo",
-        "valor": 37.9,
-        "hora": "11:30"
+        "valor": 39.4,
+        "hora": "12:42"
       }
     ],
     "frias": [
@@ -316,14 +316,20 @@
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 53.3,
-        "hora": "11:30"
+        "valor": 54.1,
+        "hora": "12:42"
       },
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
+        "valor": 52.9,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Macau",
+        "uf": "Rio Grande do Norte",
         "valor": 51.4,
-        "hora": "11:30"
+        "hora": "12:42"
       },
       {
         "cidade": "Morretes",
@@ -332,46 +338,40 @@
         "hora": "11:30"
       },
       {
-        "cidade": "Massaranduba",
-        "uf": "Santa Catarina",
-        "valor": 47.7,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Angra dos Reis",
-        "uf": "Rio de Janeiro",
-        "valor": 47.6,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Gravatal",
-        "uf": "Santa Catarina",
-        "valor": 47.3,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Balneário Piçarras",
-        "uf": "Santa Catarina",
-        "valor": 47.3,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "Biguaçu",
-        "uf": "Santa Catarina",
-        "valor": 46.9,
-        "hora": "11:30"
-      },
-      {
-        "cidade": "São José",
-        "uf": "Santa Catarina",
-        "valor": 46.9,
-        "hora": "11:30"
+        "cidade": "Cajueiro da Praia",
+        "uf": "Piauí",
+        "valor": 48.6,
+        "hora": "12:42"
       },
       {
         "cidade": "Barra Velha",
         "uf": "Santa Catarina",
-        "valor": 46.8,
-        "hora": "11:30"
+        "valor": 48.3,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Navegantes",
+        "uf": "Santa Catarina",
+        "valor": 48.3,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "São João do Itaperiú",
+        "uf": "Santa Catarina",
+        "valor": 48.3,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Blumenau",
+        "uf": "Santa Catarina",
+        "valor": 47.9,
+        "hora": "12:42"
+      },
+      {
+        "cidade": "Jijoca de Jericoacoara",
+        "uf": "Ceará",
+        "valor": 47.9,
+        "hora": "12:42"
       }
     ]
   }
