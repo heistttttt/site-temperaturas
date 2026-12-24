@@ -190,64 +190,64 @@
   "2026-12-24": {
     "quentes": [
       {
-        "cidade": "Campinas do Piauí",
-        "uf": "Piauí",
-        "valor": 30.6,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Conceição do Canindé",
-        "uf": "Piauí",
-        "valor": 30.6,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Paes Landim",
-        "uf": "Piauí",
-        "valor": 30.6,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 30.3,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Santo Inácio do Piauí",
-        "uf": "Piauí",
-        "valor": 30.3,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Santa Cruz do Piauí",
-        "uf": "Piauí",
-        "valor": 30.1,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 30,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "Itainópolis",
-        "uf": "Piauí",
-        "valor": 29.9,
-        "hora": "04:44"
-      },
-      {
-        "cidade": "João Costa",
-        "uf": "Piauí",
-        "valor": 29.7,
-        "hora": "04:44"
-      },
-      {
         "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 29.7,
-        "hora": "04:44"
+        "valor": 39.4,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 39,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Vera Mendes",
+        "uf": "Piauí",
+        "valor": 38.9,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Vitória Brasil",
+        "uf": "São Paulo",
+        "valor": 38.9,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Isaías Coelho",
+        "uf": "Piauí",
+        "valor": 38.1,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Macedônia",
+        "uf": "São Paulo",
+        "valor": 38,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Santo Amaro da Imperatriz",
+        "uf": "Santa Catarina",
+        "valor": 38,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Floresta do Piauí",
+        "uf": "Piauí",
+        "valor": 37.9,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Padre Marcos",
+        "uf": "Piauí",
+        "valor": 37.9,
+        "hora": "11:30"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 37.9,
+        "hora": "11:30"
       }
     ],
     "frias": [
@@ -314,64 +314,64 @@
     ],
     "sensacao": [
       {
-        "cidade": "São Sebastião",
+        "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 32.8,
-        "hora": "04:44"
+        "valor": 53.3,
+        "hora": "11:30"
       },
       {
-        "cidade": "Porto Murtinho",
-        "uf": "Mato Grosso do Sul",
-        "valor": 32.7,
-        "hora": "04:44"
+        "cidade": "Cabo Frio",
+        "uf": "Rio de Janeiro",
+        "valor": 51.4,
+        "hora": "11:30"
       },
       {
-        "cidade": "São Luís",
-        "uf": "Maranhão",
-        "valor": 32.6,
-        "hora": "04:44"
+        "cidade": "Morretes",
+        "uf": "Paraná",
+        "valor": 49,
+        "hora": "11:30"
       },
       {
-        "cidade": "Salinópolis",
-        "uf": "Pará",
-        "valor": 32.5,
-        "hora": "04:44"
+        "cidade": "Massaranduba",
+        "uf": "Santa Catarina",
+        "valor": 47.7,
+        "hora": "11:30"
       },
       {
-        "cidade": "Paço do Lumiar",
-        "uf": "Maranhão",
-        "valor": 32.4,
-        "hora": "04:44"
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 47.6,
+        "hora": "11:30"
       },
       {
-        "cidade": "Raposa",
-        "uf": "Maranhão",
-        "valor": 32.4,
-        "hora": "04:44"
+        "cidade": "Gravatal",
+        "uf": "Santa Catarina",
+        "valor": 47.3,
+        "hora": "11:30"
       },
       {
-        "cidade": "São José de Ribamar",
-        "uf": "Maranhão",
-        "valor": 32.4,
-        "hora": "04:44"
+        "cidade": "Balneário Piçarras",
+        "uf": "Santa Catarina",
+        "valor": 47.3,
+        "hora": "11:30"
       },
       {
-        "cidade": "Paulino Neves",
-        "uf": "Maranhão",
-        "valor": 32.2,
-        "hora": "04:44"
+        "cidade": "Biguaçu",
+        "uf": "Santa Catarina",
+        "valor": 46.9,
+        "hora": "11:30"
       },
       {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 32.2,
-        "hora": "04:44"
+        "cidade": "São José",
+        "uf": "Santa Catarina",
+        "valor": 46.9,
+        "hora": "11:30"
       },
       {
-        "cidade": "Santa Maria",
-        "uf": "Rio Grande do Sul",
-        "valor": 32.1,
-        "hora": "04:44"
+        "cidade": "Barra Velha",
+        "uf": "Santa Catarina",
+        "valor": 46.8,
+        "hora": "11:30"
       }
     ]
   }
