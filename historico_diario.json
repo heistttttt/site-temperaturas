@@ -332,6 +332,18 @@
         "hora": "12:42"
       },
       {
+        "cidade": "Cananéia",
+        "uf": "São Paulo",
+        "valor": 50.1,
+        "hora": "16:37"
+      },
+      {
+        "cidade": "Pomerode",
+        "uf": "Santa Catarina",
+        "valor": 49.2,
+        "hora": "16:37"
+      },
+      {
         "cidade": "Morretes",
         "uf": "Paraná",
         "valor": 49,
@@ -344,6 +356,12 @@
         "hora": "12:42"
       },
       {
+        "cidade": "Santo Amaro da Imperatriz",
+        "uf": "Santa Catarina",
+        "valor": 48.5,
+        "hora": "16:37"
+      },
+      {
         "cidade": "Barra Velha",
         "uf": "Santa Catarina",
         "valor": 48.3,
@@ -353,24 +371,6 @@
         "cidade": "Navegantes",
         "uf": "Santa Catarina",
         "valor": 48.3,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "São João do Itaperiú",
-        "uf": "Santa Catarina",
-        "valor": 48.3,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Itajaí",
-        "uf": "Santa Catarina",
-        "valor": 48.3,
-        "hora": "13:38"
-      },
-      {
-        "cidade": "Blumenau",
-        "uf": "Santa Catarina",
-        "valor": 47.9,
         "hora": "12:42"
       }
     ]
