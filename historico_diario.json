@@ -190,6 +190,18 @@
   "2026-12-24": {
     "quentes": [
       {
+        "cidade": "São José do Divino",
+        "uf": "Piauí",
+        "valor": 40.5,
+        "hora": "13:38"
+      },
+      {
+        "cidade": "Piracuruca",
+        "uf": "Piauí",
+        "valor": 40.5,
+        "hora": "13:38"
+      },
+      {
         "cidade": "Santa Cruz do Piauí",
         "uf": "Piauí",
         "valor": 40.3,
@@ -202,10 +214,16 @@
         "hora": "12:42"
       },
       {
-        "cidade": "São José do Divino",
+        "cidade": "Floresta do Piauí",
         "uf": "Piauí",
-        "valor": 40.1,
-        "hora": "12:42"
+        "valor": 40.2,
+        "hora": "13:38"
+      },
+      {
+        "cidade": "Itainópolis",
+        "uf": "Piauí",
+        "valor": 40.2,
+        "hora": "13:38"
       },
       {
         "cidade": "Santo Inácio do Piauí",
@@ -214,40 +232,22 @@
         "hora": "12:42"
       },
       {
-        "cidade": "Piracuruca",
+        "cidade": "Novo Santo Antônio",
         "uf": "Piauí",
+        "valor": 40,
+        "hora": "13:38"
+      },
+      {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
         "valor": 39.9,
-        "hora": "12:42"
+        "hora": "13:38"
       },
       {
-        "cidade": "Wall Ferraz",
-        "uf": "Piauí",
-        "valor": 39.8,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Olho d'Água",
+        "cidade": "Pedra Branca",
         "uf": "Paraíba",
-        "valor": 39.8,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Santa Cruz dos Milagres",
-        "uf": "Piauí",
-        "valor": 39.7,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Picos",
-        "uf": "Piauí",
-        "valor": 39.5,
-        "hora": "12:42"
-      },
-      {
-        "cidade": "Sussuapara",
-        "uf": "Piauí",
-        "valor": 39.4,
-        "hora": "12:42"
+        "valor": 39.9,
+        "hora": "13:38"
       }
     ],
     "frias": [
@@ -316,8 +316,8 @@
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 54.1,
-        "hora": "12:42"
+        "valor": 55.5,
+        "hora": "13:38"
       },
       {
         "cidade": "Cabo Frio",
@@ -362,14 +362,14 @@
         "hora": "12:42"
       },
       {
-        "cidade": "Blumenau",
+        "cidade": "Itajaí",
         "uf": "Santa Catarina",
-        "valor": 47.9,
-        "hora": "12:42"
+        "valor": 48.3,
+        "hora": "13:38"
       },
       {
-        "cidade": "Jijoca de Jericoacoara",
-        "uf": "Ceará",
+        "cidade": "Blumenau",
+        "uf": "Santa Catarina",
         "valor": 47.9,
         "hora": "12:42"
       }
