@@ -64,64 +64,64 @@
     ],
     "frias": [
       {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 18,
+        "hora": "21:46"
+      },
+      {
         "cidade": "Calmon",
         "uf": "Santa Catarina",
-        "valor": 22,
-        "hora": "16:55"
-      },
-      {
-        "cidade": "Fraiburgo",
-        "uf": "Santa Catarina",
-        "valor": 22.1,
-        "hora": "16:55"
-      },
-      {
-        "cidade": "Santa Rita de Ibitipoca",
-        "uf": "Minas Gerais",
-        "valor": 22.3,
-        "hora": "16:55"
-      },
-      {
-        "cidade": "Santana do Garambéu",
-        "uf": "Minas Gerais",
-        "valor": 22.3,
-        "hora": "16:55"
-      },
-      {
-        "cidade": "Carmo de Minas",
-        "uf": "Minas Gerais",
-        "valor": 22.5,
-        "hora": "16:55"
-      },
-      {
-        "cidade": "Maria da Fé",
-        "uf": "Minas Gerais",
-        "valor": 22.5,
-        "hora": "16:55"
+        "valor": 19,
+        "hora": "21:46"
       },
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 22.5,
-        "hora": "16:55"
+        "valor": 19,
+        "hora": "21:46"
       },
       {
-        "cidade": "São Pedro da União",
+        "cidade": "Planalto",
+        "uf": "Bahia",
+        "valor": 19,
+        "hora": "21:46"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 19.1,
+        "hora": "21:46"
+      },
+      {
+        "cidade": "Lebon Régis",
+        "uf": "Santa Catarina",
+        "valor": 19.6,
+        "hora": "21:46"
+      },
+      {
+        "cidade": "Marmelópolis",
         "uf": "Minas Gerais",
-        "valor": 22.5,
-        "hora": "16:55"
+        "valor": 19.6,
+        "hora": "21:46"
       },
       {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 22.6,
-        "hora": "16:55"
+        "cidade": "Painel",
+        "uf": "Santa Catarina",
+        "valor": 19.7,
+        "hora": "21:46"
       },
       {
-        "cidade": "Bom Sucesso de Itararé",
-        "uf": "São Paulo",
-        "valor": 22.7,
-        "hora": "16:55"
+        "cidade": "Senador Amaral",
+        "uf": "Minas Gerais",
+        "valor": 19.7,
+        "hora": "21:46"
+      },
+      {
+        "cidade": "São Cristovão do Sul",
+        "uf": "Santa Catarina",
+        "valor": 19.8,
+        "hora": "21:46"
       }
     ],
     "sensacao": [
