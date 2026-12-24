@@ -326,6 +326,12 @@
         "hora": "12:42"
       },
       {
+        "cidade": "Pomerode",
+        "uf": "Santa Catarina",
+        "valor": 51.7,
+        "hora": "17:36"
+      },
+      {
         "cidade": "Macau",
         "uf": "Rio Grande do Norte",
         "valor": 51.4,
@@ -334,14 +340,8 @@
       {
         "cidade": "Cananéia",
         "uf": "São Paulo",
-        "valor": 50.1,
-        "hora": "16:37"
-      },
-      {
-        "cidade": "Pomerode",
-        "uf": "Santa Catarina",
-        "valor": 49.2,
-        "hora": "16:37"
+        "valor": 50.5,
+        "hora": "17:36"
       },
       {
         "cidade": "Morretes",
