@@ -374,5 +374,193 @@
         "hora": "16:37"
       }
     ]
+  },
+  "2026-12-25": {
+    "quentes": [
+      {
+        "cidade": "Cuiabá",
+        "uf": "Mato Grosso",
+        "valor": 31.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 31.1,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 31.1,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Várzea Grande",
+        "uf": "Mato Grosso",
+        "valor": 31,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Mauriti",
+        "uf": "Ceará",
+        "valor": 30.8,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
+        "valor": 30.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Marinópolis",
+        "uf": "São Paulo",
+        "valor": 30.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Palmeira d'Oeste",
+        "uf": "São Paulo",
+        "valor": 30.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Boa Ventura",
+        "uf": "Paraíba",
+        "valor": 30.6,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Garuva",
+        "uf": "Santa Catarina",
+        "valor": 30.6,
+        "hora": "00:37"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 17.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Rio Vermelho",
+        "uf": "Minas Gerais",
+        "valor": 18.6,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santa Maria de Jetibá",
+        "uf": "Espírito Santo",
+        "valor": 18.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Barra da Estiva",
+        "uf": "Bahia",
+        "valor": 19,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Poção",
+        "uf": "Pernambuco",
+        "valor": 19,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santo Antônio do Pinhal",
+        "uf": "São Paulo",
+        "valor": 19.1,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Planalto",
+        "uf": "Bahia",
+        "valor": 19.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Barra do Choça",
+        "uf": "Bahia",
+        "valor": 19.3,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santa Teresa",
+        "uf": "Espírito Santo",
+        "valor": 19.3,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Gramado",
+        "uf": "Rio Grande do Sul",
+        "valor": 19.4,
+        "hora": "00:37"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Garuva",
+        "uf": "Santa Catarina",
+        "valor": 40.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Panorama",
+        "uf": "São Paulo",
+        "valor": 36.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Foz do Iguaçu",
+        "uf": "Paraná",
+        "valor": 35.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Ilha Solteira",
+        "uf": "São Paulo",
+        "valor": 35.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 35.5,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Matinhos",
+        "uf": "Paraná",
+        "valor": 35.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Paranaguá",
+        "uf": "Paraná",
+        "valor": 35.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Parintins",
+        "uf": "Amazonas",
+        "valor": 35.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Ilha Comprida",
+        "uf": "São Paulo",
+        "valor": 35.1,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Barreirinha",
+        "uf": "Amazonas",
+        "valor": 35,
+        "hora": "00:37"
+      }
+    ]
   }
 }
