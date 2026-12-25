@@ -384,58 +384,58 @@
         "hora": "06:45"
       },
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 32.1,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "São João de Meriti",
+        "uf": "Rio de Janeiro",
+        "valor": 32,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 32,
+        "hora": "07:36"
+      },
+      {
         "cidade": "Cuiabá",
         "uf": "Mato Grosso",
         "valor": 31.7,
         "hora": "00:37"
       },
       {
-        "cidade": "Barra",
-        "uf": "Bahia",
-        "valor": 31.1,
-        "hora": "00:37"
+        "cidade": "Rio Bonito",
+        "uf": "Rio de Janeiro",
+        "valor": 31.6,
+        "hora": "07:36"
       },
       {
-        "cidade": "Rubinéia",
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 31.5,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 31.4,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Queimados",
+        "uf": "Rio de Janeiro",
+        "valor": 31.4,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Santana da Ponte Pensa",
         "uf": "São Paulo",
-        "valor": 31.1,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Várzea Grande",
-        "uf": "Mato Grosso",
-        "valor": 31,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Mauriti",
-        "uf": "Ceará",
-        "valor": 30.8,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Ibotirama",
-        "uf": "Bahia",
-        "valor": 30.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Marinópolis",
-        "uf": "São Paulo",
-        "valor": 30.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Palmeira d'Oeste",
-        "uf": "São Paulo",
-        "valor": 30.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Boa Ventura",
-        "uf": "Paraíba",
-        "valor": 30.6,
-        "hora": "00:37"
+        "valor": 31.4,
+        "hora": "07:36"
       }
     ],
     "frias": [
@@ -510,8 +510,20 @@
       {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
-        "valor": 38.4,
-        "hora": "06:45"
+        "valor": 39.2,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Guapimirim",
+        "uf": "Rio de Janeiro",
+        "valor": 38.5,
+        "hora": "07:36"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 38.3,
+        "hora": "07:36"
       },
       {
         "cidade": "Mangaratiba",
@@ -520,46 +532,34 @@
         "hora": "06:45"
       },
       {
-        "cidade": "Panorama",
-        "uf": "São Paulo",
-        "valor": 36.4,
-        "hora": "00:37"
-      },
-      {
         "cidade": "Tanguá",
         "uf": "Rio de Janeiro",
-        "valor": 36.2,
-        "hora": "06:45"
+        "valor": 37.9,
+        "hora": "07:36"
       },
       {
-        "cidade": "Foz do Iguaçu",
-        "uf": "Paraná",
-        "valor": 35.9,
-        "hora": "00:37"
+        "cidade": "Rio Bonito",
+        "uf": "Rio de Janeiro",
+        "valor": 37.9,
+        "hora": "07:36"
       },
       {
-        "cidade": "Ilha Solteira",
+        "cidade": "Bertioga",
         "uf": "São Paulo",
-        "valor": 35.9,
-        "hora": "00:37"
+        "valor": 37.8,
+        "hora": "07:36"
       },
       {
-        "cidade": "Guarujá",
+        "cidade": "São Sebastião",
         "uf": "São Paulo",
-        "valor": 35.5,
-        "hora": "00:37"
+        "valor": 37.6,
+        "hora": "07:36"
       },
       {
-        "cidade": "Matinhos",
-        "uf": "Paraná",
-        "valor": 35.2,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Paranaguá",
-        "uf": "Paraná",
-        "valor": 35.2,
-        "hora": "00:37"
+        "cidade": "São Gonçalo",
+        "uf": "Rio de Janeiro",
+        "valor": 37.4,
+        "hora": "07:36"
       }
     ]
   }
