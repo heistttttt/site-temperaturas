@@ -378,6 +378,12 @@
   "2026-12-25": {
     "quentes": [
       {
+        "cidade": "Paraty",
+        "uf": "Rio de Janeiro",
+        "valor": 32.1,
+        "hora": "06:45"
+      },
+      {
         "cidade": "Cuiabá",
         "uf": "Mato Grosso",
         "valor": 31.7,
@@ -428,12 +434,6 @@
       {
         "cidade": "Boa Ventura",
         "uf": "Paraíba",
-        "valor": 30.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Garuva",
-        "uf": "Santa Catarina",
         "valor": 30.6,
         "hora": "00:37"
       }
@@ -508,10 +508,28 @@
         "hora": "00:37"
       },
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 38.4,
+        "hora": "06:45"
+      },
+      {
+        "cidade": "Mangaratiba",
+        "uf": "Rio de Janeiro",
+        "valor": 37.9,
+        "hora": "06:45"
+      },
+      {
         "cidade": "Panorama",
         "uf": "São Paulo",
         "valor": 36.4,
         "hora": "00:37"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 36.2,
+        "hora": "06:45"
       },
       {
         "cidade": "Foz do Iguaçu",
@@ -541,24 +559,6 @@
         "cidade": "Paranaguá",
         "uf": "Paraná",
         "valor": 35.2,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Parintins",
-        "uf": "Amazonas",
-        "valor": 35.2,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Ilha Comprida",
-        "uf": "São Paulo",
-        "valor": 35.1,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Barreirinha",
-        "uf": "Amazonas",
-        "valor": 35,
         "hora": "00:37"
       }
     ]
