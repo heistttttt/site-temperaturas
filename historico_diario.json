@@ -520,6 +520,12 @@
         "hora": "16:37"
       },
       {
+        "cidade": "Barra do Quaraí",
+        "uf": "Rio Grande do Sul",
+        "valor": 49.1,
+        "hora": "18:37"
+      },
+      {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
         "valor": 48.6,
@@ -530,12 +536,6 @@
         "uf": "São Paulo",
         "valor": 48.5,
         "hora": "16:37"
-      },
-      {
-        "cidade": "Barra do Quaraí",
-        "uf": "Rio Grande do Sul",
-        "valor": 48.1,
-        "hora": "17:39"
       },
       {
         "cidade": "Itariri",
