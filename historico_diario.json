@@ -378,6 +378,24 @@
   "2026-12-25": {
     "quentes": [
       {
+        "cidade": "Buritinópolis",
+        "uf": "Goiás",
+        "valor": 39.9,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "Olho d'Água",
+        "uf": "Paraíba",
+        "valor": 39.8,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "São José do Divino",
+        "uf": "Piauí",
+        "valor": 39.5,
+        "hora": "13:39"
+      },
+      {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
         "valor": 39.3,
@@ -390,52 +408,34 @@
         "hora": "12:45"
       },
       {
-        "cidade": "Urânia",
-        "uf": "São Paulo",
-        "valor": 39.1,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Buritinópolis",
-        "uf": "Goiás",
-        "valor": 39.1,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "São José do Divino",
-        "uf": "Piauí",
-        "valor": 39,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "Vitória Brasil",
-        "uf": "São Paulo",
-        "valor": 38.9,
-        "hora": "11:36"
-      },
-      {
         "cidade": "Novo Santo Antônio",
         "uf": "Piauí",
-        "valor": 38.8,
-        "hora": "12:45"
+        "valor": 39.3,
+        "hora": "13:39"
       },
       {
         "cidade": "Belford Roxo",
         "uf": "Rio de Janeiro",
-        "valor": 38.7,
-        "hora": "12:45"
+        "valor": 39.3,
+        "hora": "13:39"
       },
       {
-        "cidade": "Dolcinópolis",
-        "uf": "São Paulo",
-        "valor": 38.7,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "Juazeiro do Piauí",
+        "cidade": "Domingos Mourão",
         "uf": "Piauí",
-        "valor": 38.7,
-        "hora": "12:45"
+        "valor": 39.3,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "São Francisco do Oeste",
+        "uf": "Rio Grande do Norte",
+        "valor": 39.2,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "Urânia",
+        "uf": "São Paulo",
+        "valor": 39.1,
+        "hora": "11:36"
       }
     ],
     "frias": [
@@ -504,20 +504,20 @@
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 50.7,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "Garuva",
-        "uf": "Santa Catarina",
-        "valor": 48.4,
-        "hora": "12:45"
+        "valor": 51.4,
+        "hora": "13:39"
       },
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 47.7,
-        "hora": "12:45"
+        "valor": 49.5,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "Garuva",
+        "uf": "Santa Catarina",
+        "valor": 48.6,
+        "hora": "13:39"
       },
       {
         "cidade": "Angra dos Reis",
@@ -532,34 +532,34 @@
         "hora": "11:36"
       },
       {
-        "cidade": "São Gonçalo",
-        "uf": "Rio de Janeiro",
-        "valor": 45.9,
-        "hora": "12:45"
-      },
-      {
         "cidade": "Rio dos Cedros",
         "uf": "Santa Catarina",
-        "valor": 45.7,
-        "hora": "12:45"
+        "valor": 46.5,
+        "hora": "13:39"
       },
       {
-        "cidade": "Pedro de Toledo",
-        "uf": "São Paulo",
-        "valor": 45.3,
-        "hora": "11:36"
+        "cidade": "Blumenau",
+        "uf": "Santa Catarina",
+        "valor": 46.3,
+        "hora": "13:39"
       },
       {
-        "cidade": "Itariri",
-        "uf": "São Paulo",
-        "valor": 45.3,
-        "hora": "12:45"
+        "cidade": "Pomerode",
+        "uf": "Santa Catarina",
+        "valor": 46.2,
+        "hora": "13:39"
       },
       {
-        "cidade": "Iporanga",
-        "uf": "São Paulo",
-        "valor": 45.1,
-        "hora": "12:45"
+        "cidade": "Ascurra",
+        "uf": "Santa Catarina",
+        "valor": 46.1,
+        "hora": "13:39"
+      },
+      {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 46.1,
+        "hora": "13:39"
       }
     ]
   }
