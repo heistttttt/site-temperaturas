@@ -378,64 +378,64 @@
   "2026-12-25": {
     "quentes": [
       {
+        "cidade": "Vitória Brasil",
+        "uf": "São Paulo",
+        "valor": 38.2,
+        "hora": "10:36"
+      },
+      {
         "cidade": "Presidente Kennedy",
         "uf": "Espírito Santo",
-        "valor": 36.6,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "São João de Meriti",
-        "uf": "Rio de Janeiro",
-        "valor": 36.5,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Santana da Ponte Pensa",
-        "uf": "São Paulo",
-        "valor": 36.2,
-        "hora": "09:36"
+        "valor": 38,
+        "hora": "10:36"
       },
       {
         "cidade": "Urânia",
         "uf": "São Paulo",
-        "valor": 36,
-        "hora": "09:36"
+        "valor": 37.7,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "São João de Meriti",
+        "uf": "Rio de Janeiro",
+        "valor": 37.5,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Santana da Ponte Pensa",
+        "uf": "São Paulo",
+        "valor": 37.3,
+        "hora": "10:36"
       },
       {
         "cidade": "Santa Salete",
         "uf": "São Paulo",
-        "valor": 35.9,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Vitória Brasil",
-        "uf": "São Paulo",
-        "valor": 35.9,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Pontes Gestal",
-        "uf": "São Paulo",
-        "valor": 35.6,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Queimados",
-        "uf": "Rio de Janeiro",
-        "valor": 35.5,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Ribeirão dos Índios",
-        "uf": "São Paulo",
-        "valor": 35.4,
-        "hora": "09:36"
+        "valor": 37.3,
+        "hora": "10:36"
       },
       {
         "cidade": "Seropédica",
         "uf": "Rio de Janeiro",
-        "valor": 35.4,
-        "hora": "09:36"
+        "valor": 37,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 36.9,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Pontes Gestal",
+        "uf": "São Paulo",
+        "valor": 36.6,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Ribeirão dos Índios",
+        "uf": "São Paulo",
+        "valor": 36.6,
+        "hora": "10:36"
       }
     ],
     "frias": [
@@ -504,62 +504,62 @@
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 45.2,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "São Gonçalo",
-        "uf": "Rio de Janeiro",
-        "valor": 43.9,
-        "hora": "09:36"
+        "valor": 47.2,
+        "hora": "10:36"
       },
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 43.4,
-        "hora": "09:36"
+        "valor": 46.5,
+        "hora": "10:36"
       },
       {
-        "cidade": "Santo Amaro da Imperatriz",
-        "uf": "Santa Catarina",
-        "valor": 42.9,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Rio dos Cedros",
-        "uf": "Santa Catarina",
-        "valor": 42.8,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Garuva",
-        "uf": "Santa Catarina",
-        "valor": 42.2,
-        "hora": "09:36"
+        "cidade": "São Gonçalo",
+        "uf": "Rio de Janeiro",
+        "valor": 44.9,
+        "hora": "10:36"
       },
       {
         "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
-        "valor": 42.1,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 41.7,
-        "hora": "09:36"
-      },
-      {
-        "cidade": "Rodeio",
-        "uf": "Santa Catarina",
-        "valor": 41.3,
-        "hora": "09:36"
+        "valor": 43.8,
+        "hora": "10:36"
       },
       {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 41.2,
-        "hora": "09:36"
+        "valor": 43.8,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Rio dos Cedros",
+        "uf": "Santa Catarina",
+        "valor": 43.6,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "São Martinho",
+        "uf": "Santa Catarina",
+        "valor": 43.5,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 43.4,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Garuva",
+        "uf": "Santa Catarina",
+        "valor": 43.3,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Rio Fortuna",
+        "uf": "Santa Catarina",
+        "valor": 43.1,
+        "hora": "10:36"
       }
     ]
   }
