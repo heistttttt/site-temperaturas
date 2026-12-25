@@ -440,34 +440,52 @@
     ],
     "frias": [
       {
+        "cidade": "Materlândia",
+        "uf": "Minas Gerais",
+        "valor": 16.2,
+        "hora": "05:38"
+      },
+      {
         "cidade": "Rio Vermelho",
         "uf": "Minas Gerais",
         "valor": 16.5,
         "hora": "04:37"
       },
       {
-        "cidade": "Materlândia",
-        "uf": "Minas Gerais",
-        "valor": 16.6,
-        "hora": "04:37"
-      },
-      {
         "cidade": "Capelinha",
         "uf": "Minas Gerais",
-        "valor": 16.6,
-        "hora": "04:37"
-      },
-      {
-        "cidade": "Datas",
-        "uf": "Minas Gerais",
-        "valor": 17.3,
-        "hora": "04:37"
+        "valor": 16.5,
+        "hora": "05:38"
       },
       {
         "cidade": "Gouveia",
         "uf": "Minas Gerais",
-        "valor": 17.3,
-        "hora": "04:37"
+        "valor": 16.7,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 16.9,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Aricanduva",
+        "uf": "Minas Gerais",
+        "valor": 17,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Itamarandiba",
+        "uf": "Minas Gerais",
+        "valor": 17,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Conceição do Mato Dentro",
+        "uf": "Minas Gerais",
+        "valor": 17.2,
+        "hora": "05:38"
       },
       {
         "cidade": "Paulistas",
@@ -476,28 +494,10 @@
         "hora": "04:37"
       },
       {
-        "cidade": "Aricanduva",
+        "cidade": "Luisburgo",
         "uf": "Minas Gerais",
-        "valor": 17.4,
-        "hora": "04:37"
-      },
-      {
-        "cidade": "Presidente Kubitschek",
-        "uf": "Minas Gerais",
-        "valor": 17.4,
-        "hora": "04:37"
-      },
-      {
-        "cidade": "Itamarandiba",
-        "uf": "Minas Gerais",
-        "valor": 17.5,
-        "hora": "04:37"
-      },
-      {
-        "cidade": "Virginópolis",
-        "uf": "Minas Gerais",
-        "valor": 17.5,
-        "hora": "04:37"
+        "valor": 17.3,
+        "hora": "05:38"
       }
     ],
     "sensacao": [
