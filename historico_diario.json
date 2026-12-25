@@ -440,6 +440,18 @@
     ],
     "frias": [
       {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 17.7,
+        "hora": "02:39"
+      },
+      {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 17.8,
+        "hora": "02:39"
+      },
+      {
         "cidade": "Campos do Jordão",
         "uf": "São Paulo",
         "valor": 17.9,
@@ -448,55 +460,43 @@
       {
         "cidade": "Rio Vermelho",
         "uf": "Minas Gerais",
-        "valor": 18.2,
-        "hora": "01:36"
+        "valor": 17.9,
+        "hora": "02:39"
       },
       {
         "cidade": "Barra da Estiva",
         "uf": "Bahia",
+        "valor": 18,
+        "hora": "02:39"
+      },
+      {
+        "cidade": "Mucugê",
+        "uf": "Bahia",
+        "valor": 18,
+        "hora": "02:39"
+      },
+      {
+        "cidade": "Setubinha",
+        "uf": "Minas Gerais",
         "valor": 18.3,
-        "hora": "01:36"
+        "hora": "02:39"
+      },
+      {
+        "cidade": "Divisa Alegre",
+        "uf": "Minas Gerais",
+        "valor": 18.3,
+        "hora": "02:39"
+      },
+      {
+        "cidade": "Materlândia",
+        "uf": "Minas Gerais",
+        "valor": 18.4,
+        "hora": "02:39"
       },
       {
         "cidade": "Santa Maria de Jetibá",
         "uf": "Espírito Santo",
         "valor": 18.5,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Ibicoara",
-        "uf": "Bahia",
-        "valor": 18.5,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Piatã",
-        "uf": "Bahia",
-        "valor": 18.5,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Poção",
-        "uf": "Pernambuco",
-        "valor": 18.6,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Setubinha",
-        "uf": "Minas Gerais",
-        "valor": 18.7,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Divisa Alegre",
-        "uf": "Minas Gerais",
-        "valor": 18.9,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Barra do Choça",
-        "uf": "Bahia",
-        "valor": 19,
         "hora": "01:36"
       }
     ],
