@@ -396,6 +396,24 @@
         "hora": "13:39"
       },
       {
+        "cidade": "Domingos Mourão",
+        "uf": "Piauí",
+        "valor": 39.5,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
+        "valor": 39.4,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Jaguaribe",
+        "uf": "Ceará",
+        "valor": 39.4,
+        "hora": "14:38"
+      },
+      {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
         "valor": 39.3,
@@ -418,24 +436,6 @@
         "uf": "Rio de Janeiro",
         "valor": 39.3,
         "hora": "13:39"
-      },
-      {
-        "cidade": "Domingos Mourão",
-        "uf": "Piauí",
-        "valor": 39.3,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "São Francisco do Oeste",
-        "uf": "Rio Grande do Norte",
-        "valor": 39.2,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Urânia",
-        "uf": "São Paulo",
-        "valor": 39.1,
-        "hora": "11:36"
       }
     ],
     "frias": [
@@ -526,10 +526,28 @@
         "hora": "10:36"
       },
       {
+        "cidade": "Blumenau",
+        "uf": "Santa Catarina",
+        "valor": 47.2,
+        "hora": "14:38"
+      },
+      {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
         "valor": 46.8,
         "hora": "11:36"
+      },
+      {
+        "cidade": "Ascurra",
+        "uf": "Santa Catarina",
+        "valor": 46.6,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Registro",
+        "uf": "São Paulo",
+        "valor": 46.6,
+        "hora": "14:38"
       },
       {
         "cidade": "Rio dos Cedros",
@@ -538,28 +556,10 @@
         "hora": "13:39"
       },
       {
-        "cidade": "Blumenau",
+        "cidade": "Gaspar",
         "uf": "Santa Catarina",
-        "valor": 46.3,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Pomerode",
-        "uf": "Santa Catarina",
-        "valor": 46.2,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Ascurra",
-        "uf": "Santa Catarina",
-        "valor": 46.1,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Galinhos",
-        "uf": "Rio Grande do Norte",
-        "valor": 46.1,
-        "hora": "13:39"
+        "valor": 46.4,
+        "hora": "14:38"
       }
     ]
   }
