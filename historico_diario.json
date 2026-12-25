@@ -514,10 +514,34 @@
         "hora": "13:39"
       },
       {
+        "cidade": "Uruguaiana",
+        "uf": "Rio Grande do Sul",
+        "valor": 49.5,
+        "hora": "16:37"
+      },
+      {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
         "valor": 48.6,
         "hora": "13:39"
+      },
+      {
+        "cidade": "Miracatu",
+        "uf": "São Paulo",
+        "valor": 48.5,
+        "hora": "16:37"
+      },
+      {
+        "cidade": "Itariri",
+        "uf": "São Paulo",
+        "valor": 47.7,
+        "hora": "16:37"
+      },
+      {
+        "cidade": "Juquiá",
+        "uf": "São Paulo",
+        "valor": 47.3,
+        "hora": "16:37"
       },
       {
         "cidade": "Angra dos Reis",
@@ -532,34 +556,10 @@
         "hora": "14:38"
       },
       {
-        "cidade": "Rio de Janeiro",
-        "uf": "Rio de Janeiro",
-        "valor": 46.8,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Registro",
-        "uf": "São Paulo",
-        "valor": 46.7,
-        "hora": "15:41"
-      },
-      {
-        "cidade": "Ascurra",
-        "uf": "Santa Catarina",
-        "valor": 46.6,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Rio dos Cedros",
-        "uf": "Santa Catarina",
-        "valor": 46.5,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Indaial",
-        "uf": "Santa Catarina",
-        "valor": 46.5,
-        "hora": "15:41"
+        "cidade": "Itaqui",
+        "uf": "Rio Grande do Sul",
+        "valor": 47,
+        "hora": "16:37"
       }
     ]
   }
