@@ -378,64 +378,64 @@
   "2026-12-25": {
     "quentes": [
       {
-        "cidade": "Paraty",
-        "uf": "Rio de Janeiro",
-        "valor": 32.1,
-        "hora": "06:45"
-      },
-      {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 32.1,
-        "hora": "07:36"
-      },
-      {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
-        "valor": 32,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Tanguá",
-        "uf": "Rio de Janeiro",
-        "valor": 32,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Cuiabá",
-        "uf": "Mato Grosso",
-        "valor": 31.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Rio Bonito",
-        "uf": "Rio de Janeiro",
-        "valor": 31.6,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 31.5,
-        "hora": "07:36"
+        "valor": 34.5,
+        "hora": "08:37"
       },
       {
         "cidade": "Presidente Kennedy",
         "uf": "Espírito Santo",
-        "valor": 31.4,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Queimados",
-        "uf": "Rio de Janeiro",
-        "valor": 31.4,
-        "hora": "07:36"
+        "valor": 34.4,
+        "hora": "08:37"
       },
       {
         "cidade": "Santana da Ponte Pensa",
         "uf": "São Paulo",
-        "valor": 31.4,
-        "hora": "07:36"
+        "valor": 34.2,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Santa Salete",
+        "uf": "São Paulo",
+        "valor": 34,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Urânia",
+        "uf": "São Paulo",
+        "valor": 33.9,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Queimados",
+        "uf": "Rio de Janeiro",
+        "valor": 33.8,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Rio Bonito",
+        "uf": "Rio de Janeiro",
+        "valor": 33.7,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Paranapuã",
+        "uf": "São Paulo",
+        "valor": 33.7,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 33.6,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Vitória Brasil",
+        "uf": "São Paulo",
+        "valor": 33.6,
+        "hora": "08:37"
       }
     ],
     "frias": [
@@ -502,64 +502,64 @@
     ],
     "sensacao": [
       {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 42.4,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "São Gonçalo",
+        "uf": "Rio de Janeiro",
+        "valor": 41.2,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 41.1,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Santo Amaro da Imperatriz",
+        "uf": "Santa Catarina",
+        "valor": 40.9,
+        "hora": "08:37"
+      },
+      {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
         "valor": 40.4,
         "hora": "00:37"
       },
       {
-        "cidade": "Ubatuba",
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 40.1,
+        "hora": "08:37"
+      },
+      {
+        "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 39.2,
-        "hora": "07:36"
+        "valor": 40,
+        "hora": "08:37"
       },
       {
-        "cidade": "Guapimirim",
-        "uf": "Rio de Janeiro",
-        "valor": 38.5,
-        "hora": "07:36"
+        "cidade": "Treviso",
+        "uf": "Santa Catarina",
+        "valor": 40,
+        "hora": "08:37"
       },
       {
-        "cidade": "Angra dos Reis",
-        "uf": "Rio de Janeiro",
-        "valor": 38.3,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Mangaratiba",
-        "uf": "Rio de Janeiro",
-        "valor": 37.9,
-        "hora": "06:45"
-      },
-      {
-        "cidade": "Tanguá",
-        "uf": "Rio de Janeiro",
-        "valor": 37.9,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Rio Bonito",
-        "uf": "Rio de Janeiro",
-        "valor": 37.9,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "Bertioga",
+        "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
-        "valor": 37.8,
-        "hora": "07:36"
+        "valor": 39.5,
+        "hora": "08:37"
       },
       {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "07:36"
-      },
-      {
-        "cidade": "São Gonçalo",
+        "cidade": "Queimados",
         "uf": "Rio de Janeiro",
-        "valor": 37.4,
-        "hora": "07:36"
+        "valor": 39.5,
+        "hora": "08:37"
       }
     ]
   }
