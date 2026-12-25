@@ -532,10 +532,22 @@
         "hora": "16:37"
       },
       {
+        "cidade": "Barra do Quaraí",
+        "uf": "Rio Grande do Sul",
+        "valor": 48.1,
+        "hora": "17:39"
+      },
+      {
         "cidade": "Itariri",
         "uf": "São Paulo",
         "valor": 47.7,
         "hora": "16:37"
+      },
+      {
+        "cidade": "Itaqui",
+        "uf": "Rio Grande do Sul",
+        "valor": 47.4,
+        "hora": "17:39"
       },
       {
         "cidade": "Juquiá",
@@ -548,18 +560,6 @@
         "uf": "Rio de Janeiro",
         "valor": 47.2,
         "hora": "10:36"
-      },
-      {
-        "cidade": "Blumenau",
-        "uf": "Santa Catarina",
-        "valor": 47.2,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Itaqui",
-        "uf": "Rio Grande do Sul",
-        "valor": 47,
-        "hora": "16:37"
       }
     ]
   }
