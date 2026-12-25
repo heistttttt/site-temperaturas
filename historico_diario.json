@@ -390,6 +390,12 @@
         "hora": "13:39"
       },
       {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
+        "valor": 39.6,
+        "hora": "15:41"
+      },
+      {
         "cidade": "São José do Divino",
         "uf": "Piauí",
         "valor": 39.5,
@@ -402,16 +408,10 @@
         "hora": "14:38"
       },
       {
-        "cidade": "Ibotirama",
-        "uf": "Bahia",
-        "valor": 39.4,
-        "hora": "14:38"
-      },
-      {
         "cidade": "Jaguaribe",
         "uf": "Ceará",
-        "valor": 39.4,
-        "hora": "14:38"
+        "valor": 39.5,
+        "hora": "15:41"
       },
       {
         "cidade": "São João de Meriti",
@@ -538,14 +538,14 @@
         "hora": "11:36"
       },
       {
-        "cidade": "Ascurra",
-        "uf": "Santa Catarina",
-        "valor": 46.6,
-        "hora": "14:38"
-      },
-      {
         "cidade": "Registro",
         "uf": "São Paulo",
+        "valor": 46.7,
+        "hora": "15:41"
+      },
+      {
+        "cidade": "Ascurra",
+        "uf": "Santa Catarina",
         "valor": 46.6,
         "hora": "14:38"
       },
@@ -556,10 +556,10 @@
         "hora": "13:39"
       },
       {
-        "cidade": "Gaspar",
+        "cidade": "Indaial",
         "uf": "Santa Catarina",
-        "valor": 46.4,
-        "hora": "14:38"
+        "valor": 46.5,
+        "hora": "15:41"
       }
     ]
   }
