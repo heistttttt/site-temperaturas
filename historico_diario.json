@@ -442,62 +442,62 @@
       {
         "cidade": "Rio Vermelho",
         "uf": "Minas Gerais",
-        "valor": 17.5,
-        "hora": "03:36"
-      },
-      {
-        "cidade": "Piatã",
-        "uf": "Bahia",
-        "valor": 17.6,
-        "hora": "03:36"
-      },
-      {
-        "cidade": "Ibicoara",
-        "uf": "Bahia",
-        "valor": 17.7,
-        "hora": "03:36"
+        "valor": 16.5,
+        "hora": "04:37"
       },
       {
         "cidade": "Materlândia",
         "uf": "Minas Gerais",
-        "valor": 17.7,
-        "hora": "03:36"
-      },
-      {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 17.9,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Setubinha",
-        "uf": "Minas Gerais",
-        "valor": 17.9,
-        "hora": "03:36"
-      },
-      {
-        "cidade": "Divisa Alegre",
-        "uf": "Minas Gerais",
-        "valor": 17.9,
-        "hora": "03:36"
+        "valor": 16.6,
+        "hora": "04:37"
       },
       {
         "cidade": "Capelinha",
         "uf": "Minas Gerais",
-        "valor": 17.9,
-        "hora": "03:36"
+        "valor": 16.6,
+        "hora": "04:37"
       },
       {
-        "cidade": "Barra da Estiva",
-        "uf": "Bahia",
-        "valor": 18,
-        "hora": "02:39"
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 17.3,
+        "hora": "04:37"
       },
       {
-        "cidade": "Mucugê",
-        "uf": "Bahia",
-        "valor": 18,
-        "hora": "02:39"
+        "cidade": "Gouveia",
+        "uf": "Minas Gerais",
+        "valor": 17.3,
+        "hora": "04:37"
+      },
+      {
+        "cidade": "Paulistas",
+        "uf": "Minas Gerais",
+        "valor": 17.3,
+        "hora": "04:37"
+      },
+      {
+        "cidade": "Aricanduva",
+        "uf": "Minas Gerais",
+        "valor": 17.4,
+        "hora": "04:37"
+      },
+      {
+        "cidade": "Presidente Kubitschek",
+        "uf": "Minas Gerais",
+        "valor": 17.4,
+        "hora": "04:37"
+      },
+      {
+        "cidade": "Itamarandiba",
+        "uf": "Minas Gerais",
+        "valor": 17.5,
+        "hora": "04:37"
+      },
+      {
+        "cidade": "Virginópolis",
+        "uf": "Minas Gerais",
+        "valor": 17.5,
+        "hora": "04:37"
       }
     ],
     "sensacao": [
