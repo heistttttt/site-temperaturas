@@ -566,64 +566,64 @@
   "2026-12-26": {
     "quentes": [
       {
-        "cidade": "Rolante",
-        "uf": "Rio Grande do Sul",
-        "valor": 36.1,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São João de Meriti",
-        "uf": "Rio de Janeiro",
-        "valor": 35.8,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Três Coroas",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.7,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São José do Hortêncio",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.6,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Praia Grande",
+        "cidade": "Nova Veneza",
         "uf": "Santa Catarina",
-        "valor": 35.5,
-        "hora": "09:37"
+        "valor": 39,
+        "hora": "10:39"
       },
       {
-        "cidade": "Redenção do Gurguéia",
-        "uf": "Piauí",
-        "valor": 35.5,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São Martinho",
+        "cidade": "Treviso",
         "uf": "Santa Catarina",
-        "valor": 35.5,
-        "hora": "09:37"
+        "valor": 38.2,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Siderópolis",
+        "uf": "Santa Catarina",
+        "valor": 37.9,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Timbé do Sul",
+        "uf": "Santa Catarina",
+        "valor": 37.9,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Três Forquilhas",
+        "uf": "Rio Grande do Sul",
+        "valor": 37.7,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "São João do Sul",
+        "uf": "Santa Catarina",
+        "valor": 37.6,
+        "hora": "10:39"
       },
       {
         "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
-        "valor": 35.4,
-        "hora": "09:37"
+        "valor": 37.5,
+        "hora": "10:39"
       },
       {
-        "cidade": "Picada Café",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.4,
-        "hora": "09:37"
+        "cidade": "Orleans",
+        "uf": "Santa Catarina",
+        "valor": 37.5,
+        "hora": "10:39"
       },
       {
-        "cidade": "Pirajuba",
-        "uf": "Minas Gerais",
-        "valor": 35.4,
-        "hora": "09:37"
+        "cidade": "São Ludgero",
+        "uf": "Santa Catarina",
+        "valor": 37.5,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Urussanga",
+        "uf": "Santa Catarina",
+        "valor": 37.5,
+        "hora": "10:39"
       }
     ],
     "frias": [
@@ -692,62 +692,62 @@
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 48.1,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Angra dos Reis",
-        "uf": "Rio de Janeiro",
-        "valor": 47,
-        "hora": "09:37"
+        "valor": 52.4,
+        "hora": "10:39"
       },
       {
         "cidade": "Schroeder",
         "uf": "Santa Catarina",
-        "valor": 46.2,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Turvo",
-        "uf": "Santa Catarina",
-        "valor": 45.5,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 45.2,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Sombrio",
-        "uf": "Santa Catarina",
-        "valor": 45.2,
-        "hora": "09:37"
+        "valor": 50.6,
+        "hora": "10:39"
       },
       {
         "cidade": "São João do Sul",
         "uf": "Santa Catarina",
-        "valor": 45,
-        "hora": "09:37"
+        "valor": 50.1,
+        "hora": "10:39"
       },
       {
-        "cidade": "Timbé do Sul",
+        "cidade": "Turvo",
         "uf": "Santa Catarina",
-        "valor": 44.8,
-        "hora": "09:37"
+        "valor": 49,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Paranaguá",
+        "uf": "Paraná",
+        "valor": 48.9,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 48.4,
+        "hora": "10:39"
       },
       {
         "cidade": "Timbó",
         "uf": "Santa Catarina",
-        "valor": 44.7,
-        "hora": "09:37"
+        "valor": 48,
+        "hora": "10:39"
       },
       {
-        "cidade": "Paulo Lopes",
+        "cidade": "Mampituba",
+        "uf": "Rio Grande do Sul",
+        "valor": 48,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Passo de Torres",
         "uf": "Santa Catarina",
-        "valor": 44.5,
-        "hora": "09:37"
+        "valor": 47.7,
+        "hora": "10:39"
+      },
+      {
+        "cidade": "Torres",
+        "uf": "Rio Grande do Sul",
+        "valor": 47.7,
+        "hora": "10:39"
       }
     ]
   }
