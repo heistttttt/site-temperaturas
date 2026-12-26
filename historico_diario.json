@@ -566,10 +566,28 @@
   "2026-12-26": {
     "quentes": [
       {
+        "cidade": "Pedro de Toledo",
+        "uf": "São Paulo",
+        "valor": 40.1,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "São João Batista",
+        "uf": "Santa Catarina",
+        "valor": 40.1,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Urussanga",
         "uf": "Santa Catarina",
         "valor": 40,
         "hora": "11:36"
+      },
+      {
+        "cidade": "Timbó",
+        "uf": "Santa Catarina",
+        "valor": 40,
+        "hora": "13:42"
       },
       {
         "cidade": "Tubarão",
@@ -578,52 +596,34 @@
         "hora": "12:39"
       },
       {
+        "cidade": "Gravatal",
+        "uf": "Santa Catarina",
+        "valor": 39.9,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Ascurra",
+        "uf": "Santa Catarina",
+        "valor": 39.9,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Iporanga",
+        "uf": "São Paulo",
+        "valor": 39.9,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Apiúna",
+        "uf": "Santa Catarina",
+        "valor": 39.8,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Pedras Grandes",
         "uf": "Santa Catarina",
         "valor": 39.7,
         "hora": "11:36"
-      },
-      {
-        "cidade": "Criciúma",
-        "uf": "Santa Catarina",
-        "valor": 39.7,
-        "hora": "12:39"
-      },
-      {
-        "cidade": "Forquilhinha",
-        "uf": "Santa Catarina",
-        "valor": 39.7,
-        "hora": "12:39"
-      },
-      {
-        "cidade": "Siderópolis",
-        "uf": "Santa Catarina",
-        "valor": 39.6,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Pedro de Toledo",
-        "uf": "São Paulo",
-        "valor": 39.6,
-        "hora": "12:39"
-      },
-      {
-        "cidade": "São João do Sul",
-        "uf": "Santa Catarina",
-        "valor": 39.5,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "São Ludgero",
-        "uf": "Santa Catarina",
-        "valor": 39.4,
-        "hora": "12:39"
-      },
-      {
-        "cidade": "Gravatal",
-        "uf": "Santa Catarina",
-        "valor": 39.4,
-        "hora": "12:39"
       }
     ],
     "frias": [
@@ -738,16 +738,16 @@
         "hora": "12:39"
       },
       {
-        "cidade": "Paranaguá",
-        "uf": "Paraná",
-        "valor": 49.7,
-        "hora": "12:39"
+        "cidade": "São João do Itaperiú",
+        "uf": "Santa Catarina",
+        "valor": 50,
+        "hora": "13:42"
       },
       {
-        "cidade": "Sombrio",
+        "cidade": "Araquari",
         "uf": "Santa Catarina",
-        "valor": 49.6,
-        "hora": "11:36"
+        "valor": 49.8,
+        "hora": "13:42"
       }
     ]
   }
