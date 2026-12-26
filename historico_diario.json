@@ -562,5 +562,193 @@
         "hora": "10:36"
       }
     ]
+  },
+  "2026-12-26": {
+    "quentes": [
+      {
+        "cidade": "Cuiabá",
+        "uf": "Mato Grosso",
+        "valor": 31.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Várzea Grande",
+        "uf": "Mato Grosso",
+        "valor": 31.5,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 31.3,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Castelo do Piauí",
+        "uf": "Piauí",
+        "valor": 31.2,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Conceição do Canindé",
+        "uf": "Piauí",
+        "valor": 31.2,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Nossa Senhora do Livramento",
+        "uf": "Mato Grosso",
+        "valor": 31,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 30.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
+        "valor": 30.6,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Itaqui",
+        "uf": "Rio Grande do Sul",
+        "valor": 30.6,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Bela Vista do Piauí",
+        "uf": "Piauí",
+        "valor": 30.5,
+        "hora": "00:36"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Planalto",
+        "uf": "Bahia",
+        "valor": 18,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Barra do Choça",
+        "uf": "Bahia",
+        "valor": 18.5,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 18.5,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Santa Maria de Jetibá",
+        "uf": "Espírito Santo",
+        "valor": 18.5,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Barra da Estiva",
+        "uf": "Bahia",
+        "valor": 18.6,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Vitória da Conquista",
+        "uf": "Bahia",
+        "valor": 18.6,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 18.8,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Caetés",
+        "uf": "Pernambuco",
+        "valor": 18.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Maracás",
+        "uf": "Bahia",
+        "valor": 18.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 19,
+        "hora": "00:36"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Ilha Solteira",
+        "uf": "São Paulo",
+        "valor": 36.8,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 36.5,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Uruguaiana",
+        "uf": "Rio Grande do Sul",
+        "valor": 35.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Gouvelândia",
+        "uf": "Goiás",
+        "valor": 35.4,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Itaqui",
+        "uf": "Rio Grande do Sul",
+        "valor": 35.3,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Maçambará",
+        "uf": "Rio Grande do Sul",
+        "valor": 35.2,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Cuiabá",
+        "uf": "Mato Grosso",
+        "valor": 35.1,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Selvíria",
+        "uf": "Mato Grosso do Sul",
+        "valor": 34.9,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "São Borja",
+        "uf": "Rio Grande do Sul",
+        "valor": 34.7,
+        "hora": "00:36"
+      },
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 34.6,
+        "hora": "00:36"
+      }
+    ]
   }
 }
