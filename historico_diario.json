@@ -628,64 +628,64 @@
     ],
     "frias": [
       {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 17.7,
+        "hora": "01:38"
+      },
+      {
         "cidade": "Planalto",
         "uf": "Bahia",
-        "valor": 18,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Barra do Choça",
-        "uf": "Bahia",
-        "valor": 18.5,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 18.5,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Santa Maria de Jetibá",
-        "uf": "Espírito Santo",
-        "valor": 18.5,
-        "hora": "00:36"
+        "valor": 17.8,
+        "hora": "01:38"
       },
       {
         "cidade": "Barra da Estiva",
         "uf": "Bahia",
-        "valor": 18.6,
-        "hora": "00:36"
+        "valor": 17.9,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Barra do Choça",
+        "uf": "Bahia",
+        "valor": 18,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Santa Maria de Jetibá",
+        "uf": "Espírito Santo",
+        "valor": 18,
+        "hora": "01:38"
       },
       {
         "cidade": "Vitória da Conquista",
         "uf": "Bahia",
-        "valor": 18.6,
-        "hora": "00:36"
+        "valor": 18,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 18.1,
+        "hora": "01:38"
       },
       {
         "cidade": "Ibicoara",
         "uf": "Bahia",
-        "valor": 18.8,
-        "hora": "00:36"
+        "valor": 18.1,
+        "hora": "01:38"
       },
       {
-        "cidade": "Caetés",
-        "uf": "Pernambuco",
-        "valor": 18.9,
-        "hora": "00:36"
+        "cidade": "Divisa Alegre",
+        "uf": "Minas Gerais",
+        "valor": 18.5,
+        "hora": "01:38"
       },
       {
-        "cidade": "Maracás",
+        "cidade": "Mucugê",
         "uf": "Bahia",
-        "valor": 18.9,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Piatã",
-        "uf": "Bahia",
-        "valor": 19,
-        "hora": "00:36"
+        "valor": 18.5,
+        "hora": "01:38"
       }
     ],
     "sensacao": [
@@ -694,6 +694,12 @@
         "uf": "São Paulo",
         "valor": 36.8,
         "hora": "00:36"
+      },
+      {
+        "cidade": "Barra do Quaraí",
+        "uf": "Rio Grande do Sul",
+        "valor": 36.6,
+        "hora": "01:38"
       },
       {
         "cidade": "Rubinéia",
@@ -741,12 +747,6 @@
         "cidade": "São Borja",
         "uf": "Rio Grande do Sul",
         "valor": 34.7,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Guarujá",
-        "uf": "São Paulo",
-        "valor": 34.6,
         "hora": "00:36"
       }
     ]
