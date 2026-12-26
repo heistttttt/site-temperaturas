@@ -738,15 +738,15 @@
         "hora": "12:39"
       },
       {
+        "cidade": "Joinville",
+        "uf": "Santa Catarina",
+        "valor": 50.1,
+        "hora": "15:39"
+      },
+      {
         "cidade": "São João do Itaperiú",
         "uf": "Santa Catarina",
         "valor": 50,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Araquari",
-        "uf": "Santa Catarina",
-        "valor": 49.8,
         "hora": "13:42"
       }
     ]
