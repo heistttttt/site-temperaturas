@@ -566,64 +566,64 @@
   "2026-12-26": {
     "quentes": [
       {
-        "cidade": "Cuiabá",
-        "uf": "Mato Grosso",
-        "valor": 31.9,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Várzea Grande",
-        "uf": "Mato Grosso",
-        "valor": 31.5,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 31.3,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Castelo do Piauí",
-        "uf": "Piauí",
-        "valor": 31.2,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Conceição do Canindé",
-        "uf": "Piauí",
-        "valor": 31.2,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Nossa Senhora do Livramento",
-        "uf": "Mato Grosso",
-        "valor": 31,
-        "hora": "00:36"
-      },
-      {
         "cidade": "Sapiranga",
         "uf": "Rio Grande do Sul",
-        "valor": 31,
-        "hora": "06:37"
-      },
-      {
-        "cidade": "Barra",
-        "uf": "Bahia",
-        "valor": 30.9,
-        "hora": "00:36"
+        "valor": 32.7,
+        "hora": "07:39"
       },
       {
         "cidade": "Rolante",
         "uf": "Rio Grande do Sul",
-        "valor": 30.9,
-        "hora": "06:37"
+        "valor": 32.7,
+        "hora": "07:39"
       },
       {
-        "cidade": "São José do Sul",
+        "cidade": "Nova Hartz",
         "uf": "Rio Grande do Sul",
-        "valor": 30.7,
-        "hora": "06:37"
+        "valor": 32.6,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Pareci Novo",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.6,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "São Sebastião do Caí",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.6,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 32.4,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Parobé",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.3,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 32.3,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Novo Hamburgo",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.2,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Taquara",
+        "uf": "Rio Grande do Sul",
+        "valor": 32.2,
+        "hora": "07:39"
       }
     ],
     "frias": [
@@ -690,64 +690,64 @@
     ],
     "sensacao": [
       {
+        "cidade": "Paulo Lopes",
+        "uf": "Santa Catarina",
+        "valor": 40.9,
+        "hora": "07:39"
+      },
+      {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
-        "valor": 38.3,
-        "hora": "06:37"
+        "valor": 40.7,
+        "hora": "07:39"
       },
       {
         "cidade": "Santo Amaro da Imperatriz",
         "uf": "Santa Catarina",
-        "valor": 37,
-        "hora": "06:37"
-      },
-      {
-        "cidade": "Ilha Solteira",
-        "uf": "São Paulo",
-        "valor": 36.8,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Barra do Quaraí",
-        "uf": "Rio Grande do Sul",
-        "valor": 36.6,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 36.5,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Uruguaiana",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.9,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 35.9,
-        "hora": "06:37"
+        "valor": 40.7,
+        "hora": "07:39"
       },
       {
         "cidade": "Tanguá",
         "uf": "Rio de Janeiro",
-        "valor": 35.9,
-        "hora": "06:37"
-      },
-      {
-        "cidade": "Paulo Lopes",
-        "uf": "Santa Catarina",
-        "valor": 35.6,
-        "hora": "06:37"
+        "valor": 39.4,
+        "hora": "07:39"
       },
       {
         "cidade": "São Martinho",
         "uf": "Santa Catarina",
-        "valor": 35.5,
-        "hora": "06:37"
+        "valor": 39.1,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Pescaria Brava",
+        "uf": "Santa Catarina",
+        "valor": 39.1,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Paranaguá",
+        "uf": "Paraná",
+        "valor": 38.9,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Tubarão",
+        "uf": "Santa Catarina",
+        "valor": 38.8,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Pontal do Paraná",
+        "uf": "Paraná",
+        "valor": 38.7,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Pedras Grandes",
+        "uf": "Santa Catarina",
+        "valor": 38.6,
+        "hora": "07:39"
       }
     ]
   }
