@@ -642,20 +642,26 @@
       {
         "cidade": "Barra da Estiva",
         "uf": "Bahia",
-        "valor": 16.6,
-        "hora": "04:45"
+        "valor": 16.3,
+        "hora": "05:39"
       },
       {
         "cidade": "Boninal",
         "uf": "Bahia",
-        "valor": 17,
-        "hora": "04:45"
+        "valor": 16.4,
+        "hora": "05:39"
       },
       {
         "cidade": "Ibicoara",
         "uf": "Bahia",
-        "valor": 17.1,
-        "hora": "04:45"
+        "valor": 16.5,
+        "hora": "05:39"
+      },
+      {
+        "cidade": "Divisa Alegre",
+        "uf": "Minas Gerais",
+        "valor": 17,
+        "hora": "05:39"
       },
       {
         "cidade": "Morro do Chapéu",
@@ -664,10 +670,10 @@
         "hora": "04:45"
       },
       {
-        "cidade": "Divisa Alegre",
-        "uf": "Minas Gerais",
-        "valor": 17.2,
-        "hora": "04:45"
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 17.1,
+        "hora": "05:39"
       },
       {
         "cidade": "Luisburgo",
@@ -676,16 +682,10 @@
         "hora": "04:45"
       },
       {
-        "cidade": "Vitória da Conquista",
-        "uf": "Bahia",
-        "valor": 17.4,
-        "hora": "04:45"
-      },
-      {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 17.4,
-        "hora": "04:45"
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 17.3,
+        "hora": "05:39"
       }
     ],
     "sensacao": [
