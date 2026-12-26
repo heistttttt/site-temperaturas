@@ -602,28 +602,28 @@
         "hora": "00:36"
       },
       {
+        "cidade": "Sapiranga",
+        "uf": "Rio Grande do Sul",
+        "valor": 31,
+        "hora": "06:37"
+      },
+      {
         "cidade": "Barra",
         "uf": "Bahia",
         "valor": 30.9,
         "hora": "00:36"
       },
       {
-        "cidade": "Ibotirama",
-        "uf": "Bahia",
-        "valor": 30.6,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Itaqui",
+        "cidade": "Rolante",
         "uf": "Rio Grande do Sul",
-        "valor": 30.6,
-        "hora": "00:36"
+        "valor": 30.9,
+        "hora": "06:37"
       },
       {
-        "cidade": "Bela Vista do Piauí",
-        "uf": "Piauí",
-        "valor": 30.5,
-        "hora": "00:36"
+        "cidade": "São José do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 30.7,
+        "hora": "06:37"
       }
     ],
     "frias": [
@@ -690,6 +690,18 @@
     ],
     "sensacao": [
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 38.3,
+        "hora": "06:37"
+      },
+      {
+        "cidade": "Santo Amaro da Imperatriz",
+        "uf": "Santa Catarina",
+        "valor": 37,
+        "hora": "06:37"
+      },
+      {
         "cidade": "Ilha Solteira",
         "uf": "São Paulo",
         "valor": 36.8,
@@ -714,40 +726,28 @@
         "hora": "00:36"
       },
       {
-        "cidade": "Gouvelândia",
-        "uf": "Goiás",
-        "valor": 35.4,
-        "hora": "00:36"
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 35.9,
+        "hora": "06:37"
       },
       {
-        "cidade": "Itaqui",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.3,
-        "hora": "00:36"
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 35.9,
+        "hora": "06:37"
       },
       {
-        "cidade": "Maçambará",
-        "uf": "Rio Grande do Sul",
-        "valor": 35.2,
-        "hora": "00:36"
+        "cidade": "Paulo Lopes",
+        "uf": "Santa Catarina",
+        "valor": 35.6,
+        "hora": "06:37"
       },
       {
-        "cidade": "Cuiabá",
-        "uf": "Mato Grosso",
-        "valor": 35.1,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "Selvíria",
-        "uf": "Mato Grosso do Sul",
-        "valor": 34.9,
-        "hora": "00:36"
-      },
-      {
-        "cidade": "São Borja",
-        "uf": "Rio Grande do Sul",
-        "valor": 34.7,
-        "hora": "00:36"
+        "cidade": "São Martinho",
+        "uf": "Santa Catarina",
+        "valor": 35.5,
+        "hora": "06:37"
       }
     ]
   }
