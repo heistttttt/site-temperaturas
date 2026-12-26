@@ -630,62 +630,62 @@
       {
         "cidade": "Piatã",
         "uf": "Bahia",
-        "valor": 17.7,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Planalto",
-        "uf": "Bahia",
-        "valor": 17.8,
-        "hora": "01:38"
+        "valor": 17.1,
+        "hora": "02:38"
       },
       {
         "cidade": "Barra da Estiva",
         "uf": "Bahia",
-        "valor": 17.9,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Barra do Choça",
-        "uf": "Bahia",
-        "valor": 18,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Santa Maria de Jetibá",
-        "uf": "Espírito Santo",
-        "valor": 18,
-        "hora": "01:38"
+        "valor": 17.4,
+        "hora": "02:38"
       },
       {
         "cidade": "Vitória da Conquista",
         "uf": "Bahia",
-        "valor": 18,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 18.1,
-        "hora": "01:38"
+        "valor": 17.5,
+        "hora": "02:38"
       },
       {
         "cidade": "Ibicoara",
         "uf": "Bahia",
-        "valor": 18.1,
-        "hora": "01:38"
+        "valor": 17.5,
+        "hora": "02:38"
       },
       {
-        "cidade": "Divisa Alegre",
-        "uf": "Minas Gerais",
-        "valor": 18.5,
-        "hora": "01:38"
+        "cidade": "Planalto",
+        "uf": "Bahia",
+        "valor": 17.7,
+        "hora": "02:38"
+      },
+      {
+        "cidade": "Barra do Choça",
+        "uf": "Bahia",
+        "valor": 17.7,
+        "hora": "02:38"
+      },
+      {
+        "cidade": "Santa Maria de Jetibá",
+        "uf": "Espírito Santo",
+        "valor": 17.8,
+        "hora": "02:38"
       },
       {
         "cidade": "Mucugê",
         "uf": "Bahia",
-        "valor": 18.5,
-        "hora": "01:38"
+        "valor": 17.8,
+        "hora": "02:38"
+      },
+      {
+        "cidade": "Divisa Alegre",
+        "uf": "Minas Gerais",
+        "valor": 18,
+        "hora": "02:38"
+      },
+      {
+        "cidade": "Bonito",
+        "uf": "Bahia",
+        "valor": 18,
+        "hora": "02:38"
       }
     ],
     "sensacao": [
