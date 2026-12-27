@@ -920,6 +920,12 @@
         "hora": "12:40"
       },
       {
+        "cidade": "Sento Sé",
+        "uf": "Bahia",
+        "valor": 43.5,
+        "hora": "16:45"
+      },
+      {
         "cidade": "Piúma",
         "uf": "Espírito Santo",
         "valor": 43.4,
@@ -930,12 +936,6 @@
         "uf": "Espírito Santo",
         "valor": 43.4,
         "hora": "13:42"
-      },
-      {
-        "cidade": "Itaocara",
-        "uf": "Rio de Janeiro",
-        "valor": 43.4,
-        "hora": "14:37"
       }
     ]
   }
