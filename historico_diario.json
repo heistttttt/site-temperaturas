@@ -822,6 +822,12 @@
         "hora": "04:37"
       },
       {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.2,
+        "hora": "05:40"
+      },
+      {
         "cidade": "São Francisco de Paula",
         "uf": "Rio Grande do Sul",
         "valor": 16.5,
@@ -830,8 +836,8 @@
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 16.6,
-        "hora": "04:37"
+        "valor": 16.5,
+        "hora": "05:40"
       },
       {
         "cidade": "São Joaquim",
@@ -842,38 +848,32 @@
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 16.8,
-        "hora": "04:37"
+        "valor": 16.6,
+        "hora": "05:40"
       },
       {
-        "cidade": "Calmon",
-        "uf": "Santa Catarina",
-        "valor": 16.9,
-        "hora": "04:37"
-      },
-      {
-        "cidade": "Dores do Rio Preto",
-        "uf": "Espírito Santo",
-        "valor": 16.9,
-        "hora": "04:37"
+        "cidade": "Gramado",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.6,
+        "hora": "05:40"
       },
       {
         "cidade": "Bocaina do Sul",
         "uf": "Santa Catarina",
-        "valor": 16.9,
-        "hora": "04:37"
+        "valor": 16.7,
+        "hora": "05:40"
       },
       {
-        "cidade": "Chuí",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.9,
-        "hora": "04:37"
+        "cidade": "Dores do Rio Preto",
+        "uf": "Espírito Santo",
+        "valor": 16.8,
+        "hora": "05:40"
       },
       {
-        "cidade": "Cambará do Sul",
+        "cidade": "Canela",
         "uf": "Rio Grande do Sul",
-        "valor": 17,
-        "hora": "04:37"
+        "valor": 16.8,
+        "hora": "05:40"
       }
     ],
     "sensacao": [
