@@ -756,8 +756,32 @@
       {
         "cidade": "Presidente Kennedy",
         "uf": "Espírito Santo",
-        "valor": 39.3,
-        "hora": "11:42"
+        "valor": 39.5,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "Buritinópolis",
+        "uf": "Goiás",
+        "valor": 39.1,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "São João do Pau d'Alho",
+        "uf": "São Paulo",
+        "valor": 39,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "Simolândia",
+        "uf": "Goiás",
+        "valor": 38.9,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "Serra do Ramalho",
+        "uf": "Bahia",
+        "valor": 38.8,
+        "hora": "12:40"
       },
       {
         "cidade": "Cachoeiras de Macacu",
@@ -778,40 +802,16 @@
         "hora": "11:42"
       },
       {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 38.7,
+        "hora": "12:40"
+      },
+      {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
         "valor": 38.5,
         "hora": "10:38"
-      },
-      {
-        "cidade": "Belford Roxo",
-        "uf": "Rio de Janeiro",
-        "valor": 38.5,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Silva Jardim",
-        "uf": "Rio de Janeiro",
-        "valor": 38.4,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Serra do Ramalho",
-        "uf": "Bahia",
-        "valor": 38.3,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Rio Bonito",
-        "uf": "Rio de Janeiro",
-        "valor": 38.3,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Guapimirim",
-        "uf": "Rio de Janeiro",
-        "valor": 38.2,
-        "hora": "11:42"
       }
     ],
     "frias": [
@@ -880,8 +880,8 @@
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 56.3,
-        "hora": "11:42"
+        "valor": 57.4,
+        "hora": "12:40"
       },
       {
         "cidade": "Rio de Janeiro",
@@ -896,16 +896,34 @@
         "hora": "10:38"
       },
       {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 45.1,
+        "hora": "12:40"
+      },
+      {
         "cidade": "São Gonçalo",
         "uf": "Rio de Janeiro",
         "valor": 44.5,
         "hora": "11:42"
       },
       {
-        "cidade": "Galinhos",
-        "uf": "Rio Grande do Norte",
-        "valor": 43.5,
-        "hora": "11:42"
+        "cidade": "Colares",
+        "uf": "Pará",
+        "valor": 44,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "Rio das Ostras",
+        "uf": "Rio de Janeiro",
+        "valor": 43.6,
+        "hora": "12:40"
+      },
+      {
+        "cidade": "Piúma",
+        "uf": "Espírito Santo",
+        "valor": 43.4,
+        "hora": "12:40"
       },
       {
         "cidade": "Casimiro de Abreu",
@@ -914,28 +932,10 @@
         "hora": "11:42"
       },
       {
-        "cidade": "Mangaratiba",
+        "cidade": "Iguaba Grande",
         "uf": "Rio de Janeiro",
-        "valor": 42.9,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Rio das Ostras",
-        "uf": "Rio de Janeiro",
-        "valor": 42.9,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Piúma",
-        "uf": "Espírito Santo",
-        "valor": 42.3,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 42.2,
-        "hora": "11:42"
+        "valor": 43.1,
+        "hora": "12:40"
       }
     ]
   }
