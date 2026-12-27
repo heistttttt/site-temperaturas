@@ -818,8 +818,8 @@
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 17.8,
-        "hora": "00:37"
+        "valor": 17.6,
+        "hora": "01:36"
       },
       {
         "cidade": "São Joaquim",
@@ -830,20 +830,38 @@
       {
         "cidade": "São Francisco de Paula",
         "uf": "Rio Grande do Sul",
-        "valor": 18.1,
-        "hora": "00:37"
+        "valor": 18,
+        "hora": "01:36"
       },
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 18.4,
-        "hora": "00:37"
+        "valor": 18,
+        "hora": "01:36"
       },
       {
         "cidade": "Calmon",
         "uf": "Santa Catarina",
-        "valor": 18.4,
-        "hora": "00:37"
+        "valor": 18.2,
+        "hora": "01:36"
+      },
+      {
+        "cidade": "Timbó Grande",
+        "uf": "Santa Catarina",
+        "valor": 18.3,
+        "hora": "01:36"
+      },
+      {
+        "cidade": "Poção",
+        "uf": "Pernambuco",
+        "valor": 18.3,
+        "hora": "01:36"
+      },
+      {
+        "cidade": "Gramado",
+        "uf": "Rio Grande do Sul",
+        "valor": 18.3,
+        "hora": "01:36"
       },
       {
         "cidade": "Urupema",
@@ -852,36 +870,18 @@
         "hora": "00:37"
       },
       {
-        "cidade": "Timbó Grande",
-        "uf": "Santa Catarina",
+        "cidade": "Canela",
+        "uf": "Rio Grande do Sul",
         "valor": 18.5,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Poção",
-        "uf": "Pernambuco",
-        "valor": 18.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Sério",
-        "uf": "Rio Grande do Sul",
-        "valor": 18.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Gramado",
-        "uf": "Rio Grande do Sul",
-        "valor": 18.7,
-        "hora": "00:37"
+        "hora": "01:36"
       }
     ],
     "sensacao": [
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 37.1,
-        "hora": "00:37"
+        "valor": 37.2,
+        "hora": "01:36"
       },
       {
         "cidade": "Anaurilândia",
