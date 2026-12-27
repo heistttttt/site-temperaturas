@@ -818,8 +818,26 @@
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 17.3,
-        "hora": "02:37"
+        "valor": 16.7,
+        "hora": "03:42"
+      },
+      {
+        "cidade": "Calmon",
+        "uf": "Santa Catarina",
+        "valor": 17.6,
+        "hora": "03:42"
+      },
+      {
+        "cidade": "Pinheiro Machado",
+        "uf": "Rio Grande do Sul",
+        "valor": 17.6,
+        "hora": "03:42"
+      },
+      {
+        "cidade": "São Francisco de Paula",
+        "uf": "Rio Grande do Sul",
+        "valor": 17.7,
+        "hora": "03:42"
       },
       {
         "cidade": "São Joaquim",
@@ -828,16 +846,16 @@
         "hora": "00:37"
       },
       {
-        "cidade": "São Francisco de Paula",
+        "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
-        "valor": 17.9,
-        "hora": "02:37"
+        "valor": 17.8,
+        "hora": "03:42"
       },
       {
-        "cidade": "Calmon",
-        "uf": "Santa Catarina",
-        "valor": 17.9,
-        "hora": "02:37"
+        "cidade": "Dores do Rio Preto",
+        "uf": "Espírito Santo",
+        "valor": 17.8,
+        "hora": "03:42"
       },
       {
         "cidade": "Bom Jardim da Serra",
@@ -846,34 +864,16 @@
         "hora": "01:36"
       },
       {
-        "cidade": "Pinheiro Machado",
+        "cidade": "Cambará do Sul",
         "uf": "Rio Grande do Sul",
         "valor": 18,
-        "hora": "02:37"
+        "hora": "03:42"
       },
       {
-        "cidade": "Timbó Grande",
-        "uf": "Santa Catarina",
-        "valor": 18.1,
-        "hora": "02:37"
-      },
-      {
-        "cidade": "Piatã",
-        "uf": "Bahia",
-        "valor": 18.1,
-        "hora": "02:37"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 18.1,
-        "hora": "02:37"
-      },
-      {
-        "cidade": "Caxias do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 18.2,
-        "hora": "02:37"
+        "cidade": "Luisburgo",
+        "uf": "Minas Gerais",
+        "valor": 18,
+        "hora": "03:42"
       }
     ],
     "sensacao": [
