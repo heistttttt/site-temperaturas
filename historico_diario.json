@@ -754,64 +754,64 @@
   "2026-12-27": {
     "quentes": [
       {
+        "cidade": "Buritinópolis",
+        "uf": "Goiás",
+        "valor": 40.3,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Presidente Kennedy",
         "uf": "Espírito Santo",
         "valor": 39.5,
         "hora": "12:40"
       },
       {
-        "cidade": "Buritinópolis",
-        "uf": "Goiás",
-        "valor": 39.1,
-        "hora": "12:40"
+        "cidade": "Goiabeira",
+        "uf": "Minas Gerais",
+        "valor": 39.2,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Patos do Piauí",
+        "uf": "Piauí",
+        "valor": 39.2,
+        "hora": "13:42"
       },
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 39,
-        "hora": "12:40"
-      },
-      {
-        "cidade": "Simolândia",
-        "uf": "Goiás",
-        "valor": 38.9,
-        "hora": "12:40"
-      },
-      {
-        "cidade": "Serra do Ramalho",
-        "uf": "Bahia",
-        "valor": 38.8,
-        "hora": "12:40"
-      },
-      {
-        "cidade": "Cachoeiras de Macacu",
-        "uf": "Rio de Janeiro",
-        "valor": 38.7,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Duque de Caxias",
-        "uf": "Rio de Janeiro",
-        "valor": 38.7,
-        "hora": "11:42"
-      },
-      {
-        "cidade": "Itaboraí",
-        "uf": "Rio de Janeiro",
-        "valor": 38.7,
-        "hora": "11:42"
+        "valor": 39.1,
+        "hora": "13:42"
       },
       {
         "cidade": "São João do Piauí",
         "uf": "Piauí",
-        "valor": 38.7,
-        "hora": "12:40"
+        "valor": 39.1,
+        "hora": "13:42"
       },
       {
-        "cidade": "São João de Meriti",
-        "uf": "Rio de Janeiro",
-        "valor": 38.5,
-        "hora": "10:38"
+        "cidade": "Correntina",
+        "uf": "Bahia",
+        "valor": 39.1,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Tamboril do Piauí",
+        "uf": "Piauí",
+        "valor": 39.1,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Serra do Ramalho",
+        "uf": "Bahia",
+        "valor": 39,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Matias Cardoso",
+        "uf": "Minas Gerais",
+        "valor": 39,
+        "hora": "13:42"
       }
     ],
     "frias": [
@@ -896,6 +896,12 @@
         "hora": "10:38"
       },
       {
+        "cidade": "Colares",
+        "uf": "Pará",
+        "valor": 45.3,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
         "valor": 45.1,
@@ -906,12 +912,6 @@
         "uf": "Rio de Janeiro",
         "valor": 44.5,
         "hora": "11:42"
-      },
-      {
-        "cidade": "Colares",
-        "uf": "Pará",
-        "valor": 44,
-        "hora": "12:40"
       },
       {
         "cidade": "Rio das Ostras",
@@ -926,16 +926,16 @@
         "hora": "12:40"
       },
       {
+        "cidade": "Anchieta",
+        "uf": "Espírito Santo",
+        "valor": 43.4,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Casimiro de Abreu",
         "uf": "Rio de Janeiro",
         "valor": 43.1,
         "hora": "11:42"
-      },
-      {
-        "cidade": "Iguaba Grande",
-        "uf": "Rio de Janeiro",
-        "valor": 43.1,
-        "hora": "12:40"
       }
     ]
   }
