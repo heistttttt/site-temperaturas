@@ -754,6 +754,12 @@
   "2026-12-27": {
     "quentes": [
       {
+        "cidade": "Paraty",
+        "uf": "Rio de Janeiro",
+        "valor": 31.7,
+        "hora": "06:36"
+      },
+      {
         "cidade": "Barra",
         "uf": "Bahia",
         "valor": 31.6,
@@ -802,16 +808,10 @@
         "hora": "00:37"
       },
       {
-        "cidade": "Bom Jesus da Lapa",
-        "uf": "Bahia",
-        "valor": 30.5,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Capitão Gervásio Oliveira",
-        "uf": "Piauí",
-        "valor": 30.5,
-        "hora": "00:37"
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 30.7,
+        "hora": "06:36"
       }
     ],
     "frias": [
@@ -828,28 +828,28 @@
         "hora": "05:40"
       },
       {
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 16.3,
+        "hora": "06:36"
+      },
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 16.4,
+        "hora": "06:36"
+      },
+      {
         "cidade": "São Francisco de Paula",
         "uf": "Rio Grande do Sul",
         "valor": 16.5,
         "hora": "04:37"
       },
       {
-        "cidade": "Matos Costa",
-        "uf": "Santa Catarina",
-        "valor": 16.5,
-        "hora": "05:40"
-      },
-      {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 16.6,
         "hora": "04:37"
-      },
-      {
-        "cidade": "Bom Jardim da Serra",
-        "uf": "Santa Catarina",
-        "valor": 16.6,
-        "hora": "05:40"
       },
       {
         "cidade": "Gramado",
@@ -878,10 +878,34 @@
     ],
     "sensacao": [
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 38.6,
+        "hora": "06:36"
+      },
+      {
         "cidade": "Guarujá",
         "uf": "São Paulo",
         "valor": 37.2,
         "hora": "01:36"
+      },
+      {
+        "cidade": "Paraty",
+        "uf": "Rio de Janeiro",
+        "valor": 36.9,
+        "hora": "06:36"
+      },
+      {
+        "cidade": "Praia Grande",
+        "uf": "São Paulo",
+        "valor": 36.8,
+        "hora": "06:36"
+      },
+      {
+        "cidade": "São Vicente",
+        "uf": "São Paulo",
+        "valor": 36.7,
+        "hora": "06:36"
       },
       {
         "cidade": "Anaurilândia",
@@ -911,30 +935,6 @@
         "cidade": "São Sebastião",
         "uf": "São Paulo",
         "valor": 35.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 34.8,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Iepê",
-        "uf": "São Paulo",
-        "valor": 34.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Nossa Senhora do Livramento",
-        "uf": "Mato Grosso",
-        "valor": 34.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Buritama",
-        "uf": "São Paulo",
-        "valor": 34.3,
         "hora": "00:37"
       }
     ]
