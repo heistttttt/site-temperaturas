@@ -754,64 +754,64 @@
   "2026-12-27": {
     "quentes": [
       {
+        "cidade": "São João de Meriti",
+        "uf": "Rio de Janeiro",
+        "valor": 38.5,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 38.1,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "São Pedro da Aldeia",
+        "uf": "Rio de Janeiro",
+        "valor": 37.8,
+        "hora": "10:38"
+      },
+      {
         "cidade": "Nilópolis",
         "uf": "Rio de Janeiro",
         "valor": 37.6,
         "hora": "09:39"
       },
       {
-        "cidade": "São João de Meriti",
-        "uf": "Rio de Janeiro",
-        "valor": 37.6,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "São Pedro da Aldeia",
-        "uf": "Rio de Janeiro",
-        "valor": 36.8,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 36.3,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Presidente Kennedy",
-        "uf": "Espírito Santo",
-        "valor": 36.3,
-        "hora": "09:39"
-      },
-      {
         "cidade": "Belford Roxo",
         "uf": "Rio de Janeiro",
-        "valor": 36,
-        "hora": "09:39"
+        "valor": 37.4,
+        "hora": "10:38"
       },
       {
-        "cidade": "Várzea da Palma",
-        "uf": "Minas Gerais",
-        "valor": 36,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Rio de Janeiro",
+        "cidade": "Tanguá",
         "uf": "Rio de Janeiro",
-        "valor": 35.9,
-        "hora": "09:39"
+        "valor": 37.4,
+        "hora": "10:38"
       },
       {
         "cidade": "Serra do Ramalho",
         "uf": "Bahia",
-        "valor": 35.9,
-        "hora": "09:39"
+        "valor": 37.3,
+        "hora": "10:38"
       },
       {
         "cidade": "Rio Bonito",
         "uf": "Rio de Janeiro",
-        "valor": 35.8,
-        "hora": "09:39"
+        "valor": 37.3,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Várzea da Palma",
+        "uf": "Minas Gerais",
+        "valor": 37.2,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Cachoeiras de Macacu",
+        "uf": "Rio de Janeiro",
+        "valor": 37.2,
+        "hora": "10:38"
       }
     ],
     "frias": [
@@ -878,22 +878,34 @@
     ],
     "sensacao": [
       {
-        "cidade": "Angra dos Reis",
-        "uf": "Rio de Janeiro",
-        "valor": 46.2,
-        "hora": "09:39"
-      },
-      {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 45.4,
-        "hora": "09:39"
+        "valor": 51.7,
+        "hora": "10:38"
       },
       {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 45.1,
-        "hora": "09:39"
+        "valor": 48.2,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 46.7,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Mangaratiba",
+        "uf": "Rio de Janeiro",
+        "valor": 42.9,
+        "hora": "10:38"
+      },
+      {
+        "cidade": "Rio das Ostras",
+        "uf": "Rio de Janeiro",
+        "valor": 42.1,
+        "hora": "10:38"
       },
       {
         "cidade": "Ubatuba",
@@ -902,16 +914,10 @@
         "hora": "08:41"
       },
       {
-        "cidade": "Mangaratiba",
-        "uf": "Rio de Janeiro",
-        "valor": 41.7,
-        "hora": "09:39"
-      },
-      {
         "cidade": "Seropédica",
         "uf": "Rio de Janeiro",
-        "valor": 41.6,
-        "hora": "09:39"
+        "valor": 41.8,
+        "hora": "10:38"
       },
       {
         "cidade": "São Pedro da Aldeia",
@@ -920,22 +926,16 @@
         "hora": "09:39"
       },
       {
-        "cidade": "Rio das Ostras",
+        "cidade": "Casimiro de Abreu",
         "uf": "Rio de Janeiro",
-        "valor": 40.9,
-        "hora": "09:39"
+        "valor": 41.3,
+        "hora": "10:38"
       },
       {
-        "cidade": "São Gonçalo",
+        "cidade": "Duque de Caxias",
         "uf": "Rio de Janeiro",
-        "valor": 40.7,
-        "hora": "08:41"
-      },
-      {
-        "cidade": "Guarujá",
-        "uf": "São Paulo",
-        "valor": 40.4,
-        "hora": "09:39"
+        "valor": 41.2,
+        "hora": "10:38"
       }
     ]
   }
