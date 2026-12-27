@@ -760,10 +760,22 @@
         "hora": "13:42"
       },
       {
+        "cidade": "Galiléia",
+        "uf": "Minas Gerais",
+        "valor": 40,
+        "hora": "15:41"
+      },
+      {
         "cidade": "Goiabeira",
         "uf": "Minas Gerais",
         "valor": 39.9,
         "hora": "14:37"
+      },
+      {
+        "cidade": "Conselheiro Pena",
+        "uf": "Minas Gerais",
+        "valor": 39.6,
+        "hora": "15:41"
       },
       {
         "cidade": "Presidente Kennedy",
@@ -800,18 +812,6 @@
         "uf": "Bahia",
         "valor": 39.4,
         "hora": "14:37"
-      },
-      {
-        "cidade": "Galiléia",
-        "uf": "Minas Gerais",
-        "valor": 39.3,
-        "hora": "14:37"
-      },
-      {
-        "cidade": "Patos do Piauí",
-        "uf": "Piauí",
-        "valor": 39.2,
-        "hora": "13:42"
       }
     ],
     "frias": [
