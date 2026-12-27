@@ -818,8 +818,8 @@
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 17.6,
-        "hora": "01:36"
+        "valor": 17.3,
+        "hora": "02:37"
       },
       {
         "cidade": "São Joaquim",
@@ -830,8 +830,14 @@
       {
         "cidade": "São Francisco de Paula",
         "uf": "Rio Grande do Sul",
-        "valor": 18,
-        "hora": "01:36"
+        "valor": 17.9,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Calmon",
+        "uf": "Santa Catarina",
+        "valor": 17.9,
+        "hora": "02:37"
       },
       {
         "cidade": "Bom Jardim da Serra",
@@ -840,40 +846,34 @@
         "hora": "01:36"
       },
       {
-        "cidade": "Calmon",
-        "uf": "Santa Catarina",
-        "valor": 18.2,
-        "hora": "01:36"
+        "cidade": "Pinheiro Machado",
+        "uf": "Rio Grande do Sul",
+        "valor": 18,
+        "hora": "02:37"
       },
       {
         "cidade": "Timbó Grande",
         "uf": "Santa Catarina",
-        "valor": 18.3,
-        "hora": "01:36"
+        "valor": 18.1,
+        "hora": "02:37"
       },
       {
-        "cidade": "Poção",
-        "uf": "Pernambuco",
-        "valor": 18.3,
-        "hora": "01:36"
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 18.1,
+        "hora": "02:37"
       },
       {
-        "cidade": "Gramado",
+        "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
-        "valor": 18.3,
-        "hora": "01:36"
+        "valor": 18.1,
+        "hora": "02:37"
       },
       {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
-        "valor": 18.4,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Canela",
+        "cidade": "Caxias do Sul",
         "uf": "Rio Grande do Sul",
-        "valor": 18.5,
-        "hora": "01:36"
+        "valor": 18.2,
+        "hora": "02:37"
       }
     ],
     "sensacao": [
