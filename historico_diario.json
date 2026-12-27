@@ -760,57 +760,57 @@
         "hora": "13:42"
       },
       {
+        "cidade": "Goiabeira",
+        "uf": "Minas Gerais",
+        "valor": 39.9,
+        "hora": "14:37"
+      },
+      {
         "cidade": "Presidente Kennedy",
         "uf": "Espírito Santo",
         "valor": 39.5,
         "hora": "12:40"
       },
       {
-        "cidade": "Goiabeira",
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 39.4,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Baixo Guandu",
+        "uf": "Espírito Santo",
+        "valor": 39.4,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Jacobina do Piauí",
+        "uf": "Piauí",
+        "valor": 39.4,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Santa Maria da Vitória",
+        "uf": "Bahia",
+        "valor": 39.4,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "São Félix do Coribe",
+        "uf": "Bahia",
+        "valor": 39.4,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Galiléia",
         "uf": "Minas Gerais",
-        "valor": 39.2,
-        "hora": "13:42"
+        "valor": 39.3,
+        "hora": "14:37"
       },
       {
         "cidade": "Patos do Piauí",
         "uf": "Piauí",
         "valor": 39.2,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "São João do Pau d'Alho",
-        "uf": "São Paulo",
-        "valor": 39.1,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 39.1,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Correntina",
-        "uf": "Bahia",
-        "valor": 39.1,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Tamboril do Piauí",
-        "uf": "Piauí",
-        "valor": 39.1,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Serra do Ramalho",
-        "uf": "Bahia",
-        "valor": 39,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Matias Cardoso",
-        "uf": "Minas Gerais",
-        "valor": 39,
         "hora": "13:42"
       }
     ],
@@ -932,10 +932,10 @@
         "hora": "13:42"
       },
       {
-        "cidade": "Casimiro de Abreu",
+        "cidade": "Itaocara",
         "uf": "Rio de Janeiro",
-        "valor": 43.1,
-        "hora": "11:42"
+        "valor": 43.4,
+        "hora": "14:37"
       }
     ]
   }
