@@ -816,6 +816,12 @@
     ],
     "frias": [
       {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.5,
+        "hora": "20:41"
+      },
+      {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
         "valor": 15.6,
@@ -824,8 +830,14 @@
       {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
-        "valor": 16.1,
-        "hora": "19:42"
+        "valor": 15.6,
+        "hora": "20:41"
+      },
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 15.9,
+        "hora": "20:41"
       },
       {
         "cidade": "Chuí",
@@ -834,28 +846,16 @@
         "hora": "05:40"
       },
       {
+        "cidade": "São Francisco de Paula",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.2,
+        "hora": "20:41"
+      },
+      {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
         "valor": 16.3,
         "hora": "06:36"
-      },
-      {
-        "cidade": "Bom Jardim da Serra",
-        "uf": "Santa Catarina",
-        "valor": 16.3,
-        "hora": "19:42"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.4,
-        "hora": "19:42"
-      },
-      {
-        "cidade": "São Francisco de Paula",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "04:37"
       },
       {
         "cidade": "São Joaquim",
