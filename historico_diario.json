@@ -756,62 +756,62 @@
       {
         "cidade": "Nilópolis",
         "uf": "Rio de Janeiro",
-        "valor": 33.1,
-        "hora": "07:45"
+        "valor": 36,
+        "hora": "08:41"
       },
       {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
-        "valor": 33.1,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Tanguá",
-        "uf": "Rio de Janeiro",
-        "valor": 33,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Mangaratiba",
-        "uf": "Rio de Janeiro",
-        "valor": 32.8,
-        "hora": "07:45"
+        "valor": 36,
+        "hora": "08:41"
       },
       {
         "cidade": "Rio Bonito",
         "uf": "Rio de Janeiro",
-        "valor": 32.8,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 32.8,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Maricá",
-        "uf": "Rio de Janeiro",
-        "valor": 32.4,
-        "hora": "07:45"
+        "valor": 34.6,
+        "hora": "08:41"
       },
       {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 32.3,
-        "hora": "07:45"
+        "valor": 34.5,
+        "hora": "08:41"
       },
       {
         "cidade": "Seropédica",
         "uf": "Rio de Janeiro",
-        "valor": 32.2,
-        "hora": "07:45"
+        "valor": 34.3,
+        "hora": "08:41"
       },
       {
-        "cidade": "Tamboril do Piauí",
-        "uf": "Piauí",
-        "valor": 32.2,
-        "hora": "07:45"
+        "cidade": "São Pedro da Aldeia",
+        "uf": "Rio de Janeiro",
+        "valor": 34.3,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 34.2,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 34.2,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "Queimados",
+        "uf": "Rio de Janeiro",
+        "valor": 34.2,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "Guapimirim",
+        "uf": "Rio de Janeiro",
+        "valor": 34,
+        "hora": "08:41"
       }
     ],
     "frias": [
@@ -878,10 +878,22 @@
     ],
     "sensacao": [
       {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 42.7,
+        "hora": "08:41"
+      },
+      {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
+        "valor": 41.9,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "São Gonçalo",
+        "uf": "Rio de Janeiro",
         "valor": 40.7,
-        "hora": "07:45"
+        "hora": "08:41"
       },
       {
         "cidade": "Mangaratiba",
@@ -890,52 +902,40 @@
         "hora": "07:45"
       },
       {
-        "cidade": "Angra dos Reis",
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 40.5,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "São Pedro da Aldeia",
         "uf": "Rio de Janeiro",
         "valor": 40,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Bertioga",
-        "uf": "São Paulo",
-        "valor": 38.2,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "São Vicente",
-        "uf": "São Paulo",
-        "valor": 37.5,
-        "hora": "07:45"
-      },
-      {
-        "cidade": "Pedro de Toledo",
-        "uf": "São Paulo",
-        "valor": 37.4,
-        "hora": "07:45"
+        "hora": "08:41"
       },
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 37.2,
-        "hora": "01:36"
+        "valor": 39.8,
+        "hora": "08:41"
+      },
+      {
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 39.3,
+        "hora": "08:41"
       },
       {
         "cidade": "Paraty",
         "uf": "Rio de Janeiro",
-        "valor": 36.9,
-        "hora": "06:36"
+        "valor": 38.7,
+        "hora": "08:41"
       },
       {
-        "cidade": "Rio de Janeiro",
+        "cidade": "Rio das Ostras",
         "uf": "Rio de Janeiro",
-        "valor": 36.9,
-        "hora": "07:45"
+        "valor": 38.7,
+        "hora": "08:41"
       }
     ]
   }
