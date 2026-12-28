@@ -1006,8 +1006,14 @@
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
+        "valor": 13.9,
+        "hora": "01:39"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
         "valor": 14.1,
-        "hora": "00:39"
+        "hora": "01:39"
       },
       {
         "cidade": "São Cristovão do Sul",
@@ -1016,10 +1022,22 @@
         "hora": "00:39"
       },
       {
-        "cidade": "Urupema",
+        "cidade": "Painel",
         "uf": "Santa Catarina",
         "valor": 14.6,
-        "hora": "00:39"
+        "hora": "01:39"
+      },
+      {
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 14.6,
+        "hora": "01:39"
+      },
+      {
+        "cidade": "Correia Pinto",
+        "uf": "Santa Catarina",
+        "valor": 14.9,
+        "hora": "01:39"
       },
       {
         "cidade": "Cambará do Sul",
@@ -1034,34 +1052,16 @@
         "hora": "00:39"
       },
       {
-        "cidade": "Correia Pinto",
-        "uf": "Santa Catarina",
-        "valor": 15,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Painel",
-        "uf": "Santa Catarina",
-        "valor": 15,
-        "hora": "00:39"
-      },
-      {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 15,
         "hora": "00:39"
       },
       {
-        "cidade": "Ponte Alta do Norte",
-        "uf": "Santa Catarina",
-        "valor": 15.2,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "São Joaquim",
-        "uf": "Santa Catarina",
-        "valor": 15.2,
-        "hora": "00:39"
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.1,
+        "hora": "01:39"
       }
     ],
     "sensacao": [
