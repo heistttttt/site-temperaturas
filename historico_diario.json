@@ -1006,8 +1006,8 @@
       {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
-        "valor": 13.6,
-        "hora": "03:42"
+        "valor": 13.5,
+        "hora": "04:42"
       },
       {
         "cidade": "Bom Jardim da Serra",
@@ -1042,26 +1042,26 @@
       {
         "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
+        "valor": 14.7,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 14.7,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
         "valor": 14.8,
-        "hora": "03:42"
+        "hora": "04:42"
       },
       {
         "cidade": "Correia Pinto",
         "uf": "Santa Catarina",
         "valor": 14.9,
         "hora": "01:39"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.9,
-        "hora": "03:42"
-      },
-      {
-        "cidade": "Canela",
-        "uf": "Rio Grande do Sul",
-        "valor": 15,
-        "hora": "00:39"
       }
     ],
     "sensacao": [
@@ -1080,8 +1080,8 @@
       {
         "cidade": "Salinópolis",
         "uf": "Pará",
-        "valor": 32.7,
-        "hora": "00:39"
+        "valor": 32.8,
+        "hora": "04:42"
       },
       {
         "cidade": "Duque de Caxias",
