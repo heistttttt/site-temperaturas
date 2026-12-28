@@ -1006,14 +1006,14 @@
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 13.9,
-        "hora": "01:39"
+        "valor": 13.8,
+        "hora": "02:38"
       },
       {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
-        "valor": 14.1,
-        "hora": "01:39"
+        "valor": 13.8,
+        "hora": "02:38"
       },
       {
         "cidade": "São Cristovão do Sul",
@@ -1024,8 +1024,8 @@
       {
         "cidade": "Painel",
         "uf": "Santa Catarina",
-        "valor": 14.6,
-        "hora": "01:39"
+        "valor": 14.4,
+        "hora": "02:38"
       },
       {
         "cidade": "São Joaquim",
@@ -1038,6 +1038,12 @@
         "uf": "Santa Catarina",
         "valor": 14.9,
         "hora": "01:39"
+      },
+      {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.9,
+        "hora": "02:38"
       },
       {
         "cidade": "Cambará do Sul",
@@ -1056,12 +1062,6 @@
         "uf": "Rio Grande do Sul",
         "valor": 15,
         "hora": "00:39"
-      },
-      {
-        "cidade": "Chuí",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.1,
-        "hora": "01:39"
       }
     ],
     "sensacao": [
