@@ -818,62 +818,62 @@
       {
         "cidade": "São Cristovão do Sul",
         "uf": "Santa Catarina",
-        "valor": 14.3,
-        "hora": "22:39"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.9,
-        "hora": "21:38"
+        "valor": 14.2,
+        "hora": "23:39"
       },
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 15,
-        "hora": "22:39"
+        "valor": 14.5,
+        "hora": "23:39"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.8,
+        "hora": "23:39"
       },
       {
         "cidade": "Ponte Alta do Norte",
         "uf": "Santa Catarina",
-        "valor": 15.2,
-        "hora": "22:39"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.3,
-        "hora": "21:38"
-      },
-      {
-        "cidade": "São Francisco de Paula",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.4,
-        "hora": "22:39"
+        "valor": 15,
+        "hora": "23:39"
       },
       {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
-        "valor": 15.6,
-        "hora": "04:37"
+        "valor": 15.1,
+        "hora": "23:39"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.2,
+        "hora": "23:39"
       },
       {
         "cidade": "Otacílio Costa",
         "uf": "Santa Catarina",
-        "valor": 15.7,
-        "hora": "22:39"
+        "valor": 15.2,
+        "hora": "23:39"
       },
       {
         "cidade": "Canela",
         "uf": "Rio Grande do Sul",
-        "valor": 15.8,
-        "hora": "22:39"
+        "valor": 15.3,
+        "hora": "23:39"
       },
       {
         "cidade": "Ponte Alta",
         "uf": "Santa Catarina",
-        "valor": 15.8,
-        "hora": "22:39"
+        "valor": 15.3,
+        "hora": "23:39"
+      },
+      {
+        "cidade": "Palmeira",
+        "uf": "Santa Catarina",
+        "valor": 15.3,
+        "hora": "23:39"
       }
     ],
     "sensacao": [
