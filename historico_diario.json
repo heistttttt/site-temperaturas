@@ -938,5 +938,193 @@
         "hora": "13:42"
       }
     ]
+  },
+  "2026-12-28": {
+    "quentes": [
+      {
+        "cidade": "Jacobina do Piauí",
+        "uf": "Piauí",
+        "valor": 31.5,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Dom Inocêncio",
+        "uf": "Piauí",
+        "valor": 31.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Elesbão Veloso",
+        "uf": "Piauí",
+        "valor": 31.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Caridade do Piauí",
+        "uf": "Piauí",
+        "valor": 31,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Acauã",
+        "uf": "Piauí",
+        "valor": 30.9,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "João Costa",
+        "uf": "Piauí",
+        "valor": 30.9,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 30.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Capitão Gervásio Oliveira",
+        "uf": "Piauí",
+        "valor": 30.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Nazaré do Piauí",
+        "uf": "Piauí",
+        "valor": 30.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Santa Cruz dos Milagres",
+        "uf": "Piauí",
+        "valor": 30.8,
+        "hora": "00:39"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 14.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "São Cristovão do Sul",
+        "uf": "Santa Catarina",
+        "valor": 14.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 14.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 15,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Canela",
+        "uf": "Rio Grande do Sul",
+        "valor": 15,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Correia Pinto",
+        "uf": "Santa Catarina",
+        "valor": 15,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Painel",
+        "uf": "Santa Catarina",
+        "valor": 15,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 15,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Ponte Alta do Norte",
+        "uf": "Santa Catarina",
+        "valor": 15.2,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 15.2,
+        "hora": "00:39"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Gouvelândia",
+        "uf": "Goiás",
+        "valor": 33.9,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Curuá",
+        "uf": "Pará",
+        "valor": 33.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Salinópolis",
+        "uf": "Pará",
+        "valor": 32.7,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Duque de Caxias",
+        "uf": "Rio de Janeiro",
+        "valor": 32.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 32.3,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Anaurilândia",
+        "uf": "Mato Grosso do Sul",
+        "valor": 32.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Buritama",
+        "uf": "São Paulo",
+        "valor": 32.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 32.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Faro",
+        "uf": "Pará",
+        "valor": 32.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Nhamundá",
+        "uf": "Amazonas",
+        "valor": 32.1,
+        "hora": "00:39"
+      }
+    ]
   }
 }
