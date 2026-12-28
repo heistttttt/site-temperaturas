@@ -944,62 +944,62 @@
       {
         "cidade": "Várzea da Palma",
         "uf": "Minas Gerais",
-        "valor": 34.5,
-        "hora": "08:39"
-      },
-      {
-        "cidade": "Presidente Kennedy",
-        "uf": "Espírito Santo",
-        "valor": 34.3,
-        "hora": "08:39"
+        "valor": 36.3,
+        "hora": "09:38"
       },
       {
         "cidade": "Serra do Ramalho",
         "uf": "Bahia",
-        "valor": 34.1,
-        "hora": "08:39"
+        "valor": 36.2,
+        "hora": "09:38"
       },
       {
-        "cidade": "Riachinho",
-        "uf": "Minas Gerais",
-        "valor": 33.9,
-        "hora": "08:39"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 33.9,
-        "hora": "08:39"
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 35.9,
+        "hora": "09:38"
       },
       {
         "cidade": "São Romão",
         "uf": "Minas Gerais",
-        "valor": 33.9,
-        "hora": "08:39"
+        "valor": 35.7,
+        "hora": "09:38"
       },
       {
-        "cidade": "Pedras de Maria da Cruz",
+        "cidade": "Riachinho",
         "uf": "Minas Gerais",
-        "valor": 33.5,
-        "hora": "08:39"
+        "valor": 35.4,
+        "hora": "09:38"
       },
       {
-        "cidade": "Ribeira do Piauí",
+        "cidade": "São João do Piauí",
         "uf": "Piauí",
-        "valor": 33.5,
-        "hora": "08:39"
-      },
-      {
-        "cidade": "Ponto Chique",
-        "uf": "Minas Gerais",
-        "valor": 33.5,
-        "hora": "08:39"
+        "valor": 35.4,
+        "hora": "09:38"
       },
       {
         "cidade": "Santa Maria da Vitória",
         "uf": "Bahia",
-        "valor": 33.5,
-        "hora": "08:39"
+        "valor": 35.4,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "São Félix do Coribe",
+        "uf": "Bahia",
+        "valor": 35.4,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "Sítio do Mato",
+        "uf": "Bahia",
+        "valor": 35.4,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "Verdelândia",
+        "uf": "Minas Gerais",
+        "valor": 35.4,
+        "hora": "09:38"
       }
     ],
     "frias": [
@@ -1066,64 +1066,64 @@
     ],
     "sensacao": [
       {
-        "cidade": "Presidente Kennedy",
-        "uf": "Espírito Santo",
-        "valor": 38.2,
-        "hora": "08:39"
-      },
-      {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 38,
-        "hora": "08:39"
+        "valor": 41,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 39.4,
+        "hora": "09:38"
       },
       {
         "cidade": "São Fidélis",
         "uf": "Rio de Janeiro",
-        "valor": 37.4,
-        "hora": "08:39"
+        "valor": 39.4,
+        "hora": "09:38"
       },
       {
         "cidade": "Silva Jardim",
         "uf": "Rio de Janeiro",
-        "valor": 37.2,
-        "hora": "08:39"
-      },
-      {
-        "cidade": "São José de Ubá",
-        "uf": "Rio de Janeiro",
-        "valor": 37,
-        "hora": "08:39"
+        "valor": 39.4,
+        "hora": "09:38"
       },
       {
         "cidade": "São Luís",
         "uf": "Maranhão",
-        "valor": 36.7,
-        "hora": "08:39"
+        "valor": 39,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 38.7,
+        "hora": "09:38"
+      },
+      {
+        "cidade": "São José de Ubá",
+        "uf": "Rio de Janeiro",
+        "valor": 38.6,
+        "hora": "09:38"
       },
       {
         "cidade": "Salinópolis",
         "uf": "Pará",
-        "valor": 36.2,
-        "hora": "08:39"
+        "valor": 38.4,
+        "hora": "09:38"
       },
       {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 36.2,
-        "hora": "08:39"
+        "cidade": "Itapemirim",
+        "uf": "Espírito Santo",
+        "valor": 38.2,
+        "hora": "09:38"
       },
       {
-        "cidade": "Quissamã",
-        "uf": "Rio de Janeiro",
-        "valor": 36.1,
-        "hora": "08:39"
-      },
-      {
-        "cidade": "São Francisco de Itabapoana",
-        "uf": "Rio de Janeiro",
-        "valor": 36,
-        "hora": "08:39"
+        "cidade": "Marataízes",
+        "uf": "Espírito Santo",
+        "valor": 38.2,
+        "hora": "09:38"
       }
     ]
   }
