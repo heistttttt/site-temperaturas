@@ -1080,8 +1080,20 @@
       {
         "cidade": "Salinópolis",
         "uf": "Pará",
+        "valor": 33.1,
+        "hora": "06:42"
+      },
+      {
+        "cidade": "São Fidélis",
+        "uf": "Rio de Janeiro",
         "valor": 32.8,
-        "hora": "04:42"
+        "hora": "06:42"
+      },
+      {
+        "cidade": "São Luís",
+        "uf": "Maranhão",
+        "valor": 32.7,
+        "hora": "06:42"
       },
       {
         "cidade": "Duque de Caxias",
@@ -1090,40 +1102,28 @@
         "hora": "00:39"
       },
       {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 32.3,
-        "hora": "00:39"
+        "cidade": "São Pedro da Aldeia",
+        "uf": "Rio de Janeiro",
+        "valor": 32.6,
+        "hora": "06:42"
       },
       {
-        "cidade": "Anaurilândia",
-        "uf": "Mato Grosso do Sul",
-        "valor": 32.1,
-        "hora": "00:39"
+        "cidade": "Paço do Lumiar",
+        "uf": "Maranhão",
+        "valor": 32.5,
+        "hora": "06:42"
       },
       {
-        "cidade": "Buritama",
-        "uf": "São Paulo",
-        "valor": 32.1,
-        "hora": "00:39"
+        "cidade": "Raposa",
+        "uf": "Maranhão",
+        "valor": 32.5,
+        "hora": "06:42"
       },
       {
-        "cidade": "Emilianópolis",
-        "uf": "São Paulo",
-        "valor": 32.1,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Faro",
-        "uf": "Pará",
-        "valor": 32.1,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Nhamundá",
-        "uf": "Amazonas",
-        "valor": 32.1,
-        "hora": "00:39"
+        "cidade": "São José de Ribamar",
+        "uf": "Maranhão",
+        "valor": 32.5,
+        "hora": "06:42"
       }
     ]
   }
