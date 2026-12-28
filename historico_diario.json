@@ -942,6 +942,12 @@
   "2026-12-28": {
     "quentes": [
       {
+        "cidade": "Araçuaí",
+        "uf": "Minas Gerais",
+        "valor": 39.8,
+        "hora": "14:41"
+      },
+      {
         "cidade": "Juazeiro do Piauí",
         "uf": "Piauí",
         "valor": 39.7,
@@ -960,16 +966,28 @@
         "hora": "13:45"
       },
       {
-        "cidade": "Araçuaí",
+        "cidade": "Galiléia",
         "uf": "Minas Gerais",
-        "valor": 39.4,
-        "hora": "13:45"
+        "valor": 39.6,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Jampruca",
+        "uf": "Minas Gerais",
+        "valor": 39.6,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Icó",
+        "uf": "Ceará",
+        "valor": 39.5,
+        "hora": "14:41"
       },
       {
         "cidade": "Patos",
         "uf": "Paraíba",
-        "valor": 39.3,
-        "hora": "13:45"
+        "valor": 39.4,
+        "hora": "14:41"
       },
       {
         "cidade": "São José de Espinharas",
@@ -981,24 +999,6 @@
         "cidade": "Santa Cruz do Piauí",
         "uf": "Piauí",
         "valor": 39.2,
-        "hora": "13:45"
-      },
-      {
-        "cidade": "Jenipapo de Minas",
-        "uf": "Minas Gerais",
-        "valor": 39.2,
-        "hora": "13:45"
-      },
-      {
-        "cidade": "Matias Cardoso",
-        "uf": "Minas Gerais",
-        "valor": 39.2,
-        "hora": "13:45"
-      },
-      {
-        "cidade": "Aroeiras do Itaim",
-        "uf": "Piauí",
-        "valor": 39.1,
         "hora": "13:45"
       }
     ],
@@ -1114,16 +1114,16 @@
         "hora": "12:36"
       },
       {
-        "cidade": "Ladário",
+        "cidade": "Miranda",
         "uf": "Mato Grosso do Sul",
-        "valor": 41,
-        "hora": "13:45"
+        "valor": 41.6,
+        "hora": "14:41"
       },
       {
         "cidade": "Rio Negro",
         "uf": "Mato Grosso do Sul",
-        "valor": 40.9,
-        "hora": "13:45"
+        "valor": 41.3,
+        "hora": "14:41"
       }
     ]
   }
