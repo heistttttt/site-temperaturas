@@ -942,64 +942,64 @@
   "2026-12-28": {
     "quentes": [
       {
+        "cidade": "Juazeiro do Piauí",
+        "uf": "Piauí",
+        "valor": 39.7,
+        "hora": "13:45"
+      },
+      {
         "cidade": "São Geraldo do Baixio",
         "uf": "Minas Gerais",
+        "valor": 39.6,
+        "hora": "13:45"
+      },
+      {
+        "cidade": "Novo Santo Antônio",
+        "uf": "Piauí",
+        "valor": 39.6,
+        "hora": "13:45"
+      },
+      {
+        "cidade": "Araçuaí",
+        "uf": "Minas Gerais",
+        "valor": 39.4,
+        "hora": "13:45"
+      },
+      {
+        "cidade": "Patos",
+        "uf": "Paraíba",
         "valor": 39.3,
-        "hora": "12:36"
+        "hora": "13:45"
       },
       {
         "cidade": "São José de Espinharas",
         "uf": "Paraíba",
-        "valor": 38.9,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 38.6,
-        "hora": "12:36"
+        "valor": 39.2,
+        "hora": "13:45"
       },
       {
         "cidade": "Santa Cruz do Piauí",
         "uf": "Piauí",
-        "valor": 38.6,
-        "hora": "12:36"
+        "valor": 39.2,
+        "hora": "13:45"
       },
       {
-        "cidade": "São Francisco do Oeste",
-        "uf": "Rio Grande do Norte",
-        "valor": 38.6,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "Várzea da Palma",
+        "cidade": "Jenipapo de Minas",
         "uf": "Minas Gerais",
-        "valor": 38.5,
-        "hora": "12:36"
+        "valor": 39.2,
+        "hora": "13:45"
+      },
+      {
+        "cidade": "Matias Cardoso",
+        "uf": "Minas Gerais",
+        "valor": 39.2,
+        "hora": "13:45"
       },
       {
         "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "Verdelândia",
-        "uf": "Minas Gerais",
-        "valor": 38.5,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "São João do Jaguaribe",
-        "uf": "Ceará",
-        "valor": 38.5,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "Santa Cruz dos Milagres",
-        "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "12:36"
+        "valor": 39.1,
+        "hora": "13:45"
       }
     ],
     "frias": [
@@ -1066,6 +1066,18 @@
     ],
     "sensacao": [
       {
+        "cidade": "Colares",
+        "uf": "Pará",
+        "valor": 48.3,
+        "hora": "13:45"
+      },
+      {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 47.3,
+        "hora": "13:45"
+      },
+      {
         "cidade": "Jijoca de Jericoacoara",
         "uf": "Ceará",
         "valor": 46.4,
@@ -1076,18 +1088,6 @@
         "uf": "Rio de Janeiro",
         "valor": 46.2,
         "hora": "11:36"
-      },
-      {
-        "cidade": "Galinhos",
-        "uf": "Rio Grande do Norte",
-        "valor": 46.2,
-        "hora": "12:36"
-      },
-      {
-        "cidade": "Colares",
-        "uf": "Pará",
-        "valor": 45.2,
-        "hora": "12:36"
       },
       {
         "cidade": "Macau",
@@ -1114,16 +1114,16 @@
         "hora": "12:36"
       },
       {
-        "cidade": "Rio Negro",
+        "cidade": "Ladário",
         "uf": "Mato Grosso do Sul",
-        "valor": 40.4,
-        "hora": "12:36"
+        "valor": 41,
+        "hora": "13:45"
       },
       {
-        "cidade": "Santo Antônio de Pádua",
-        "uf": "Rio de Janeiro",
-        "valor": 40.4,
-        "hora": "12:36"
+        "cidade": "Rio Negro",
+        "uf": "Mato Grosso do Sul",
+        "valor": 40.9,
+        "hora": "13:45"
       }
     ]
   }
