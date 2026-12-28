@@ -942,16 +942,16 @@
   "2026-12-28": {
     "quentes": [
       {
+        "cidade": "Juazeiro do Piauí",
+        "uf": "Piauí",
+        "valor": 39.9,
+        "hora": "15:41"
+      },
+      {
         "cidade": "Araçuaí",
         "uf": "Minas Gerais",
         "valor": 39.8,
         "hora": "14:41"
-      },
-      {
-        "cidade": "Juazeiro do Piauí",
-        "uf": "Piauí",
-        "valor": 39.7,
-        "hora": "13:45"
       },
       {
         "cidade": "São Geraldo do Baixio",
@@ -984,6 +984,12 @@
         "hora": "14:41"
       },
       {
+        "cidade": "Jaíba",
+        "uf": "Minas Gerais",
+        "valor": 39.5,
+        "hora": "15:41"
+      },
+      {
         "cidade": "Patos",
         "uf": "Paraíba",
         "valor": 39.4,
@@ -992,12 +998,6 @@
       {
         "cidade": "São José de Espinharas",
         "uf": "Paraíba",
-        "valor": 39.2,
-        "hora": "13:45"
-      },
-      {
-        "cidade": "Santa Cruz do Piauí",
-        "uf": "Piauí",
         "valor": 39.2,
         "hora": "13:45"
       }
