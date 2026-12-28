@@ -1004,16 +1004,22 @@
     ],
     "frias": [
       {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 13.6,
+        "hora": "03:42"
+      },
+      {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
         "valor": 13.8,
         "hora": "02:38"
       },
       {
-        "cidade": "Urupema",
+        "cidade": "Painel",
         "uf": "Santa Catarina",
-        "valor": 13.8,
-        "hora": "02:38"
+        "valor": 14.3,
+        "hora": "03:42"
       },
       {
         "cidade": "São Cristovão do Sul",
@@ -1022,16 +1028,22 @@
         "hora": "00:39"
       },
       {
-        "cidade": "Painel",
-        "uf": "Santa Catarina",
-        "valor": 14.4,
-        "hora": "02:38"
-      },
-      {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
+        "valor": 14.5,
+        "hora": "03:42"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
         "valor": 14.6,
-        "hora": "01:39"
+        "hora": "03:42"
+      },
+      {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.8,
+        "hora": "03:42"
       },
       {
         "cidade": "Correia Pinto",
@@ -1040,25 +1052,13 @@
         "hora": "01:39"
       },
       {
-        "cidade": "Chuí",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.9,
-        "hora": "02:38"
-      },
-      {
         "cidade": "Cambará do Sul",
         "uf": "Rio Grande do Sul",
-        "valor": 15,
-        "hora": "00:39"
+        "valor": 14.9,
+        "hora": "03:42"
       },
       {
         "cidade": "Canela",
-        "uf": "Rio Grande do Sul",
-        "valor": 15,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 15,
         "hora": "00:39"
