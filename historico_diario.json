@@ -1216,16 +1216,28 @@
         "hora": "00:42"
       },
       {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 16.3,
+        "hora": "02:37"
+      },
+      {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 16.5,
         "hora": "01:42"
       },
       {
-        "cidade": "Piatã",
+        "cidade": "Barra da Estiva",
         "uf": "Bahia",
-        "valor": 16.7,
-        "hora": "01:42"
+        "valor": 16.5,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 16.9,
+        "hora": "02:37"
       },
       {
         "cidade": "Campos do Jordão",
@@ -1234,22 +1246,10 @@
         "hora": "00:42"
       },
       {
-        "cidade": "Barra da Estiva",
-        "uf": "Bahia",
-        "valor": 17.2,
-        "hora": "01:42"
-      },
-      {
-        "cidade": "Ibicoara",
+        "cidade": "Boninal",
         "uf": "Bahia",
         "valor": 17.3,
-        "hora": "01:42"
-      },
-      {
-        "cidade": "Urubici",
-        "uf": "Santa Catarina",
-        "valor": 17.4,
-        "hora": "00:42"
+        "hora": "02:37"
       }
     ],
     "sensacao": [
