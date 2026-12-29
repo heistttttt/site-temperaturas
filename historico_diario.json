@@ -1198,6 +1198,12 @@
         "hora": "00:42"
       },
       {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 15.7,
+        "hora": "03:39"
+      },
+      {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 15.9,
@@ -1216,10 +1222,10 @@
         "hora": "00:42"
       },
       {
-        "cidade": "Piatã",
+        "cidade": "Barra da Estiva",
         "uf": "Bahia",
-        "valor": 16.3,
-        "hora": "02:37"
+        "valor": 16.2,
+        "hora": "03:39"
       },
       {
         "cidade": "São José dos Ausentes",
@@ -1228,28 +1234,22 @@
         "hora": "01:42"
       },
       {
-        "cidade": "Barra da Estiva",
-        "uf": "Bahia",
-        "valor": 16.5,
-        "hora": "02:37"
-      },
-      {
         "cidade": "Ibicoara",
         "uf": "Bahia",
-        "valor": 16.9,
-        "hora": "02:37"
-      },
-      {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 17,
-        "hora": "00:42"
+        "valor": 16.5,
+        "hora": "03:39"
       },
       {
         "cidade": "Boninal",
         "uf": "Bahia",
-        "valor": 17.3,
-        "hora": "02:37"
+        "valor": 16.6,
+        "hora": "03:39"
+      },
+      {
+        "cidade": "Mucugê",
+        "uf": "Bahia",
+        "valor": 16.8,
+        "hora": "03:39"
       }
     ],
     "sensacao": [
