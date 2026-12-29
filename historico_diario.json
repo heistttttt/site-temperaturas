@@ -1204,6 +1204,18 @@
         "hora": "00:42"
       },
       {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 15.7,
+        "hora": "05:39"
+      },
+      {
+        "cidade": "Boninal",
+        "uf": "Bahia",
+        "valor": 15.8,
+        "hora": "05:39"
+      },
+      {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 15.9,
@@ -1222,12 +1234,6 @@
         "hora": "04:43"
       },
       {
-        "cidade": "Boninal",
-        "uf": "Bahia",
-        "valor": 16.1,
-        "hora": "04:43"
-      },
-      {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
         "valor": 16.2,
@@ -1238,12 +1244,6 @@
         "uf": "Santa Catarina",
         "valor": 16.2,
         "hora": "00:42"
-      },
-      {
-        "cidade": "Ibicoara",
-        "uf": "Bahia",
-        "valor": 16.2,
-        "hora": "04:43"
       },
       {
         "cidade": "São José dos Ausentes",
