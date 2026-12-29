@@ -1296,6 +1296,12 @@
         "hora": "00:42"
       },
       {
+        "cidade": "Paulino Neves",
+        "uf": "Maranhão",
+        "valor": 33.9,
+        "hora": "06:45"
+      },
+      {
         "cidade": "Nhamundá",
         "uf": "Amazonas",
         "valor": 33.8,
@@ -1305,12 +1311,6 @@
         "cidade": "Zacarias",
         "uf": "São Paulo",
         "valor": 33.8,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Óbidos",
-        "uf": "Pará",
-        "valor": 33.6,
         "hora": "00:42"
       }
     ]
