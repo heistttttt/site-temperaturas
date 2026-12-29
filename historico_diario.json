@@ -1132,61 +1132,61 @@
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 40.3,
-        "hora": "13:36"
+        "valor": 40.5,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Floriano",
+        "uf": "Piauí",
+        "valor": 40.2,
+        "hora": "14:37"
       },
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 40,
-        "hora": "13:36"
-      },
-      {
-        "cidade": "Ribeira do Piauí",
-        "uf": "Piauí",
-        "valor": 39.7,
-        "hora": "13:36"
+        "valor": 40.1,
+        "hora": "14:37"
       },
       {
         "cidade": "Arraial",
         "uf": "Piauí",
-        "valor": 39.7,
-        "hora": "13:36"
-      },
-      {
-        "cidade": "Emilianópolis",
-        "uf": "São Paulo",
-        "valor": 39.7,
-        "hora": "13:36"
+        "valor": 40,
+        "hora": "14:37"
       },
       {
         "cidade": "Santa Rosa do Piauí",
         "uf": "Piauí",
-        "valor": 39.6,
-        "hora": "13:36"
+        "valor": 39.9,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Ribeira do Piauí",
+        "uf": "Piauí",
+        "valor": 39.8,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 39.8,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Caiabu",
+        "uf": "São Paulo",
+        "valor": 39.8,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Olho d'Água",
+        "uf": "Paraíba",
+        "valor": 39.7,
+        "hora": "14:37"
       },
       {
         "cidade": "São José do Brejo do Cruz",
         "uf": "Paraíba",
         "valor": 39.6,
-        "hora": "13:36"
-      },
-      {
-        "cidade": "São Francisco do Piauí",
-        "uf": "Piauí",
-        "valor": 39.5,
-        "hora": "13:36"
-      },
-      {
-        "cidade": "São Miguel do Fidalgo",
-        "uf": "Piauí",
-        "valor": 39.5,
-        "hora": "13:36"
-      },
-      {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 39.4,
         "hora": "13:36"
       }
     ],
@@ -1298,20 +1298,20 @@
       {
         "cidade": "Sete Barras",
         "uf": "São Paulo",
-        "valor": 44.4,
-        "hora": "13:36"
+        "valor": 45.3,
+        "hora": "14:37"
+      },
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 44.3,
+        "hora": "14:37"
       },
       {
         "cidade": "São Gonçalo",
         "uf": "Rio de Janeiro",
         "valor": 44.1,
         "hora": "11:37"
-      },
-      {
-        "cidade": "Grossos",
-        "uf": "Rio Grande do Norte",
-        "valor": 44.1,
-        "hora": "13:36"
       }
     ]
   }
