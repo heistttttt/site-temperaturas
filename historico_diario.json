@@ -1132,62 +1132,62 @@
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 38.8,
-        "hora": "11:37"
+        "valor": 39.8,
+        "hora": "12:37"
       },
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 38.6,
-        "hora": "11:37"
+        "valor": 39.6,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 39.1,
+        "hora": "12:37"
       },
       {
         "cidade": "São Francisco do Piauí",
         "uf": "Piauí",
-        "valor": 38.1,
-        "hora": "11:37"
+        "valor": 39,
+        "hora": "12:37"
       },
       {
         "cidade": "Pedra Branca",
         "uf": "Paraíba",
-        "valor": 38.1,
-        "hora": "11:37"
+        "valor": 39,
+        "hora": "12:37"
       },
       {
         "cidade": "Santana dos Garrotes",
         "uf": "Paraíba",
-        "valor": 38.1,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Sussuapara",
-        "uf": "Piauí",
-        "valor": 38.1,
-        "hora": "11:37"
+        "valor": 39,
+        "hora": "12:37"
       },
       {
         "cidade": "Ribeira do Piauí",
         "uf": "Piauí",
-        "valor": 38,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "São José do Peixe",
-        "uf": "Piauí",
-        "valor": 38,
-        "hora": "11:37"
+        "valor": 38.9,
+        "hora": "12:37"
       },
       {
         "cidade": "Santa Rosa do Piauí",
         "uf": "Piauí",
-        "valor": 37.9,
-        "hora": "11:37"
+        "valor": 38.9,
+        "hora": "12:37"
       },
       {
-        "cidade": "Santa Cruz do Piauí",
+        "cidade": "Piancó",
+        "uf": "Paraíba",
+        "valor": 38.9,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "São Miguel do Fidalgo",
         "uf": "Piauí",
-        "valor": 37.9,
-        "hora": "11:37"
+        "valor": 38.9,
+        "hora": "12:37"
       }
     ],
     "frias": [
@@ -1254,16 +1254,46 @@
     ],
     "sensacao": [
       {
+        "cidade": "Macau",
+        "uf": "Rio Grande do Norte",
+        "valor": 51.5,
+        "hora": "12:37"
+      },
+      {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 49.2,
-        "hora": "11:37"
+        "valor": 51.4,
+        "hora": "12:37"
       },
       {
         "cidade": "Jijoca de Jericoacoara",
         "uf": "Ceará",
+        "valor": 46.3,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 45.5,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "Cajueiro da Praia",
+        "uf": "Piauí",
+        "valor": 45.4,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "Colares",
+        "uf": "Pará",
+        "valor": 45,
+        "hora": "12:37"
+      },
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
         "valor": 44.9,
-        "hora": "11:37"
+        "hora": "12:37"
       },
       {
         "cidade": "São Gonçalo",
@@ -1278,40 +1308,10 @@
         "hora": "11:37"
       },
       {
-        "cidade": "Rio de Janeiro",
-        "uf": "Rio de Janeiro",
-        "valor": 43.1,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Galinhos",
-        "uf": "Rio Grande do Norte",
-        "valor": 43.1,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Macau",
-        "uf": "Rio Grande do Norte",
-        "valor": 42.6,
-        "hora": "11:37"
-      },
-      {
         "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
-        "valor": 42.2,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Bertioga",
-        "uf": "São Paulo",
-        "valor": 42,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Guapimirim",
-        "uf": "Rio de Janeiro",
-        "valor": 41.2,
-        "hora": "11:37"
+        "valor": 43,
+        "hora": "12:37"
       }
     ]
   }
