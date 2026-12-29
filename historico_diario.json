@@ -1132,62 +1132,62 @@
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 39.8,
-        "hora": "12:37"
+        "valor": 40.3,
+        "hora": "13:36"
       },
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 39.6,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 39.1,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "São Francisco do Piauí",
-        "uf": "Piauí",
-        "valor": 39,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "Pedra Branca",
-        "uf": "Paraíba",
-        "valor": 39,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "Santana dos Garrotes",
-        "uf": "Paraíba",
-        "valor": 39,
-        "hora": "12:37"
+        "valor": 40,
+        "hora": "13:36"
       },
       {
         "cidade": "Ribeira do Piauí",
         "uf": "Piauí",
-        "valor": 38.9,
-        "hora": "12:37"
+        "valor": 39.7,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Arraial",
+        "uf": "Piauí",
+        "valor": 39.7,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 39.7,
+        "hora": "13:36"
       },
       {
         "cidade": "Santa Rosa do Piauí",
         "uf": "Piauí",
-        "valor": 38.9,
-        "hora": "12:37"
+        "valor": 39.6,
+        "hora": "13:36"
       },
       {
-        "cidade": "Piancó",
+        "cidade": "São José do Brejo do Cruz",
         "uf": "Paraíba",
-        "valor": 38.9,
-        "hora": "12:37"
+        "valor": 39.6,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "São Francisco do Piauí",
+        "uf": "Piauí",
+        "valor": 39.5,
+        "hora": "13:36"
       },
       {
         "cidade": "São Miguel do Fidalgo",
         "uf": "Piauí",
-        "valor": 38.9,
-        "hora": "12:37"
+        "valor": 39.5,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 39.4,
+        "hora": "13:36"
       }
     ],
     "frias": [
@@ -1256,26 +1256,32 @@
       {
         "cidade": "Macau",
         "uf": "Rio Grande do Norte",
-        "valor": 51.5,
-        "hora": "12:37"
+        "valor": 52.1,
+        "hora": "13:36"
       },
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 51.4,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "Jijoca de Jericoacoara",
-        "uf": "Ceará",
-        "valor": 46.3,
-        "hora": "12:37"
+        "valor": 51.9,
+        "hora": "13:36"
       },
       {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
-        "valor": 45.5,
-        "hora": "12:37"
+        "valor": 48.9,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Jijoca de Jericoacoara",
+        "uf": "Ceará",
+        "valor": 48.5,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Colares",
+        "uf": "Pará",
+        "valor": 47.1,
+        "hora": "13:36"
       },
       {
         "cidade": "Cajueiro da Praia",
@@ -1284,16 +1290,16 @@
         "hora": "12:37"
       },
       {
-        "cidade": "Colares",
-        "uf": "Pará",
-        "valor": 45,
-        "hora": "12:37"
-      },
-      {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 44.9,
-        "hora": "12:37"
+        "valor": 45.3,
+        "hora": "13:36"
+      },
+      {
+        "cidade": "Sete Barras",
+        "uf": "São Paulo",
+        "valor": 44.4,
+        "hora": "13:36"
       },
       {
         "cidade": "São Gonçalo",
@@ -1302,16 +1308,10 @@
         "hora": "11:37"
       },
       {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 44,
-        "hora": "11:37"
-      },
-      {
-        "cidade": "Pedro de Toledo",
-        "uf": "São Paulo",
-        "valor": 43,
-        "hora": "12:37"
+        "cidade": "Grossos",
+        "uf": "Rio Grande do Norte",
+        "valor": 44.1,
+        "hora": "13:36"
       }
     ]
   }
