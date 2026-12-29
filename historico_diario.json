@@ -1192,22 +1192,40 @@
     ],
     "frias": [
       {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 15.3,
+        "hora": "04:43"
+      },
+      {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
         "valor": 15.7,
         "hora": "00:42"
       },
       {
-        "cidade": "Piatã",
-        "uf": "Bahia",
-        "valor": 15.7,
-        "hora": "03:39"
-      },
-      {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 15.9,
         "hora": "00:42"
+      },
+      {
+        "cidade": "Mucugê",
+        "uf": "Bahia",
+        "valor": 15.9,
+        "hora": "04:43"
+      },
+      {
+        "cidade": "Barra da Estiva",
+        "uf": "Bahia",
+        "valor": 16,
+        "hora": "04:43"
+      },
+      {
+        "cidade": "Boninal",
+        "uf": "Bahia",
+        "valor": 16.1,
+        "hora": "04:43"
       },
       {
         "cidade": "Bom Jardim da Serra",
@@ -1222,34 +1240,16 @@
         "hora": "00:42"
       },
       {
-        "cidade": "Barra da Estiva",
+        "cidade": "Ibicoara",
         "uf": "Bahia",
         "valor": 16.2,
-        "hora": "03:39"
+        "hora": "04:43"
       },
       {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 16.5,
         "hora": "01:42"
-      },
-      {
-        "cidade": "Ibicoara",
-        "uf": "Bahia",
-        "valor": 16.5,
-        "hora": "03:39"
-      },
-      {
-        "cidade": "Boninal",
-        "uf": "Bahia",
-        "valor": 16.6,
-        "hora": "03:39"
-      },
-      {
-        "cidade": "Mucugê",
-        "uf": "Bahia",
-        "valor": 16.8,
-        "hora": "03:39"
       }
     ],
     "sensacao": [
