@@ -1132,62 +1132,62 @@
       {
         "cidade": "São Francisco do Piauí",
         "uf": "Piauí",
-        "valor": 34.2,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "São José do Peixe",
-        "uf": "Piauí",
-        "valor": 33.7,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santa Rosa do Piauí",
-        "uf": "Piauí",
-        "valor": 33.5,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santa Cruz do Piauí",
-        "uf": "Piauí",
-        "valor": 33.4,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Ribeira do Piauí",
-        "uf": "Piauí",
-        "valor": 33.4,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "São Miguel do Fidalgo",
-        "uf": "Piauí",
-        "valor": 33.4,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Wall Ferraz",
-        "uf": "Piauí",
-        "valor": 33.3,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santo Inácio do Piauí",
-        "uf": "Piauí",
-        "valor": 33.1,
-        "hora": "08:37"
+        "valor": 35.7,
+        "hora": "09:40"
       },
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 33,
-        "hora": "08:37"
+        "valor": 35.6,
+        "hora": "09:40"
       },
       {
-        "cidade": "Aroeiras do Itaim",
+        "cidade": "Oeiras",
         "uf": "Piauí",
-        "valor": 33,
-        "hora": "08:37"
+        "valor": 35.5,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "São José do Peixe",
+        "uf": "Piauí",
+        "valor": 35.4,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Santa Rosa do Piauí",
+        "uf": "Piauí",
+        "valor": 35.4,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 35.3,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "São João do Pau d'Alho",
+        "uf": "São Paulo",
+        "valor": 35.3,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "São Miguel do Fidalgo",
+        "uf": "Piauí",
+        "valor": 35.2,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Nazaré do Piauí",
+        "uf": "Piauí",
+        "valor": 35.2,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 35.2,
+        "hora": "09:40"
       }
     ],
     "frias": [
@@ -1256,62 +1256,62 @@
       {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
-        "valor": 38.2,
-        "hora": "08:37"
+        "valor": 41.3,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 40.8,
+        "hora": "09:40"
       },
       {
         "cidade": "São Vicente",
         "uf": "São Paulo",
-        "valor": 38,
-        "hora": "08:37"
+        "valor": 39.8,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Bertioga",
+        "uf": "São Paulo",
+        "valor": 39.8,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Pedro de Toledo",
+        "uf": "São Paulo",
+        "valor": 39.2,
+        "hora": "09:40"
       },
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 37.1,
-        "hora": "08:37"
+        "valor": 39.1,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 39.1,
+        "hora": "09:40"
+      },
+      {
+        "cidade": "São Gonçalo",
+        "uf": "Rio de Janeiro",
+        "valor": 38.8,
+        "hora": "09:40"
       },
       {
         "cidade": "Presidente Juscelino",
         "uf": "Maranhão",
-        "valor": 37,
-        "hora": "08:37"
+        "valor": 38.6,
+        "hora": "09:40"
       },
       {
         "cidade": "Santa Rita",
         "uf": "Maranhão",
-        "valor": 36.7,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "São João Batista",
-        "uf": "Maranhão",
-        "valor": 36.6,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Pinheiro",
-        "uf": "Maranhão",
-        "valor": 36.6,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Rosário",
-        "uf": "Maranhão",
-        "valor": 36.6,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santo Antônio do Aracanguá",
-        "uf": "São Paulo",
-        "valor": 36.6,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santos",
-        "uf": "São Paulo",
-        "valor": 36.6,
-        "hora": "08:37"
+        "valor": 38.6,
+        "hora": "09:40"
       }
     ]
   }
