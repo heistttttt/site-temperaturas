@@ -1130,10 +1130,28 @@
   "2026-12-29": {
     "quentes": [
       {
+        "cidade": "São Francisco do Piauí",
+        "uf": "Piauí",
+        "valor": 32.7,
+        "hora": "07:39"
+      },
+      {
         "cidade": "Rubinéia",
         "uf": "São Paulo",
         "valor": 32.3,
         "hora": "00:42"
+      },
+      {
+        "cidade": "São José do Peixe",
+        "uf": "Piauí",
+        "valor": 32,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Oeiras",
+        "uf": "Piauí",
+        "valor": 31.9,
+        "hora": "07:39"
       },
       {
         "cidade": "Cajazeiras do Piauí",
@@ -1142,52 +1160,34 @@
         "hora": "00:42"
       },
       {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Santa Rosa do Piauí",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:39"
+      },
+      {
         "cidade": "Arraial",
         "uf": "Piauí",
         "valor": 31.6,
         "hora": "00:42"
       },
       {
-        "cidade": "Santa Cruz dos Milagres",
+        "cidade": "Ribeira do Piauí",
         "uf": "Piauí",
-        "valor": 31.5,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Brejo do Piauí",
-        "uf": "Piauí",
-        "valor": 31.4,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Conceição do Canindé",
-        "uf": "Piauí",
-        "valor": 31.3,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "São Francisco do Piauí",
-        "uf": "Piauí",
-        "valor": 31.3,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Canto do Buriti",
-        "uf": "Piauí",
-        "valor": 31.1,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Elesbão Veloso",
-        "uf": "Piauí",
-        "valor": 31.1,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 31,
-        "hora": "00:42"
+        "valor": 31.6,
+        "hora": "07:39"
       }
     ],
     "frias": [
@@ -1272,46 +1272,46 @@
         "hora": "00:42"
       },
       {
-        "cidade": "Itapura",
-        "uf": "São Paulo",
-        "valor": 34.6,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Ilha Solteira",
-        "uf": "São Paulo",
-        "valor": 34.5,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Oriximiná",
-        "uf": "Pará",
-        "valor": 34.4,
-        "hora": "00:42"
-      },
-      {
-        "cidade": "Faro",
-        "uf": "Pará",
-        "valor": 34,
-        "hora": "00:42"
-      },
-      {
         "cidade": "Paulino Neves",
         "uf": "Maranhão",
-        "valor": 33.9,
-        "hora": "06:45"
+        "valor": 35.2,
+        "hora": "07:39"
       },
       {
-        "cidade": "Nhamundá",
-        "uf": "Amazonas",
-        "valor": 33.8,
-        "hora": "00:42"
+        "cidade": "Primeira Cruz",
+        "uf": "Maranhão",
+        "valor": 34.9,
+        "hora": "07:39"
       },
       {
-        "cidade": "Zacarias",
-        "uf": "São Paulo",
-        "valor": 33.8,
-        "hora": "00:42"
+        "cidade": "São Luís",
+        "uf": "Maranhão",
+        "valor": 34.9,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 34.9,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Santo Amaro do Maranhão",
+        "uf": "Maranhão",
+        "valor": 34.8,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "Tutóia",
+        "uf": "Maranhão",
+        "valor": 34.8,
+        "hora": "07:39"
+      },
+      {
+        "cidade": "São João Batista",
+        "uf": "Maranhão",
+        "valor": 34.7,
+        "hora": "07:39"
       }
     ]
   }
