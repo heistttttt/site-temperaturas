@@ -1460,6 +1460,12 @@
         "hora": "13:37"
       },
       {
+        "cidade": "Miracatu",
+        "uf": "São Paulo",
+        "valor": 51.3,
+        "hora": "18:38"
+      },
+      {
         "cidade": "Schroeder",
         "uf": "Santa Catarina",
         "valor": 51.2,
@@ -1494,12 +1500,6 @@
         "uf": "Santa Catarina",
         "valor": 49.6,
         "hora": "14:41"
-      },
-      {
-        "cidade": "Garuva",
-        "uf": "Santa Catarina",
-        "valor": 49.4,
-        "hora": "16:39"
       }
     ]
   }
