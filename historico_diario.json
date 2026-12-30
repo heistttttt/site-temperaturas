@@ -1484,14 +1484,14 @@
         "hora": "13:37"
       },
       {
-        "cidade": "Timbó",
-        "uf": "Santa Catarina",
-        "valor": 49.6,
-        "hora": "14:41"
-      },
-      {
         "cidade": "Morretes",
         "uf": "Paraná",
+        "valor": 49.7,
+        "hora": "17:38"
+      },
+      {
+        "cidade": "Timbó",
+        "uf": "Santa Catarina",
         "valor": 49.6,
         "hora": "14:41"
       },
