@@ -1382,8 +1382,20 @@
       {
         "cidade": "Piatã",
         "uf": "Bahia",
-        "valor": 17.8,
-        "hora": "00:39"
+        "valor": 17.3,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 17.9,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 18.2,
+        "hora": "01:38"
       },
       {
         "cidade": "São Joaquim",
@@ -1392,51 +1404,39 @@
         "hora": "00:39"
       },
       {
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 18.3,
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Bocaina de Minas",
+        "uf": "Minas Gerais",
+        "valor": 18.3,
+        "hora": "01:38"
+      },
+      {
         "cidade": "Barra da Estiva",
         "uf": "Bahia",
         "valor": 18.4,
         "hora": "00:39"
       },
       {
-        "cidade": "Matos Costa",
+        "cidade": "Timbó Grande",
         "uf": "Santa Catarina",
         "valor": 18.4,
-        "hora": "00:39"
+        "hora": "01:38"
+      },
+      {
+        "cidade": "Presidente Kubitschek",
+        "uf": "Minas Gerais",
+        "valor": 18.4,
+        "hora": "01:38"
       },
       {
         "cidade": "Mucugê",
         "uf": "Bahia",
         "valor": 18.5,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Bom Jardim da Serra",
-        "uf": "Santa Catarina",
-        "valor": 18.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Ibicoara",
-        "uf": "Bahia",
-        "valor": 18.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Timbó Grande",
-        "uf": "Santa Catarina",
-        "valor": 18.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
-        "valor": 18.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 18.7,
         "hora": "00:39"
       }
     ],
