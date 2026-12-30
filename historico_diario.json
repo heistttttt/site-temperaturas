@@ -1320,62 +1320,62 @@
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 37.9,
-        "hora": "09:39"
+        "valor": 38.7,
+        "hora": "10:36"
       },
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 37.8,
-        "hora": "09:39"
+        "valor": 38.5,
+        "hora": "10:36"
       },
       {
         "cidade": "Santo Expedito",
         "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Nova Independência",
-        "uf": "São Paulo",
-        "valor": 37.3,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Ouro Verde",
-        "uf": "São Paulo",
-        "valor": 36.9,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Sud Mennucci",
-        "uf": "São Paulo",
-        "valor": 36.8,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Pracinha",
-        "uf": "São Paulo",
-        "valor": 36.8,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Paulicéia",
-        "uf": "São Paulo",
-        "valor": 36.7,
-        "hora": "09:39"
+        "valor": 38.2,
+        "hora": "10:36"
       },
       {
         "cidade": "Piquerobi",
         "uf": "São Paulo",
-        "valor": 36.7,
-        "hora": "09:39"
+        "valor": 38,
+        "hora": "10:36"
       },
       {
-        "cidade": "Santa Mercedes",
+        "cidade": "Pracinha",
         "uf": "São Paulo",
-        "valor": 36.7,
-        "hora": "09:39"
+        "valor": 37.8,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Presidente Venceslau",
+        "uf": "São Paulo",
+        "valor": 37.6,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 37.5,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Santo Anastácio",
+        "uf": "São Paulo",
+        "valor": 37.5,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Salmourão",
+        "uf": "São Paulo",
+        "valor": 37.4,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Aroeiras do Itaim",
+        "uf": "Piauí",
+        "valor": 37.4,
+        "hora": "10:36"
       }
     ],
     "frias": [
@@ -1442,64 +1442,64 @@
     ],
     "sensacao": [
       {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 45.8,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "São Vicente",
-        "uf": "São Paulo",
-        "valor": 44.9,
-        "hora": "09:39"
-      },
-      {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 44,
-        "hora": "09:39"
+        "valor": 47.8,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 47.7,
+        "hora": "10:36"
       },
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 43.1,
-        "hora": "09:39"
+        "valor": 47.7,
+        "hora": "10:36"
       },
       {
-        "cidade": "Pedro de Toledo",
+        "cidade": "São Vicente",
         "uf": "São Paulo",
-        "valor": 42.2,
-        "hora": "09:39"
+        "valor": 47.4,
+        "hora": "10:36"
       },
       {
-        "cidade": "Praia Grande",
+        "cidade": "Registro",
         "uf": "São Paulo",
-        "valor": 42.2,
-        "hora": "09:39"
+        "valor": 45.2,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Sete Barras",
+        "uf": "São Paulo",
+        "valor": 45.1,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Cubatão",
+        "uf": "São Paulo",
+        "valor": 44.7,
+        "hora": "10:36"
       },
       {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
-        "valor": 41.9,
-        "hora": "09:39"
+        "valor": 44.6,
+        "hora": "10:36"
       },
       {
-        "cidade": "Praia Grande",
+        "cidade": "Bertioga",
+        "uf": "São Paulo",
+        "valor": 44.5,
+        "hora": "10:36"
+      },
+      {
+        "cidade": "Rio dos Cedros",
         "uf": "Santa Catarina",
-        "valor": 41.9,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Santos",
-        "uf": "São Paulo",
-        "valor": 41.7,
-        "hora": "09:39"
-      },
-      {
-        "cidade": "Peruíbe",
-        "uf": "São Paulo",
-        "valor": 41.5,
-        "hora": "09:39"
+        "valor": 43.9,
+        "hora": "10:36"
       }
     ]
   }
