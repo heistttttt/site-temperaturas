@@ -1314,5 +1314,193 @@
         "hora": "15:45"
       }
     ]
+  },
+  "2026-12-30": {
+    "quentes": [
+      {
+        "cidade": "Arraial",
+        "uf": "Piauí",
+        "valor": 33.3,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Cajazeiras do Piauí",
+        "uf": "Piauí",
+        "valor": 33,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Francisco Ayres",
+        "uf": "Piauí",
+        "valor": 32.7,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Elesbão Veloso",
+        "uf": "Piauí",
+        "valor": 32.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "João Costa",
+        "uf": "Piauí",
+        "valor": 32.3,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Curuá",
+        "uf": "Pará",
+        "valor": 31.9,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Brejo do Piauí",
+        "uf": "Piauí",
+        "valor": 31.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Coivaras",
+        "uf": "Piauí",
+        "valor": 31.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Conceição do Canindé",
+        "uf": "Piauí",
+        "valor": 31.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Floresta do Piauí",
+        "uf": "Piauí",
+        "valor": 31.8,
+        "hora": "00:39"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Piatã",
+        "uf": "Bahia",
+        "valor": 17.8,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 18.3,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Barra da Estiva",
+        "uf": "Bahia",
+        "valor": 18.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 18.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Mucugê",
+        "uf": "Bahia",
+        "valor": 18.5,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 18.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Ibicoara",
+        "uf": "Bahia",
+        "valor": 18.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Timbó Grande",
+        "uf": "Santa Catarina",
+        "valor": 18.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 18.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 18.7,
+        "hora": "00:39"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Oriximiná",
+        "uf": "Pará",
+        "valor": 36.1,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 36,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Curuá",
+        "uf": "Pará",
+        "valor": 35.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Ilha Solteira",
+        "uf": "São Paulo",
+        "valor": 35.6,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Terra Santa",
+        "uf": "Pará",
+        "valor": 35.4,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 35,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Faro",
+        "uf": "Pará",
+        "valor": 34.9,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Nhamundá",
+        "uf": "Amazonas",
+        "valor": 34.7,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Óbidos",
+        "uf": "Pará",
+        "valor": 34.5,
+        "hora": "00:39"
+      },
+      {
+        "cidade": "Buritama",
+        "uf": "São Paulo",
+        "valor": 34.4,
+        "hora": "00:39"
+      }
+    ]
   }
 }
