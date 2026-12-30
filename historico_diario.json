@@ -1318,64 +1318,64 @@
   "2026-12-30": {
     "quentes": [
       {
-        "cidade": "Arraial",
-        "uf": "Piauí",
-        "valor": 33.3,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Cajazeiras do Piauí",
-        "uf": "Piauí",
-        "valor": 33,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Francisco Ayres",
-        "uf": "Piauí",
-        "valor": 32.7,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Elesbão Veloso",
-        "uf": "Piauí",
-        "valor": 32.4,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Wall Ferraz",
-        "uf": "Piauí",
-        "valor": 32.4,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "João Costa",
-        "uf": "Piauí",
-        "valor": 32.3,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Santa Cruz do Piauí",
-        "uf": "Piauí",
-        "valor": 32.3,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "Santa Rosa do Piauí",
-        "uf": "Piauí",
-        "valor": 32.3,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "Aroeiras do Itaim",
-        "uf": "Piauí",
-        "valor": 32.1,
-        "hora": "07:37"
-      },
-      {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 32,
-        "hora": "07:37"
+        "valor": 35.6,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 35.3,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Nova Independência",
+        "uf": "São Paulo",
+        "valor": 35.1,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "São João do Pau d'Alho",
+        "uf": "São Paulo",
+        "valor": 35.1,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Ouro Verde",
+        "uf": "São Paulo",
+        "valor": 34.9,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Suzanápolis",
+        "uf": "São Paulo",
+        "valor": 34.7,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "São Francisco",
+        "uf": "São Paulo",
+        "valor": 34.5,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Sud Mennucci",
+        "uf": "São Paulo",
+        "valor": 34.5,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Nova Canaã Paulista",
+        "uf": "São Paulo",
+        "valor": 34.4,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Palmeira d'Oeste",
+        "uf": "São Paulo",
+        "valor": 34.4,
+        "hora": "08:39"
       }
     ],
     "frias": [
@@ -1444,62 +1444,62 @@
       {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
-        "valor": 38.7,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "07:37"
+        "valor": 42.1,
+        "hora": "08:39"
       },
       {
         "cidade": "São Vicente",
         "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "Três Lagoas",
-        "uf": "Mato Grosso do Sul",
-        "valor": 37.2,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "Praia Grande",
-        "uf": "São Paulo",
-        "valor": 36.5,
-        "hora": "07:37"
-      },
-      {
-        "cidade": "Oriximiná",
-        "uf": "Pará",
-        "valor": 36.1,
-        "hora": "00:39"
+        "valor": 41.1,
+        "hora": "08:39"
       },
       {
         "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
-        "valor": 36.1,
-        "hora": "07:37"
+        "valor": 40.2,
+        "hora": "08:39"
       },
       {
-        "cidade": "Guarujá",
+        "cidade": "Praia Grande",
         "uf": "São Paulo",
-        "valor": 36,
-        "hora": "00:39"
+        "valor": 40,
+        "hora": "08:39"
       },
       {
-        "cidade": "Paulo Lopes",
-        "uf": "Santa Catarina",
-        "valor": 35.9,
-        "hora": "07:37"
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 39.3,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Peruíbe",
+        "uf": "São Paulo",
+        "valor": 39.2,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 39,
+        "hora": "08:39"
       },
       {
         "cidade": "Selvíria",
         "uf": "Mato Grosso do Sul",
-        "valor": 35.9,
-        "hora": "07:37"
+        "valor": 38.8,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Paulo Lopes",
+        "uf": "Santa Catarina",
+        "valor": 38.6,
+        "hora": "08:39"
+      },
+      {
+        "cidade": "Três Lagoas",
+        "uf": "Mato Grosso do Sul",
+        "valor": 38.5,
+        "hora": "08:39"
       }
     ]
   }
