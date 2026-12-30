@@ -1342,40 +1342,40 @@
         "hora": "00:39"
       },
       {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 32.4,
+        "hora": "07:37"
+      },
+      {
         "cidade": "João Costa",
         "uf": "Piauí",
         "valor": 32.3,
         "hora": "00:39"
       },
       {
-        "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 31.9,
-        "hora": "00:39"
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 32.3,
+        "hora": "07:37"
       },
       {
-        "cidade": "Brejo do Piauí",
+        "cidade": "Santa Rosa do Piauí",
         "uf": "Piauí",
-        "valor": 31.8,
-        "hora": "00:39"
+        "valor": 32.3,
+        "hora": "07:37"
       },
       {
-        "cidade": "Coivaras",
+        "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 31.8,
-        "hora": "00:39"
+        "valor": 32.1,
+        "hora": "07:37"
       },
       {
-        "cidade": "Conceição do Canindé",
-        "uf": "Piauí",
-        "valor": 31.8,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Floresta do Piauí",
-        "uf": "Piauí",
-        "valor": 31.8,
-        "hora": "00:39"
+        "cidade": "Ribeirão dos Índios",
+        "uf": "São Paulo",
+        "valor": 32,
+        "hora": "07:37"
       }
     ],
     "frias": [
@@ -1442,10 +1442,46 @@
     ],
     "sensacao": [
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 38.7,
+        "hora": "07:37"
+      },
+      {
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 37.6,
+        "hora": "07:37"
+      },
+      {
+        "cidade": "São Vicente",
+        "uf": "São Paulo",
+        "valor": 37.6,
+        "hora": "07:37"
+      },
+      {
+        "cidade": "Três Lagoas",
+        "uf": "Mato Grosso do Sul",
+        "valor": 37.2,
+        "hora": "07:37"
+      },
+      {
+        "cidade": "Praia Grande",
+        "uf": "São Paulo",
+        "valor": 36.5,
+        "hora": "07:37"
+      },
+      {
         "cidade": "Oriximiná",
         "uf": "Pará",
         "valor": 36.1,
         "hora": "00:39"
+      },
+      {
+        "cidade": "Pedro de Toledo",
+        "uf": "São Paulo",
+        "valor": 36.1,
+        "hora": "07:37"
       },
       {
         "cidade": "Guarujá",
@@ -1454,52 +1490,16 @@
         "hora": "00:39"
       },
       {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
+        "cidade": "Paulo Lopes",
+        "uf": "Santa Catarina",
         "valor": 35.9,
-        "hora": "06:41"
+        "hora": "07:37"
       },
       {
-        "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 35.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Ilha Solteira",
-        "uf": "São Paulo",
-        "valor": 35.6,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Terra Santa",
-        "uf": "Pará",
-        "valor": 35.4,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 35.3,
-        "hora": "06:41"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 35,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Faro",
-        "uf": "Pará",
-        "valor": 34.9,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Nhamundá",
-        "uf": "Amazonas",
-        "valor": 34.7,
-        "hora": "00:39"
+        "cidade": "Selvíria",
+        "uf": "Mato Grosso do Sul",
+        "valor": 35.9,
+        "hora": "07:37"
       }
     ]
   }
