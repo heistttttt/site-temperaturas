@@ -1382,19 +1382,25 @@
       {
         "cidade": "Campos do Jordão",
         "uf": "São Paulo",
-        "valor": 16.6,
-        "hora": "04:45"
+        "valor": 16.3,
+        "hora": "05:41"
+      },
+      {
+        "cidade": "Datas",
+        "uf": "Minas Gerais",
+        "valor": 16.5,
+        "hora": "05:41"
+      },
+      {
+        "cidade": "Alagoa",
+        "uf": "Minas Gerais",
+        "valor": 16.5,
+        "hora": "05:41"
       },
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
         "valor": 16.8,
-        "hora": "04:45"
-      },
-      {
-        "cidade": "Datas",
-        "uf": "Minas Gerais",
-        "valor": 16.9,
         "hora": "04:45"
       },
       {
@@ -1404,16 +1410,22 @@
         "hora": "04:45"
       },
       {
+        "cidade": "Araponga",
+        "uf": "Minas Gerais",
+        "valor": 17,
+        "hora": "05:41"
+      },
+      {
         "cidade": "Piatã",
         "uf": "Bahia",
         "valor": 17.1,
         "hora": "02:37"
       },
       {
-        "cidade": "Araponga",
+        "cidade": "Gouveia",
         "uf": "Minas Gerais",
         "valor": 17.2,
-        "hora": "04:45"
+        "hora": "05:41"
       },
       {
         "cidade": "Senador Amaral",
@@ -1422,22 +1434,10 @@
         "hora": "04:45"
       },
       {
-        "cidade": "Gouveia",
-        "uf": "Minas Gerais",
-        "valor": 17.4,
-        "hora": "04:45"
-      },
-      {
         "cidade": "Bocaina de Minas",
         "uf": "Minas Gerais",
         "valor": 17.5,
         "hora": "03:37"
-      },
-      {
-        "cidade": "Alagoa",
-        "uf": "Minas Gerais",
-        "valor": 17.5,
-        "hora": "04:45"
       }
     ],
     "sensacao": [
