@@ -1454,6 +1454,12 @@
         "hora": "00:39"
       },
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 35.9,
+        "hora": "06:41"
+      },
+      {
         "cidade": "Curuá",
         "uf": "Pará",
         "valor": 35.6,
@@ -1472,6 +1478,12 @@
         "hora": "00:39"
       },
       {
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 35.3,
+        "hora": "06:41"
+      },
+      {
         "cidade": "Rubinéia",
         "uf": "São Paulo",
         "valor": 35,
@@ -1487,18 +1499,6 @@
         "cidade": "Nhamundá",
         "uf": "Amazonas",
         "valor": 34.7,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Óbidos",
-        "uf": "Pará",
-        "valor": 34.5,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Buritama",
-        "uf": "São Paulo",
-        "valor": 34.4,
         "hora": "00:39"
       }
     ]
