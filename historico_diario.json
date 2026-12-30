@@ -1324,16 +1324,16 @@
         "hora": "13:37"
       },
       {
+        "cidade": "Caiabu",
+        "uf": "São Paulo",
+        "valor": 40.5,
+        "hora": "15:41"
+      },
+      {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
         "valor": 40.4,
         "hora": "12:38"
-      },
-      {
-        "cidade": "Caiabu",
-        "uf": "São Paulo",
-        "valor": 40.4,
-        "hora": "14:41"
       },
       {
         "cidade": "Emilianópolis",
@@ -1472,6 +1472,12 @@
         "hora": "14:41"
       },
       {
+        "cidade": "Blumenau",
+        "uf": "Santa Catarina",
+        "valor": 50.4,
+        "hora": "15:41"
+      },
+      {
         "cidade": "Corupá",
         "uf": "Santa Catarina",
         "valor": 49.7,
@@ -1493,12 +1499,6 @@
         "cidade": "Pomerode",
         "uf": "Santa Catarina",
         "valor": 49.2,
-        "hora": "14:41"
-      },
-      {
-        "cidade": "Garuva",
-        "uf": "Santa Catarina",
-        "valor": 48.9,
         "hora": "14:41"
       }
     ]
