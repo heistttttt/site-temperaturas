@@ -1330,16 +1330,34 @@
         "hora": "12:38"
       },
       {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 40.1,
-        "hora": "13:37"
-      },
-      {
         "cidade": "Caiabu",
         "uf": "São Paulo",
+        "valor": 40.4,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 40.3,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Mariápolis",
+        "uf": "São Paulo",
+        "valor": 40.3,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 40.2,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Martinópolis",
+        "uf": "São Paulo",
         "valor": 40.1,
-        "hora": "13:37"
+        "hora": "14:41"
       },
       {
         "cidade": "Ouro Verde",
@@ -1357,24 +1375,6 @@
         "cidade": "Piquerobi",
         "uf": "São Paulo",
         "valor": 40,
-        "hora": "13:37"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 40,
-        "hora": "13:37"
-      },
-      {
-        "cidade": "Emilianópolis",
-        "uf": "São Paulo",
-        "valor": 39.9,
-        "hora": "13:37"
-      },
-      {
-        "cidade": "Mariápolis",
-        "uf": "São Paulo",
-        "valor": 39.9,
         "hora": "13:37"
       }
     ],
@@ -1444,8 +1444,8 @@
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 56.5,
-        "hora": "13:37"
+        "valor": 58.6,
+        "hora": "14:41"
       },
       {
         "cidade": "Macau",
@@ -1462,8 +1462,14 @@
       {
         "cidade": "Schroeder",
         "uf": "Santa Catarina",
+        "valor": 51.2,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Guaraqueçaba",
+        "uf": "Paraná",
         "valor": 50.4,
-        "hora": "13:37"
+        "hora": "14:41"
       },
       {
         "cidade": "Corupá",
@@ -1474,32 +1480,26 @@
       {
         "cidade": "Timbó",
         "uf": "Santa Catarina",
-        "valor": 49.2,
-        "hora": "13:37"
+        "valor": 49.6,
+        "hora": "14:41"
       },
       {
-        "cidade": "Guaraqueçaba",
+        "cidade": "Morretes",
         "uf": "Paraná",
-        "valor": 49.1,
-        "hora": "13:37"
+        "valor": 49.6,
+        "hora": "14:41"
       },
       {
-        "cidade": "Sete Barras",
-        "uf": "São Paulo",
-        "valor": 48.8,
-        "hora": "11:36"
+        "cidade": "Pomerode",
+        "uf": "Santa Catarina",
+        "valor": 49.2,
+        "hora": "14:41"
       },
       {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
-        "valor": 48.8,
-        "hora": "13:37"
-      },
-      {
-        "cidade": "Turvo",
-        "uf": "Santa Catarina",
-        "valor": 48.8,
-        "hora": "13:37"
+        "valor": 48.9,
+        "hora": "14:41"
       }
     ]
   }
