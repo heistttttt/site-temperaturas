@@ -1320,62 +1320,62 @@
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 39.7,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 39.3,
-        "hora": "11:36"
+        "valor": 40.4,
+        "hora": "12:38"
       },
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 39.1,
-        "hora": "11:36"
+        "valor": 40.1,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Ouro Verde",
+        "uf": "São Paulo",
+        "valor": 40,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 39.9,
+        "hora": "12:38"
       },
       {
         "cidade": "Pracinha",
         "uf": "São Paulo",
-        "valor": 39,
-        "hora": "11:36"
+        "valor": 39.7,
+        "hora": "12:38"
       },
       {
         "cidade": "Triunfo Potiguar",
         "uf": "Rio Grande do Norte",
-        "valor": 38.8,
-        "hora": "11:36"
+        "valor": 39.7,
+        "hora": "12:38"
       },
       {
-        "cidade": "Piquerobi",
-        "uf": "São Paulo",
-        "valor": 38.5,
-        "hora": "11:36"
+        "cidade": "Quixelô",
+        "uf": "Ceará",
+        "valor": 39.6,
+        "hora": "12:38"
       },
       {
-        "cidade": "Emilianópolis",
-        "uf": "São Paulo",
-        "valor": 38.5,
-        "hora": "11:36"
+        "cidade": "São Bento",
+        "uf": "Paraíba",
+        "valor": 39.6,
+        "hora": "12:38"
       },
       {
-        "cidade": "Tupi Paulista",
-        "uf": "São Paulo",
-        "valor": 38.5,
-        "hora": "11:36"
+        "cidade": "Timbaúba dos Batistas",
+        "uf": "Rio Grande do Norte",
+        "valor": 39.4,
+        "hora": "12:38"
       },
       {
-        "cidade": "Presidente Venceslau",
-        "uf": "São Paulo",
-        "valor": 38.3,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Aroeiras do Itaim",
-        "uf": "Piauí",
-        "valor": 38.3,
-        "hora": "11:36"
+        "cidade": "São Fernando",
+        "uf": "Rio Grande do Norte",
+        "valor": 39.3,
+        "hora": "12:38"
       }
     ],
     "frias": [
@@ -1444,14 +1444,32 @@
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 50.8,
-        "hora": "11:36"
+        "valor": 53.5,
+        "hora": "12:38"
       },
       {
         "cidade": "Guarujá",
         "uf": "São Paulo",
-        "valor": 49.9,
-        "hora": "11:36"
+        "valor": 50.8,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Macau",
+        "uf": "Rio Grande do Norte",
+        "valor": 50.7,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Corupá",
+        "uf": "Santa Catarina",
+        "valor": 49.2,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Schroeder",
+        "uf": "Santa Catarina",
+        "valor": 49,
+        "hora": "12:38"
       },
       {
         "cidade": "Sete Barras",
@@ -1460,45 +1478,27 @@
         "hora": "11:36"
       },
       {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 48.1,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "São Vicente",
-        "uf": "São Paulo",
-        "valor": 47.4,
-        "hora": "10:36"
-      },
-      {
-        "cidade": "Cubatão",
-        "uf": "São Paulo",
-        "valor": 47.4,
-        "hora": "11:36"
-      },
-      {
-        "cidade": "Bertioga",
-        "uf": "São Paulo",
-        "valor": 47.4,
-        "hora": "11:36"
-      },
-      {
         "cidade": "Registro",
         "uf": "São Paulo",
-        "valor": 47.1,
-        "hora": "11:36"
+        "valor": 48.7,
+        "hora": "12:38"
       },
       {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
-        "valor": 47.1,
-        "hora": "11:36"
+        "valor": 48.7,
+        "hora": "12:38"
       },
       {
-        "cidade": "Schroeder",
+        "cidade": "Rio dos Cedros",
         "uf": "Santa Catarina",
-        "valor": 46.7,
+        "valor": 48.3,
+        "hora": "12:38"
+      },
+      {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 48.1,
         "hora": "11:36"
       }
     ]
