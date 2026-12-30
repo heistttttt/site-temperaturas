@@ -1382,61 +1382,61 @@
       {
         "cidade": "Piatã",
         "uf": "Bahia",
-        "valor": 17.3,
-        "hora": "01:38"
+        "valor": 17.1,
+        "hora": "02:37"
       },
       {
         "cidade": "Campos do Jordão",
         "uf": "São Paulo",
-        "valor": 17.9,
-        "hora": "01:38"
+        "valor": 17.3,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Bocaina de Minas",
+        "uf": "Minas Gerais",
+        "valor": 17.8,
+        "hora": "02:37"
       },
       {
         "cidade": "Datas",
         "uf": "Minas Gerais",
+        "valor": 17.9,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Araponga",
+        "uf": "Minas Gerais",
+        "valor": 17.9,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 18,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Timbó Grande",
+        "uf": "Santa Catarina",
+        "valor": 18,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Senador Amaral",
+        "uf": "Minas Gerais",
+        "valor": 18.1,
+        "hora": "02:37"
+      },
+      {
+        "cidade": "Alto Caparaó",
+        "uf": "Minas Gerais",
         "valor": 18.2,
-        "hora": "01:38"
+        "hora": "02:37"
       },
       {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 18.3,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Matos Costa",
-        "uf": "Santa Catarina",
-        "valor": 18.3,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Bocaina de Minas",
-        "uf": "Minas Gerais",
-        "valor": 18.3,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Barra da Estiva",
-        "uf": "Bahia",
-        "valor": 18.4,
-        "hora": "00:39"
-      },
-      {
-        "cidade": "Timbó Grande",
-        "uf": "Santa Catarina",
-        "valor": 18.4,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Presidente Kubitschek",
-        "uf": "Minas Gerais",
-        "valor": 18.4,
-        "hora": "01:38"
-      },
-      {
-        "cidade": "Mucugê",
-        "uf": "Bahia",
-        "valor": 18.5,
         "hora": "00:39"
       }
     ],
