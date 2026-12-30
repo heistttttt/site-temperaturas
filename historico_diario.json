@@ -1326,20 +1326,20 @@
       {
         "cidade": "Caiabu",
         "uf": "São Paulo",
+        "valor": 40.6,
+        "hora": "16:39"
+      },
+      {
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
         "valor": 40.5,
-        "hora": "15:41"
+        "hora": "16:39"
       },
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
         "valor": 40.4,
         "hora": "12:38"
-      },
-      {
-        "cidade": "Emilianópolis",
-        "uf": "São Paulo",
-        "valor": 40.3,
-        "hora": "14:41"
       },
       {
         "cidade": "Mariápolis",
@@ -1496,10 +1496,10 @@
         "hora": "14:41"
       },
       {
-        "cidade": "Pomerode",
+        "cidade": "Garuva",
         "uf": "Santa Catarina",
-        "valor": 49.2,
-        "hora": "14:41"
+        "valor": 49.4,
+        "hora": "16:39"
       }
     ]
   }
