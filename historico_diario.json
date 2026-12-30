@@ -1380,64 +1380,64 @@
     ],
     "frias": [
       {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 16.9,
+        "hora": "03:37"
+      },
+      {
         "cidade": "Piatã",
         "uf": "Bahia",
         "valor": 17.1,
         "hora": "02:37"
       },
       {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
+        "cidade": "Araponga",
+        "uf": "Minas Gerais",
         "valor": 17.3,
-        "hora": "02:37"
+        "hora": "03:37"
       },
       {
         "cidade": "Bocaina de Minas",
         "uf": "Minas Gerais",
-        "valor": 17.8,
-        "hora": "02:37"
+        "valor": 17.5,
+        "hora": "03:37"
       },
       {
         "cidade": "Datas",
         "uf": "Minas Gerais",
-        "valor": 17.9,
-        "hora": "02:37"
-      },
-      {
-        "cidade": "Araponga",
-        "uf": "Minas Gerais",
-        "valor": 17.9,
-        "hora": "02:37"
+        "valor": 17.5,
+        "hora": "03:37"
       },
       {
         "cidade": "Matos Costa",
         "uf": "Santa Catarina",
-        "valor": 18,
-        "hora": "02:37"
+        "valor": 17.5,
+        "hora": "03:37"
       },
       {
-        "cidade": "Timbó Grande",
-        "uf": "Santa Catarina",
-        "valor": 18,
-        "hora": "02:37"
+        "cidade": "Ouro Preto",
+        "uf": "Minas Gerais",
+        "valor": 17.6,
+        "hora": "03:37"
       },
       {
         "cidade": "Senador Amaral",
         "uf": "Minas Gerais",
-        "valor": 18.1,
-        "hora": "02:37"
+        "valor": 17.7,
+        "hora": "03:37"
       },
       {
         "cidade": "Alto Caparaó",
         "uf": "Minas Gerais",
-        "valor": 18.2,
-        "hora": "02:37"
+        "valor": 17.8,
+        "hora": "03:37"
       },
       {
-        "cidade": "São Joaquim",
+        "cidade": "Timbó Grande",
         "uf": "Santa Catarina",
-        "valor": 18.3,
-        "hora": "00:39"
+        "valor": 17.9,
+        "hora": "03:37"
       }
     ],
     "sensacao": [
