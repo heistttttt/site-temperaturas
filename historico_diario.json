@@ -1318,16 +1318,28 @@
   "2026-12-30": {
     "quentes": [
       {
+        "cidade": "Ribeirão dos Índios",
+        "uf": "São Paulo",
+        "valor": 40.6,
+        "hora": "13:37"
+      },
+      {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
         "valor": 40.4,
         "hora": "12:38"
       },
       {
-        "cidade": "Ribeirão dos Índios",
+        "cidade": "Santo Expedito",
         "uf": "São Paulo",
         "valor": 40.1,
-        "hora": "12:38"
+        "hora": "13:37"
+      },
+      {
+        "cidade": "Caiabu",
+        "uf": "São Paulo",
+        "valor": 40.1,
+        "hora": "13:37"
       },
       {
         "cidade": "Ouro Verde",
@@ -1336,46 +1348,34 @@
         "hora": "12:38"
       },
       {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 39.9,
-        "hora": "12:38"
-      },
-      {
         "cidade": "Pracinha",
         "uf": "São Paulo",
-        "valor": 39.7,
-        "hora": "12:38"
+        "valor": 40,
+        "hora": "13:37"
       },
       {
-        "cidade": "Triunfo Potiguar",
-        "uf": "Rio Grande do Norte",
-        "valor": 39.7,
-        "hora": "12:38"
+        "cidade": "Piquerobi",
+        "uf": "São Paulo",
+        "valor": 40,
+        "hora": "13:37"
       },
       {
-        "cidade": "Quixelô",
-        "uf": "Ceará",
-        "valor": 39.6,
-        "hora": "12:38"
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "13:37"
       },
       {
-        "cidade": "São Bento",
-        "uf": "Paraíba",
-        "valor": 39.6,
-        "hora": "12:38"
+        "cidade": "Emilianópolis",
+        "uf": "São Paulo",
+        "valor": 39.9,
+        "hora": "13:37"
       },
       {
-        "cidade": "Timbaúba dos Batistas",
-        "uf": "Rio Grande do Norte",
-        "valor": 39.4,
-        "hora": "12:38"
-      },
-      {
-        "cidade": "São Fernando",
-        "uf": "Rio Grande do Norte",
-        "valor": 39.3,
-        "hora": "12:38"
+        "cidade": "Mariápolis",
+        "uf": "São Paulo",
+        "valor": 39.9,
+        "hora": "13:37"
       }
     ],
     "frias": [
@@ -1444,32 +1444,44 @@
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 53.5,
-        "hora": "12:38"
-      },
-      {
-        "cidade": "Guarujá",
-        "uf": "São Paulo",
-        "valor": 50.8,
-        "hora": "12:38"
+        "valor": 56.5,
+        "hora": "13:37"
       },
       {
         "cidade": "Macau",
         "uf": "Rio Grande do Norte",
-        "valor": 50.7,
-        "hora": "12:38"
+        "valor": 52.4,
+        "hora": "13:37"
       },
       {
-        "cidade": "Corupá",
-        "uf": "Santa Catarina",
-        "valor": 49.2,
-        "hora": "12:38"
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 51.5,
+        "hora": "13:37"
       },
       {
         "cidade": "Schroeder",
         "uf": "Santa Catarina",
-        "valor": 49,
-        "hora": "12:38"
+        "valor": 50.4,
+        "hora": "13:37"
+      },
+      {
+        "cidade": "Corupá",
+        "uf": "Santa Catarina",
+        "valor": 49.7,
+        "hora": "13:37"
+      },
+      {
+        "cidade": "Timbó",
+        "uf": "Santa Catarina",
+        "valor": 49.2,
+        "hora": "13:37"
+      },
+      {
+        "cidade": "Guaraqueçaba",
+        "uf": "Paraná",
+        "valor": 49.1,
+        "hora": "13:37"
       },
       {
         "cidade": "Sete Barras",
@@ -1478,28 +1490,16 @@
         "hora": "11:36"
       },
       {
-        "cidade": "Registro",
-        "uf": "São Paulo",
-        "valor": 48.7,
-        "hora": "12:38"
-      },
-      {
         "cidade": "Garuva",
         "uf": "Santa Catarina",
-        "valor": 48.7,
-        "hora": "12:38"
+        "valor": 48.8,
+        "hora": "13:37"
       },
       {
-        "cidade": "Rio dos Cedros",
+        "cidade": "Turvo",
         "uf": "Santa Catarina",
-        "valor": 48.3,
-        "hora": "12:38"
-      },
-      {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 48.1,
-        "hora": "11:36"
+        "valor": 48.8,
+        "hora": "13:37"
       }
     ]
   }
