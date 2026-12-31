@@ -1512,16 +1512,28 @@
         "hora": "12:45"
       },
       {
+        "cidade": "São João de Meriti",
+        "uf": "Rio de Janeiro",
+        "valor": 40,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Nilópolis",
+        "uf": "Rio de Janeiro",
+        "valor": 40,
+        "hora": "13:42"
+      },
+      {
         "cidade": "Emilianópolis",
         "uf": "São Paulo",
-        "valor": 39.5,
-        "hora": "12:45"
+        "valor": 39.7,
+        "hora": "13:42"
       },
       {
         "cidade": "Piquerobi",
         "uf": "São Paulo",
-        "valor": 39.5,
-        "hora": "12:45"
+        "valor": 39.6,
+        "hora": "13:42"
       },
       {
         "cidade": "Marabá Paulista",
@@ -1530,16 +1542,16 @@
         "hora": "12:45"
       },
       {
-        "cidade": "São João de Meriti",
-        "uf": "Rio de Janeiro",
-        "valor": 39.3,
-        "hora": "12:45"
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 39.4,
+        "hora": "13:42"
       },
       {
-        "cidade": "Nilópolis",
+        "cidade": "Belford Roxo",
         "uf": "Rio de Janeiro",
         "valor": 39.3,
-        "hora": "12:45"
+        "hora": "13:42"
       },
       {
         "cidade": "Mirante do Paranapanema",
@@ -1548,22 +1560,10 @@
         "hora": "12:45"
       },
       {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 39,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "São João do Pau d'Alho",
-        "uf": "São Paulo",
-        "valor": 38.9,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "Presidente Venceslau",
-        "uf": "São Paulo",
-        "valor": 38.9,
-        "hora": "12:45"
+        "cidade": "Itaboraí",
+        "uf": "Rio de Janeiro",
+        "valor": 39.2,
+        "hora": "13:42"
       }
     ],
     "frias": [
@@ -1638,8 +1638,14 @@
       {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
-        "valor": 46.8,
-        "hora": "12:45"
+        "valor": 48.7,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "São Sebastião",
+        "uf": "São Paulo",
+        "valor": 45.7,
+        "hora": "13:42"
       },
       {
         "cidade": "Angra dos Reis",
@@ -1648,10 +1654,16 @@
         "hora": "11:41"
       },
       {
-        "cidade": "São Sebastião",
-        "uf": "São Paulo",
-        "valor": 45,
-        "hora": "12:45"
+        "cidade": "Cabo Frio",
+        "uf": "Rio de Janeiro",
+        "valor": 44.8,
+        "hora": "13:42"
+      },
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 44.4,
+        "hora": "13:42"
       },
       {
         "cidade": "Ubatuba",
@@ -1660,10 +1672,10 @@
         "hora": "12:45"
       },
       {
-        "cidade": "Cabo Frio",
-        "uf": "Rio de Janeiro",
-        "valor": 44,
-        "hora": "12:45"
+        "cidade": "Ilhabela",
+        "uf": "São Paulo",
+        "valor": 44.3,
+        "hora": "13:42"
       },
       {
         "cidade": "Bertioga",
@@ -1672,22 +1684,10 @@
         "hora": "12:45"
       },
       {
-        "cidade": "Rio de Janeiro",
-        "uf": "Rio de Janeiro",
-        "valor": 43.8,
-        "hora": "12:45"
-      },
-      {
         "cidade": "Jijoca de Jericoacoara",
         "uf": "Ceará",
         "valor": 43.5,
         "hora": "12:45"
-      },
-      {
-        "cidade": "São Gonçalo",
-        "uf": "Rio de Janeiro",
-        "valor": 43,
-        "hora": "11:41"
       }
     ]
   }
