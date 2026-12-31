@@ -1512,6 +1512,12 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 32.7,
+        "hora": "07:42"
+      },
+      {
         "cidade": "Arraial",
         "uf": "Piauí",
         "valor": 32.6,
@@ -1530,40 +1536,34 @@
         "hora": "00:38"
       },
       {
+        "cidade": "São Francisco do Piauí",
+        "uf": "Piauí",
+        "valor": 32.5,
+        "hora": "07:42"
+      },
+      {
         "cidade": "Francisco Ayres",
         "uf": "Piauí",
         "valor": 32.3,
         "hora": "00:38"
       },
       {
-        "cidade": "Floresta do Piauí",
-        "uf": "Piauí",
-        "valor": 32.2,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Itainópolis",
-        "uf": "Piauí",
-        "valor": 32.1,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Rubinéia",
-        "uf": "São Paulo",
-        "valor": 32.1,
-        "hora": "00:38"
-      },
-      {
         "cidade": "Santa Cruz do Piauí",
         "uf": "Piauí",
-        "valor": 32.1,
-        "hora": "00:38"
+        "valor": 32.3,
+        "hora": "07:42"
       },
       {
-        "cidade": "Santa Rosa do Piauí",
+        "cidade": "São Vicente",
+        "uf": "São Paulo",
+        "valor": 32.3,
+        "hora": "07:42"
+      },
+      {
+        "cidade": "Wall Ferraz",
         "uf": "Piauí",
-        "valor": 32.1,
-        "hora": "00:38"
+        "valor": 32.3,
+        "hora": "07:42"
       }
     ],
     "frias": [
@@ -1630,6 +1630,24 @@
     ],
     "sensacao": [
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 39,
+        "hora": "07:42"
+      },
+      {
+        "cidade": "Pedro de Toledo",
+        "uf": "São Paulo",
+        "valor": 38.2,
+        "hora": "07:42"
+      },
+      {
+        "cidade": "São Vicente",
+        "uf": "São Paulo",
+        "valor": 37.8,
+        "hora": "07:42"
+      },
+      {
         "cidade": "Faro",
         "uf": "Pará",
         "valor": 37.6,
@@ -1642,52 +1660,34 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Praia Grande",
+        "uf": "São Paulo",
+        "valor": 37.6,
+        "hora": "07:42"
+      },
+      {
+        "cidade": "Paraty",
+        "uf": "Rio de Janeiro",
+        "valor": 37.3,
+        "hora": "07:42"
+      },
+      {
+        "cidade": "Peruíbe",
+        "uf": "São Paulo",
+        "valor": 36.8,
+        "hora": "07:42"
+      },
+      {
         "cidade": "Rubinéia",
         "uf": "São Paulo",
         "valor": 36.6,
         "hora": "00:38"
       },
       {
-        "cidade": "Guarujá",
+        "cidade": "São Sebastião",
         "uf": "São Paulo",
-        "valor": 35.8,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Paraty",
-        "uf": "Rio de Janeiro",
-        "valor": 35.7,
-        "hora": "06:45"
-      },
-      {
-        "cidade": "Oriximiná",
-        "uf": "Pará",
-        "valor": 35,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Monte Alegre",
-        "uf": "Pará",
-        "valor": 34.6,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Praia Grande",
-        "uf": "São Paulo",
-        "valor": 34.3,
-        "hora": "06:45"
-      },
-      {
-        "cidade": "São Sebastião do Uatumã",
-        "uf": "Amazonas",
-        "valor": 34.2,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 34.1,
-        "hora": "00:38"
+        "valor": 36.4,
+        "hora": "07:42"
       }
     ]
   }
