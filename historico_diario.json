@@ -1514,26 +1514,38 @@
       {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
-        "valor": 40,
-        "hora": "13:42"
+        "valor": 40.1,
+        "hora": "14:41"
       },
       {
         "cidade": "Nilópolis",
         "uf": "Rio de Janeiro",
+        "valor": 40.1,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Belford Roxo",
+        "uf": "Rio de Janeiro",
         "valor": 40,
-        "hora": "13:42"
+        "hora": "14:41"
       },
       {
         "cidade": "Emilianópolis",
         "uf": "São Paulo",
-        "valor": 39.7,
-        "hora": "13:42"
+        "valor": 39.8,
+        "hora": "14:41"
       },
       {
         "cidade": "Piquerobi",
         "uf": "São Paulo",
         "valor": 39.6,
         "hora": "13:42"
+      },
+      {
+        "cidade": "Itaboraí",
+        "uf": "Rio de Janeiro",
+        "valor": 39.6,
+        "hora": "14:41"
       },
       {
         "cidade": "Marabá Paulista",
@@ -1548,22 +1560,10 @@
         "hora": "13:42"
       },
       {
-        "cidade": "Belford Roxo",
-        "uf": "Rio de Janeiro",
-        "valor": 39.3,
-        "hora": "13:42"
-      },
-      {
-        "cidade": "Mirante do Paranapanema",
+        "cidade": "Caiabu",
         "uf": "São Paulo",
-        "valor": 39.2,
-        "hora": "12:45"
-      },
-      {
-        "cidade": "Itaboraí",
-        "uf": "Rio de Janeiro",
-        "valor": 39.2,
-        "hora": "13:42"
+        "valor": 39.4,
+        "hora": "14:41"
       }
     ],
     "frias": [
@@ -1654,6 +1654,12 @@
         "hora": "11:41"
       },
       {
+        "cidade": "Ilhabela",
+        "uf": "São Paulo",
+        "valor": 44.9,
+        "hora": "14:41"
+      },
+      {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
         "valor": 44.8,
@@ -1670,12 +1676,6 @@
         "uf": "São Paulo",
         "valor": 44.3,
         "hora": "12:45"
-      },
-      {
-        "cidade": "Ilhabela",
-        "uf": "São Paulo",
-        "valor": 44.3,
-        "hora": "13:42"
       },
       {
         "cidade": "Bertioga",
