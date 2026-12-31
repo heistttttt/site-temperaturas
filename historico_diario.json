@@ -1580,6 +1580,12 @@
         "hora": "05:39"
       },
       {
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.2,
+        "hora": "06:45"
+      },
+      {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
         "valor": 13.3,
@@ -1588,8 +1594,8 @@
       {
         "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
-        "valor": 13.5,
-        "hora": "05:39"
+        "valor": 13.4,
+        "hora": "06:45"
       },
       {
         "cidade": "Sant'Ana do Livramento",
@@ -1598,10 +1604,16 @@
         "hora": "05:39"
       },
       {
-        "cidade": "Aceguá",
+        "cidade": "Candiota",
         "uf": "Rio Grande do Sul",
-        "valor": 13.9,
-        "hora": "05:39"
+        "valor": 14.1,
+        "hora": "06:45"
+      },
+      {
+        "cidade": "Bagé",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.1,
+        "hora": "06:45"
       },
       {
         "cidade": "Piratini",
@@ -1613,18 +1625,6 @@
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 14.3,
-        "hora": "05:39"
-      },
-      {
-        "cidade": "Candiota",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.5,
-        "hora": "05:39"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.6,
         "hora": "05:39"
       }
     ],
@@ -1654,6 +1654,12 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Paraty",
+        "uf": "Rio de Janeiro",
+        "valor": 35.7,
+        "hora": "06:45"
+      },
+      {
         "cidade": "Oriximiná",
         "uf": "Pará",
         "valor": 35,
@@ -1666,6 +1672,12 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Praia Grande",
+        "uf": "São Paulo",
+        "valor": 34.3,
+        "hora": "06:45"
+      },
+      {
         "cidade": "São Sebastião do Uatumã",
         "uf": "Amazonas",
         "valor": 34.2,
@@ -1673,18 +1685,6 @@
       },
       {
         "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 34.1,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Juruti",
-        "uf": "Pará",
-        "valor": 34.1,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Óbidos",
         "uf": "Pará",
         "valor": 34.1,
         "hora": "00:38"
