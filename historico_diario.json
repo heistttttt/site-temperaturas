@@ -1410,6 +1410,12 @@
         "hora": "04:45"
       },
       {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.9,
+        "hora": "23:36"
+      },
+      {
         "cidade": "Araponga",
         "uf": "Minas Gerais",
         "valor": 17,
@@ -1432,12 +1438,6 @@
         "uf": "Minas Gerais",
         "valor": 17.3,
         "hora": "04:45"
-      },
-      {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
-        "valor": 17.3,
-        "hora": "21:37"
       }
     ],
     "sensacao": [
