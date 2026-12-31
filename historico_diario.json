@@ -1526,8 +1526,8 @@
       {
         "cidade": "Belford Roxo",
         "uf": "Rio de Janeiro",
-        "valor": 40,
-        "hora": "14:41"
+        "valor": 40.1,
+        "hora": "15:36"
       },
       {
         "cidade": "Emilianópolis",
