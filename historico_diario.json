@@ -1502,5 +1502,193 @@
         "hora": "14:41"
       }
     ]
+  },
+  "2026-12-31": {
+    "quentes": [
+      {
+        "cidade": "Cajazeiras do Piauí",
+        "uf": "Piauí",
+        "valor": 32.8,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Arraial",
+        "uf": "Piauí",
+        "valor": 32.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Oeiras",
+        "uf": "Piauí",
+        "valor": 32.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Santa Cruz dos Milagres",
+        "uf": "Piauí",
+        "valor": 32.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Francisco Ayres",
+        "uf": "Piauí",
+        "valor": 32.3,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Floresta do Piauí",
+        "uf": "Piauí",
+        "valor": 32.2,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Itainópolis",
+        "uf": "Piauí",
+        "valor": 32.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 32.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 32.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Santa Rosa do Piauí",
+        "uf": "Piauí",
+        "valor": 32.1,
+        "hora": "00:38"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Pinheiro Machado",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Pedras Altas",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.8,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Herval",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 17,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 17.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 17.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Monte Alegre dos Campos",
+        "uf": "Rio Grande do Sul",
+        "valor": 17.3,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São Francisco de Paula",
+        "uf": "Rio Grande do Sul",
+        "valor": 17.4,
+        "hora": "00:38"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Faro",
+        "uf": "Pará",
+        "valor": 37.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Nhamundá",
+        "uf": "Amazonas",
+        "valor": 37.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 36.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Guarujá",
+        "uf": "São Paulo",
+        "valor": 35.8,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Oriximiná",
+        "uf": "Pará",
+        "valor": 35,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Monte Alegre",
+        "uf": "Pará",
+        "valor": 34.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São Sebastião do Uatumã",
+        "uf": "Amazonas",
+        "valor": 34.2,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Curuá",
+        "uf": "Pará",
+        "valor": 34.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Juruti",
+        "uf": "Pará",
+        "valor": 34.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Óbidos",
+        "uf": "Pará",
+        "valor": 34.1,
+        "hora": "00:38"
+      }
+    ]
   }
 }
