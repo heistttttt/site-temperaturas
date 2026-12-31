@@ -1508,62 +1508,62 @@
       {
         "cidade": "Ribeirão dos Índios",
         "uf": "São Paulo",
-        "valor": 38.7,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Santo Expedito",
-        "uf": "São Paulo",
-        "valor": 38,
-        "hora": "10:39"
+        "valor": 39.6,
+        "hora": "11:41"
       },
       {
         "cidade": "Emilianópolis",
         "uf": "São Paulo",
-        "valor": 37.6,
-        "hora": "10:39"
+        "valor": 38.8,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Santo Expedito",
+        "uf": "São Paulo",
+        "valor": 38.6,
+        "hora": "11:41"
       },
       {
         "cidade": "São João de Meriti",
         "uf": "Rio de Janeiro",
-        "valor": 37.2,
-        "hora": "10:39"
+        "valor": 38.4,
+        "hora": "11:41"
       },
       {
         "cidade": "Nilópolis",
         "uf": "Rio de Janeiro",
-        "valor": 37.2,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Ubatuba",
-        "uf": "São Paulo",
-        "valor": 37.1,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Nova Independência",
-        "uf": "São Paulo",
-        "valor": 37.1,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Presidente Kennedy",
-        "uf": "Espírito Santo",
-        "valor": 36.9,
-        "hora": "10:39"
+        "valor": 38.4,
+        "hora": "11:41"
       },
       {
         "cidade": "Piquerobi",
         "uf": "São Paulo",
-        "valor": 36.9,
-        "hora": "10:39"
+        "valor": 38.1,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Mirante do Paranapanema",
+        "uf": "São Paulo",
+        "valor": 38.1,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Presidente Kennedy",
+        "uf": "Espírito Santo",
+        "valor": 38,
+        "hora": "11:41"
       },
       {
         "cidade": "São João do Pau d'Alho",
         "uf": "São Paulo",
-        "valor": 36.9,
-        "hora": "10:39"
+        "valor": 38,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Ocauçu",
+        "uf": "São Paulo",
+        "valor": 37.9,
+        "hora": "11:41"
       }
     ],
     "frias": [
@@ -1638,20 +1638,44 @@
       {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
-        "valor": 43.9,
-        "hora": "10:39"
+        "valor": 45.3,
+        "hora": "11:41"
       },
       {
-        "cidade": "São Vicente",
+        "cidade": "Bertioga",
         "uf": "São Paulo",
-        "valor": 42.7,
-        "hora": "10:39"
+        "valor": 43.5,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Galinhos",
+        "uf": "Rio Grande do Norte",
+        "valor": 43.2,
+        "hora": "11:41"
       },
       {
         "cidade": "São Gonçalo",
         "uf": "Rio de Janeiro",
+        "valor": 43,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "São Vicente",
+        "uf": "São Paulo",
+        "valor": 42.8,
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Cubatão",
+        "uf": "São Paulo",
         "valor": 42.7,
-        "hora": "10:39"
+        "hora": "11:41"
+      },
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 42.7,
+        "hora": "11:41"
       },
       {
         "cidade": "Peruíbe",
@@ -1663,30 +1687,6 @@
         "cidade": "Pedro de Toledo",
         "uf": "São Paulo",
         "valor": 42.6,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Praia Grande",
-        "uf": "São Paulo",
-        "valor": 42.3,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Itariri",
-        "uf": "São Paulo",
-        "valor": 42.3,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Cubatão",
-        "uf": "São Paulo",
-        "valor": 42.1,
-        "hora": "10:39"
-      },
-      {
-        "cidade": "Paraty",
-        "uf": "Rio de Janeiro",
-        "valor": 42,
         "hora": "10:39"
       }
     ]
