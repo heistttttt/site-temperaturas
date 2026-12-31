@@ -1570,62 +1570,62 @@
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 16.1,
-        "hora": "00:38"
+        "valor": 15.2,
+        "hora": "01:45"
       },
       {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.8,
-        "hora": "00:38"
+        "valor": 15.8,
+        "hora": "01:45"
       },
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 16.9,
-        "hora": "00:38"
+        "valor": 16,
+        "hora": "01:45"
       },
       {
-        "cidade": "Chuí",
+        "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
-        "valor": 17,
-        "hora": "00:38"
+        "valor": 16.2,
+        "hora": "01:45"
       },
       {
-        "cidade": "São Joaquim",
-        "uf": "Santa Catarina",
-        "valor": 17.1,
-        "hora": "00:38"
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.3,
+        "hora": "01:45"
+      },
+      {
+        "cidade": "Sant'Ana do Livramento",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.3,
+        "hora": "01:45"
+      },
+      {
+        "cidade": "Piratini",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.4,
+        "hora": "01:45"
       },
       {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
-        "valor": 17.1,
-        "hora": "00:38"
+        "valor": 16.5,
+        "hora": "01:45"
       },
       {
-        "cidade": "Monte Alegre dos Campos",
-        "uf": "Rio Grande do Sul",
-        "valor": 17.3,
-        "hora": "00:38"
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 16.6,
+        "hora": "01:45"
       },
       {
-        "cidade": "São Francisco de Paula",
-        "uf": "Rio Grande do Sul",
-        "valor": 17.4,
-        "hora": "00:38"
+        "cidade": "Matos Costa",
+        "uf": "Santa Catarina",
+        "valor": 16.8,
+        "hora": "01:45"
       }
     ],
     "sensacao": [
