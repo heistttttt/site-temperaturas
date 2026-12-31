@@ -1570,62 +1570,62 @@
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 13.4,
-        "hora": "04:38"
-      },
-      {
-        "cidade": "Pedras Altas",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.5,
-        "hora": "04:38"
+        "valor": 12.8,
+        "hora": "05:39"
       },
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 14,
-        "hora": "04:38"
+        "valor": 13.2,
+        "hora": "05:39"
       },
       {
-        "cidade": "Sant'Ana do Livramento",
+        "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
-        "valor": 14.6,
-        "hora": "04:38"
-      },
-      {
-        "cidade": "Aceguá",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.6,
-        "hora": "04:38"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.6,
-        "hora": "04:38"
+        "valor": 13.3,
+        "hora": "05:39"
       },
       {
         "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
-        "valor": 14.7,
-        "hora": "04:38"
+        "valor": 13.5,
+        "hora": "05:39"
       },
       {
-        "cidade": "Cambará do Sul",
+        "cidade": "Sant'Ana do Livramento",
         "uf": "Rio Grande do Sul",
-        "valor": 14.7,
-        "hora": "04:38"
+        "valor": 13.9,
+        "hora": "05:39"
+      },
+      {
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.9,
+        "hora": "05:39"
       },
       {
         "cidade": "Piratini",
         "uf": "Rio Grande do Sul",
-        "valor": 15.1,
-        "hora": "04:38"
+        "valor": 14.2,
+        "hora": "05:39"
       },
       {
-        "cidade": "São Joaquim",
-        "uf": "Santa Catarina",
-        "valor": 15.5,
-        "hora": "04:38"
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.3,
+        "hora": "05:39"
+      },
+      {
+        "cidade": "Candiota",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.5,
+        "hora": "05:39"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.6,
+        "hora": "05:39"
       }
     ],
     "sensacao": [
