@@ -1570,62 +1570,62 @@
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 14.8,
-        "hora": "02:39"
+        "valor": 14.1,
+        "hora": "03:42"
       },
       {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
-        "valor": 15.4,
-        "hora": "02:39"
+        "valor": 14.4,
+        "hora": "03:42"
       },
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 15.4,
-        "hora": "02:39"
+        "valor": 14.8,
+        "hora": "03:42"
       },
       {
         "cidade": "Sant'Ana do Livramento",
         "uf": "Rio Grande do Sul",
-        "valor": 15.6,
-        "hora": "02:39"
+        "valor": 15.2,
+        "hora": "03:42"
       },
       {
         "cidade": "Piratini",
         "uf": "Rio Grande do Sul",
-        "valor": 15.7,
-        "hora": "02:39"
+        "valor": 15.2,
+        "hora": "03:42"
       },
       {
         "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "02:39"
-      },
-      {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
-        "valor": 16,
-        "hora": "02:39"
+        "valor": 15.3,
+        "hora": "03:42"
       },
       {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
-        "valor": 16,
-        "hora": "02:39"
+        "valor": 15.6,
+        "hora": "03:42"
       },
       {
-        "cidade": "Cambará do Sul",
+        "cidade": "Canguçu",
         "uf": "Rio Grande do Sul",
-        "valor": 16.1,
-        "hora": "02:39"
+        "valor": 15.9,
+        "hora": "03:42"
       },
       {
-        "cidade": "São José dos Ausentes",
+        "cidade": "Santa Vitória do Palmar",
         "uf": "Rio Grande do Sul",
-        "valor": 16.2,
-        "hora": "01:45"
+        "valor": 15.9,
+        "hora": "03:42"
+      },
+      {
+        "cidade": "São Francisco de Paula",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.9,
+        "hora": "03:42"
       }
     ],
     "sensacao": [
