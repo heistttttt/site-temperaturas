@@ -1570,62 +1570,62 @@
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 14.1,
-        "hora": "03:42"
+        "valor": 13.4,
+        "hora": "04:38"
       },
       {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
-        "valor": 14.4,
-        "hora": "03:42"
+        "valor": 13.5,
+        "hora": "04:38"
       },
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 14.8,
-        "hora": "03:42"
+        "valor": 14,
+        "hora": "04:38"
       },
       {
         "cidade": "Sant'Ana do Livramento",
         "uf": "Rio Grande do Sul",
-        "valor": 15.2,
-        "hora": "03:42"
+        "valor": 14.6,
+        "hora": "04:38"
       },
       {
-        "cidade": "Piratini",
+        "cidade": "Aceguá",
         "uf": "Rio Grande do Sul",
-        "valor": 15.2,
-        "hora": "03:42"
+        "valor": 14.6,
+        "hora": "04:38"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.6,
+        "hora": "04:38"
       },
       {
         "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
-        "valor": 15.3,
-        "hora": "03:42"
+        "valor": 14.7,
+        "hora": "04:38"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.7,
+        "hora": "04:38"
+      },
+      {
+        "cidade": "Piratini",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.1,
+        "hora": "04:38"
       },
       {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
-        "valor": 15.6,
-        "hora": "03:42"
-      },
-      {
-        "cidade": "Canguçu",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "03:42"
-      },
-      {
-        "cidade": "Santa Vitória do Palmar",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "03:42"
-      },
-      {
-        "cidade": "São Francisco de Paula",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "03:42"
+        "valor": 15.5,
+        "hora": "04:38"
       }
     ],
     "sensacao": [
