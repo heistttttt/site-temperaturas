@@ -1690,5 +1690,193 @@
         "hora": "12:45"
       }
     ]
+  },
+  "2027-01-01": {
+    "quentes": [
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 31.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Isaías Coelho",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Itainópolis",
+        "uf": "Piauí",
+        "valor": 31.6,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Campinas do Piauí",
+        "uf": "Piauí",
+        "valor": 31.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Conceição do Canindé",
+        "uf": "Piauí",
+        "valor": 31.3,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Floresta do Piauí",
+        "uf": "Piauí",
+        "valor": 31.3,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Paes Landim",
+        "uf": "Piauí",
+        "valor": 31.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Patos do Piauí",
+        "uf": "Piauí",
+        "valor": 31.1,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Nova Santa Rita",
+        "uf": "Piauí",
+        "valor": 31,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santo Inácio do Piauí",
+        "uf": "Piauí",
+        "valor": 31,
+        "hora": "00:37"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Pinheiro Machado",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Piratini",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.8,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Herval",
+        "uf": "Rio Grande do Sul",
+        "valor": 14,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Canguçu",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.2,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Pedras Altas",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 14.5,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Arroio Grande",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.8,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Pedro Osório",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Morro Redondo",
+        "uf": "Rio Grande do Sul",
+        "valor": 15,
+        "hora": "00:37"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Rubinéia",
+        "uf": "São Paulo",
+        "valor": 37.8,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Itapura",
+        "uf": "São Paulo",
+        "valor": 34.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Panorama",
+        "uf": "São Paulo",
+        "valor": 33.9,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Ilha Solteira",
+        "uf": "São Paulo",
+        "valor": 33.7,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santa Fé do Sul",
+        "uf": "São Paulo",
+        "valor": 33.6,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Três Fronteiras",
+        "uf": "São Paulo",
+        "valor": 33.6,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Seropédica",
+        "uf": "Rio de Janeiro",
+        "valor": 33.5,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Faro",
+        "uf": "Pará",
+        "valor": 33.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Nhamundá",
+        "uf": "Amazonas",
+        "valor": 33.4,
+        "hora": "00:37"
+      },
+      {
+        "cidade": "Santa Clara d'Oeste",
+        "uf": "São Paulo",
+        "valor": 33.4,
+        "hora": "00:37"
+      }
+    ]
   }
 }
