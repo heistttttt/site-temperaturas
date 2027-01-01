@@ -1696,62 +1696,62 @@
       {
         "cidade": "São Francisco do Piauí",
         "uf": "Piauí",
-        "valor": 37,
-        "hora": "10:38"
+        "valor": 38.1,
+        "hora": "11:39"
       },
       {
-        "cidade": "São João da Fronteira",
+        "cidade": "Novo Santo Antônio",
         "uf": "Piauí",
-        "valor": 36.8,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Santa Cruz dos Milagres",
-        "uf": "Piauí",
-        "valor": 36.8,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "São João da Serra",
-        "uf": "Piauí",
-        "valor": 36.6,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Santa Rosa do Piauí",
-        "uf": "Piauí",
-        "valor": 36.5,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "São José do Peixe",
-        "uf": "Piauí",
-        "valor": 36.5,
-        "hora": "10:38"
+        "valor": 38.1,
+        "hora": "11:39"
       },
       {
         "cidade": "Olho d'Água",
         "uf": "Paraíba",
-        "valor": 36.5,
-        "hora": "10:38"
+        "valor": 37.9,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 37.9,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "São João da Fronteira",
+        "uf": "Piauí",
+        "valor": 37.8,
+        "hora": "11:39"
       },
       {
         "cidade": "Paes Landim",
         "uf": "Piauí",
-        "valor": 36.5,
-        "hora": "10:38"
+        "valor": 37.8,
+        "hora": "11:39"
       },
       {
-        "cidade": "Santo Inácio do Piauí",
+        "cidade": "Domingos Mourão",
         "uf": "Piauí",
-        "valor": 36.5,
-        "hora": "10:38"
+        "valor": 37.8,
+        "hora": "11:39"
       },
       {
-        "cidade": "São Félix do Piauí",
+        "cidade": "Oeiras",
         "uf": "Piauí",
-        "valor": 36.5,
-        "hora": "10:38"
+        "valor": 37.8,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "São Miguel do Fidalgo",
+        "uf": "Piauí",
+        "valor": 37.8,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Piracuruca",
+        "uf": "Piauí",
+        "valor": 37.7,
+        "hora": "11:39"
       }
     ],
     "frias": [
@@ -1820,14 +1820,44 @@
       {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
-        "valor": 44,
-        "hora": "10:38"
+        "valor": 49.1,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Macau",
+        "uf": "Rio Grande do Norte",
+        "valor": 46.3,
+        "hora": "11:39"
       },
       {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
-        "valor": 42.2,
-        "hora": "10:38"
+        "valor": 44.9,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Jijoca de Jericoacoara",
+        "uf": "Ceará",
+        "valor": 44.6,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Angra dos Reis",
+        "uf": "Rio de Janeiro",
+        "valor": 43.7,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Cabo Frio",
+        "uf": "Rio de Janeiro",
+        "valor": 43.5,
+        "hora": "11:39"
+      },
+      {
+        "cidade": "Cajueiro da Praia",
+        "uf": "Piauí",
+        "valor": 42.9,
+        "hora": "11:39"
       },
       {
         "cidade": "São Gonçalo",
@@ -1836,46 +1866,16 @@
         "hora": "10:38"
       },
       {
-        "cidade": "Angra dos Reis",
-        "uf": "Rio de Janeiro",
-        "valor": 41.8,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Cabo Frio",
-        "uf": "Rio de Janeiro",
-        "valor": 40.5,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Macau",
-        "uf": "Rio Grande do Norte",
-        "valor": 40.3,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Seropédica",
-        "uf": "Rio de Janeiro",
-        "valor": 39.9,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Jijoca de Jericoacoara",
-        "uf": "Ceará",
-        "valor": 39.9,
-        "hora": "10:38"
+        "cidade": "São Luís",
+        "uf": "Maranhão",
+        "valor": 40.6,
+        "hora": "11:39"
       },
       {
         "cidade": "Paulicéia",
         "uf": "São Paulo",
-        "valor": 39.8,
-        "hora": "10:38"
-      },
-      {
-        "cidade": "Santa Mercedes",
-        "uf": "São Paulo",
-        "valor": 39.8,
-        "hora": "10:38"
+        "valor": 40.4,
+        "hora": "11:39"
       }
     ]
   }
