@@ -1854,16 +1854,16 @@
         "hora": "11:39"
       },
       {
+        "cidade": "Sento Sé",
+        "uf": "Bahia",
+        "valor": 44.9,
+        "hora": "15:41"
+      },
+      {
         "cidade": "Angra dos Reis",
         "uf": "Rio de Janeiro",
         "valor": 43.7,
         "hora": "11:39"
-      },
-      {
-        "cidade": "Sento Sé",
-        "uf": "Bahia",
-        "valor": 43.4,
-        "hora": "14:41"
       },
       {
         "cidade": "Cajueiro da Praia",
