@@ -1758,8 +1758,14 @@
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 12.9,
-        "hora": "04:42"
+        "valor": 12.8,
+        "hora": "05:36"
+      },
+      {
+        "cidade": "Cerrito",
+        "uf": "Rio Grande do Sul",
+        "valor": 12.8,
+        "hora": "05:36"
       },
       {
         "cidade": "Pedro Osório",
@@ -1774,46 +1780,40 @@
         "hora": "04:42"
       },
       {
+        "cidade": "Arroio Grande",
+        "uf": "Rio Grande do Sul",
+        "valor": 13,
+        "hora": "05:36"
+      },
+      {
         "cidade": "Piratini",
         "uf": "Rio Grande do Sul",
         "valor": 13.1,
         "hora": "04:42"
       },
       {
-        "cidade": "Arroio Grande",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.2,
-        "hora": "04:42"
-      },
-      {
-        "cidade": "Cerrito",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.3,
-        "hora": "04:42"
-      },
-      {
         "cidade": "Canguçu",
         "uf": "Rio Grande do Sul",
-        "valor": 13.4,
-        "hora": "04:42"
-      },
-      {
-        "cidade": "Jaguarão",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.6,
-        "hora": "04:42"
+        "valor": 13.3,
+        "hora": "05:36"
       },
       {
         "cidade": "Aceguá",
         "uf": "Rio Grande do Sul",
-        "valor": 13.8,
-        "hora": "04:42"
+        "valor": 13.4,
+        "hora": "05:36"
       },
       {
-        "cidade": "Pedras Altas",
+        "cidade": "Jaguarão",
         "uf": "Rio Grande do Sul",
-        "valor": 13.8,
-        "hora": "04:42"
+        "valor": 13.5,
+        "hora": "05:36"
+      },
+      {
+        "cidade": "Capão do Leão",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.7,
+        "hora": "05:36"
       }
     ],
     "sensacao": [
