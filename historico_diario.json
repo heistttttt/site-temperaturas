@@ -1708,14 +1708,14 @@
       {
         "cidade": "São José do Divino",
         "uf": "Piauí",
-        "valor": 39.7,
-        "hora": "13:41"
+        "valor": 39.8,
+        "hora": "14:41"
       },
       {
         "cidade": "Domingos Mourão",
         "uf": "Piauí",
-        "valor": 39.5,
-        "hora": "13:41"
+        "valor": 39.8,
+        "hora": "14:41"
       },
       {
         "cidade": "São Francisco do Oeste",
@@ -1724,14 +1724,20 @@
         "hora": "13:41"
       },
       {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 39.2,
-        "hora": "13:41"
-      },
-      {
         "cidade": "Tabuleiro do Norte",
         "uf": "Ceará",
+        "valor": 39.3,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "Juazeiro do Piauí",
+        "uf": "Piauí",
+        "valor": 39.3,
+        "hora": "14:41"
+      },
+      {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
         "valor": 39.2,
         "hora": "13:41"
       },
@@ -1745,12 +1751,6 @@
         "cidade": "São Miguel do Fidalgo",
         "uf": "Piauí",
         "valor": 39.1,
-        "hora": "13:41"
-      },
-      {
-        "cidade": "Novo Santo Antônio",
-        "uf": "Piauí",
-        "valor": 39,
         "hora": "13:41"
       }
     ],
@@ -1860,6 +1860,12 @@
         "hora": "11:39"
       },
       {
+        "cidade": "Sento Sé",
+        "uf": "Bahia",
+        "valor": 43.4,
+        "hora": "14:41"
+      },
+      {
         "cidade": "Cajueiro da Praia",
         "uf": "Piauí",
         "valor": 42.9,
@@ -1870,12 +1876,6 @@
         "uf": "Rio de Janeiro",
         "valor": 42.5,
         "hora": "12:37"
-      },
-      {
-        "cidade": "Colares",
-        "uf": "Pará",
-        "valor": 42.5,
-        "hora": "13:41"
       }
     ]
   }
