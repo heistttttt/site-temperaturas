@@ -1694,64 +1694,64 @@
   "2027-01-01": {
     "quentes": [
       {
-        "cidade": "São José do Divino",
-        "uf": "Piauí",
-        "valor": 39.2,
-        "hora": "12:37"
-      },
-      {
         "cidade": "Piracuruca",
         "uf": "Piauí",
-        "valor": 39.1,
-        "hora": "12:37"
+        "valor": 40.1,
+        "hora": "13:41"
+      },
+      {
+        "cidade": "Nazaré do Piauí",
+        "uf": "Piauí",
+        "valor": 40,
+        "hora": "13:41"
+      },
+      {
+        "cidade": "São José do Divino",
+        "uf": "Piauí",
+        "valor": 39.7,
+        "hora": "13:41"
       },
       {
         "cidade": "Domingos Mourão",
         "uf": "Piauí",
-        "valor": 39,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "São Francisco do Piauí",
-        "uf": "Piauí",
-        "valor": 38.8,
-        "hora": "12:37"
-      },
-      {
-        "cidade": "São Miguel do Fidalgo",
-        "uf": "Piauí",
-        "valor": 38.8,
-        "hora": "12:37"
+        "valor": 39.5,
+        "hora": "13:41"
       },
       {
         "cidade": "São Francisco do Oeste",
         "uf": "Rio Grande do Norte",
-        "valor": 38.8,
-        "hora": "12:37"
+        "valor": 39.3,
+        "hora": "13:41"
       },
       {
         "cidade": "São João do Piauí",
         "uf": "Piauí",
-        "valor": 38.7,
-        "hora": "12:37"
+        "valor": 39.2,
+        "hora": "13:41"
       },
       {
-        "cidade": "Piripiri",
-        "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "12:37"
+        "cidade": "Tabuleiro do Norte",
+        "uf": "Ceará",
+        "valor": 39.2,
+        "hora": "13:41"
       },
       {
-        "cidade": "Ribeira do Piauí",
+        "cidade": "São Francisco do Piauí",
         "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "12:37"
+        "valor": 39.1,
+        "hora": "13:41"
       },
       {
-        "cidade": "Santo Inácio do Piauí",
+        "cidade": "São Miguel do Fidalgo",
         "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "12:37"
+        "valor": 39.1,
+        "hora": "13:41"
+      },
+      {
+        "cidade": "Novo Santo Antônio",
+        "uf": "Piauí",
+        "valor": 39,
+        "hora": "13:41"
       }
     ],
     "frias": [
@@ -1830,28 +1830,28 @@
         "hora": "12:37"
       },
       {
+        "cidade": "Cabo Frio",
+        "uf": "Rio de Janeiro",
+        "valor": 46.4,
+        "hora": "13:41"
+      },
+      {
         "cidade": "Jijoca de Jericoacoara",
         "uf": "Ceará",
         "valor": 46,
         "hora": "12:37"
       },
       {
-        "cidade": "Cabo Frio",
-        "uf": "Rio de Janeiro",
-        "valor": 45.5,
-        "hora": "12:37"
+        "cidade": "Grossos",
+        "uf": "Rio Grande do Norte",
+        "valor": 45.9,
+        "hora": "13:41"
       },
       {
         "cidade": "Rio de Janeiro",
         "uf": "Rio de Janeiro",
         "valor": 44.9,
         "hora": "11:39"
-      },
-      {
-        "cidade": "Grossos",
-        "uf": "Rio Grande do Norte",
-        "valor": 44.5,
-        "hora": "12:37"
       },
       {
         "cidade": "Angra dos Reis",
@@ -1874,8 +1874,8 @@
       {
         "cidade": "Colares",
         "uf": "Pará",
-        "valor": 41.8,
-        "hora": "12:37"
+        "valor": 42.5,
+        "hora": "13:41"
       }
     ]
   }
