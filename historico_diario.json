@@ -1694,6 +1694,30 @@
   "2027-01-01": {
     "quentes": [
       {
+        "cidade": "Santa Rosa do Piauí",
+        "uf": "Piauí",
+        "valor": 32.4,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Nazaré do Piauí",
+        "uf": "Piauí",
+        "valor": 32.3,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Oeiras",
+        "uf": "Piauí",
+        "valor": 32.2,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "São Francisco do Piauí",
+        "uf": "Piauí",
+        "valor": 32.2,
+        "hora": "07:41"
+      },
+      {
         "cidade": "Rubinéia",
         "uf": "São Paulo",
         "valor": 31.9,
@@ -1706,51 +1730,27 @@
         "hora": "00:37"
       },
       {
+        "cidade": "Santa Cruz do Piauí",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "São José do Peixe",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 31.7,
+        "hora": "07:41"
+      },
+      {
         "cidade": "Itainópolis",
         "uf": "Piauí",
         "valor": 31.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Campinas do Piauí",
-        "uf": "Piauí",
-        "valor": 31.4,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Conceição do Canindé",
-        "uf": "Piauí",
-        "valor": 31.3,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Floresta do Piauí",
-        "uf": "Piauí",
-        "valor": 31.3,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Paes Landim",
-        "uf": "Piauí",
-        "valor": 31.2,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Patos do Piauí",
-        "uf": "Piauí",
-        "valor": 31.1,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Nova Santa Rita",
-        "uf": "Piauí",
-        "valor": 31,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Santo Inácio do Piauí",
-        "uf": "Piauí",
-        "valor": 31,
         "hora": "00:37"
       }
     ],
@@ -1824,58 +1824,58 @@
         "hora": "00:37"
       },
       {
-        "cidade": "Itapura",
-        "uf": "São Paulo",
-        "valor": 34.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Panorama",
-        "uf": "São Paulo",
-        "valor": 33.9,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Ilha Solteira",
-        "uf": "São Paulo",
-        "valor": 33.7,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Santa Fé do Sul",
-        "uf": "São Paulo",
-        "valor": 33.6,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Três Fronteiras",
-        "uf": "São Paulo",
-        "valor": 33.6,
-        "hora": "00:37"
-      },
-      {
         "cidade": "Seropédica",
         "uf": "Rio de Janeiro",
-        "valor": 33.5,
-        "hora": "00:37"
+        "valor": 36.4,
+        "hora": "07:41"
       },
       {
         "cidade": "Ubatuba",
         "uf": "São Paulo",
-        "valor": 33.5,
-        "hora": "06:37"
+        "valor": 35.7,
+        "hora": "07:41"
       },
       {
-        "cidade": "Faro",
-        "uf": "Pará",
-        "valor": 33.4,
-        "hora": "00:37"
+        "cidade": "Nilópolis",
+        "uf": "Rio de Janeiro",
+        "valor": 35.7,
+        "hora": "07:41"
       },
       {
-        "cidade": "Nhamundá",
-        "uf": "Amazonas",
-        "valor": 33.4,
-        "hora": "00:37"
+        "cidade": "São João de Meriti",
+        "uf": "Rio de Janeiro",
+        "valor": 35.7,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Queimados",
+        "uf": "Rio de Janeiro",
+        "valor": 35.3,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Tanguá",
+        "uf": "Rio de Janeiro",
+        "valor": 35.1,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Nova Iguaçu",
+        "uf": "Rio de Janeiro",
+        "valor": 34.9,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "Rio de Janeiro",
+        "valor": 34.8,
+        "hora": "07:41"
+      },
+      {
+        "cidade": "São Luís",
+        "uf": "Maranhão",
+        "valor": 34.8,
+        "hora": "07:41"
       }
     ]
   }
