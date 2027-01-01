@@ -1764,56 +1764,56 @@
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 13.6,
-        "hora": "01:41"
+        "valor": 13.4,
+        "hora": "02:42"
       },
       {
         "cidade": "Piratini",
         "uf": "Rio Grande do Sul",
-        "valor": 13.7,
-        "hora": "01:41"
+        "valor": 13.6,
+        "hora": "02:42"
       },
       {
         "cidade": "Canguçu",
         "uf": "Rio Grande do Sul",
-        "valor": 13.9,
-        "hora": "01:41"
+        "valor": 13.8,
+        "hora": "02:42"
       },
       {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
-        "valor": 14.3,
-        "hora": "01:41"
+        "valor": 14.1,
+        "hora": "02:42"
       },
       {
         "cidade": "Arroio Grande",
         "uf": "Rio Grande do Sul",
-        "valor": 14.4,
-        "hora": "01:41"
+        "valor": 14.1,
+        "hora": "02:42"
+      },
+      {
+        "cidade": "Jaguarão",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.1,
+        "hora": "02:42"
       },
       {
         "cidade": "Morro Redondo",
         "uf": "Rio Grande do Sul",
-        "valor": 14.4,
-        "hora": "01:41"
+        "valor": 14.3,
+        "hora": "02:42"
+      },
+      {
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.3,
+        "hora": "02:42"
       },
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
         "valor": 14.5,
         "hora": "00:37"
-      },
-      {
-        "cidade": "Jaguarão",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.6,
-        "hora": "01:41"
-      },
-      {
-        "cidade": "Pedro Osório",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.7,
-        "hora": "01:41"
       }
     ],
     "sensacao": [
