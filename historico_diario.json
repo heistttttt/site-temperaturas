@@ -1758,32 +1758,44 @@
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 13.4,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Piratini",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.8,
-        "hora": "00:37"
+        "valor": 13.3,
+        "hora": "01:41"
       },
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 14,
-        "hora": "00:37"
+        "valor": 13.6,
+        "hora": "01:41"
+      },
+      {
+        "cidade": "Piratini",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.7,
+        "hora": "01:41"
       },
       {
         "cidade": "Canguçu",
         "uf": "Rio Grande do Sul",
-        "valor": 14.2,
-        "hora": "00:37"
+        "valor": 13.9,
+        "hora": "01:41"
       },
       {
         "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
+        "valor": 14.3,
+        "hora": "01:41"
+      },
+      {
+        "cidade": "Arroio Grande",
+        "uf": "Rio Grande do Sul",
         "valor": 14.4,
-        "hora": "00:37"
+        "hora": "01:41"
+      },
+      {
+        "cidade": "Morro Redondo",
+        "uf": "Rio Grande do Sul",
+        "valor": 14.4,
+        "hora": "01:41"
       },
       {
         "cidade": "Bom Jardim da Serra",
@@ -1792,28 +1804,16 @@
         "hora": "00:37"
       },
       {
-        "cidade": "Arroio Grande",
+        "cidade": "Jaguarão",
         "uf": "Rio Grande do Sul",
-        "valor": 14.8,
-        "hora": "00:37"
+        "valor": 14.6,
+        "hora": "01:41"
       },
       {
         "cidade": "Pedro Osório",
         "uf": "Rio Grande do Sul",
-        "valor": 14.9,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "São José dos Ausentes",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.9,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Morro Redondo",
-        "uf": "Rio Grande do Sul",
-        "valor": 15,
-        "hora": "00:37"
+        "valor": 14.7,
+        "hora": "01:41"
       }
     ],
     "sensacao": [
