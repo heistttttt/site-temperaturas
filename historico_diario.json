@@ -1758,62 +1758,62 @@
       {
         "cidade": "Herval",
         "uf": "Rio Grande do Sul",
-        "valor": 13.2,
-        "hora": "03:37"
+        "valor": 12.9,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Pedro Osório",
+        "uf": "Rio Grande do Sul",
+        "valor": 12.9,
+        "hora": "04:42"
       },
       {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
-        "valor": 13.3,
-        "hora": "01:41"
+        "valor": 13,
+        "hora": "04:42"
       },
       {
         "cidade": "Piratini",
         "uf": "Rio Grande do Sul",
-        "valor": 13.6,
-        "hora": "02:42"
-      },
-      {
-        "cidade": "Canguçu",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.8,
-        "hora": "02:42"
-      },
-      {
-        "cidade": "Jaguarão",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.8,
-        "hora": "03:37"
+        "valor": 13.1,
+        "hora": "04:42"
       },
       {
         "cidade": "Arroio Grande",
         "uf": "Rio Grande do Sul",
-        "valor": 13.9,
-        "hora": "03:37"
-      },
-      {
-        "cidade": "Aceguá",
-        "uf": "Rio Grande do Sul",
-        "valor": 14,
-        "hora": "03:37"
-      },
-      {
-        "cidade": "Pedras Altas",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.1,
-        "hora": "02:42"
-      },
-      {
-        "cidade": "Morro Redondo",
-        "uf": "Rio Grande do Sul",
-        "valor": 14.3,
-        "hora": "02:42"
+        "valor": 13.2,
+        "hora": "04:42"
       },
       {
         "cidade": "Cerrito",
         "uf": "Rio Grande do Sul",
-        "valor": 14.3,
-        "hora": "03:37"
+        "valor": 13.3,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Canguçu",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.4,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Jaguarão",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.6,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.8,
+        "hora": "04:42"
+      },
+      {
+        "cidade": "Pedras Altas",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.8,
+        "hora": "04:42"
       }
     ],
     "sensacao": [
