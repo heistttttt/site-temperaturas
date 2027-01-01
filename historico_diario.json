@@ -1756,16 +1756,16 @@
     ],
     "frias": [
       {
+        "cidade": "Herval",
+        "uf": "Rio Grande do Sul",
+        "valor": 13.2,
+        "hora": "03:37"
+      },
+      {
         "cidade": "Pinheiro Machado",
         "uf": "Rio Grande do Sul",
         "valor": 13.3,
         "hora": "01:41"
-      },
-      {
-        "cidade": "Herval",
-        "uf": "Rio Grande do Sul",
-        "valor": 13.4,
-        "hora": "02:42"
       },
       {
         "cidade": "Piratini",
@@ -1780,19 +1780,25 @@
         "hora": "02:42"
       },
       {
-        "cidade": "Pedras Altas",
+        "cidade": "Jaguarão",
         "uf": "Rio Grande do Sul",
-        "valor": 14.1,
-        "hora": "02:42"
+        "valor": 13.8,
+        "hora": "03:37"
       },
       {
         "cidade": "Arroio Grande",
         "uf": "Rio Grande do Sul",
-        "valor": 14.1,
-        "hora": "02:42"
+        "valor": 13.9,
+        "hora": "03:37"
       },
       {
-        "cidade": "Jaguarão",
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 14,
+        "hora": "03:37"
+      },
+      {
+        "cidade": "Pedras Altas",
         "uf": "Rio Grande do Sul",
         "valor": 14.1,
         "hora": "02:42"
@@ -1804,16 +1810,10 @@
         "hora": "02:42"
       },
       {
-        "cidade": "Aceguá",
+        "cidade": "Cerrito",
         "uf": "Rio Grande do Sul",
         "valor": 14.3,
-        "hora": "02:42"
-      },
-      {
-        "cidade": "Bom Jardim da Serra",
-        "uf": "Santa Catarina",
-        "valor": 14.5,
-        "hora": "00:37"
+        "hora": "03:37"
       }
     ],
     "sensacao": [
