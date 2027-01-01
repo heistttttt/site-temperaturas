@@ -1860,6 +1860,12 @@
         "hora": "00:37"
       },
       {
+        "cidade": "Ubatuba",
+        "uf": "São Paulo",
+        "valor": 33.5,
+        "hora": "06:37"
+      },
+      {
         "cidade": "Faro",
         "uf": "Pará",
         "valor": 33.4,
@@ -1868,12 +1874,6 @@
       {
         "cidade": "Nhamundá",
         "uf": "Amazonas",
-        "valor": 33.4,
-        "hora": "00:37"
-      },
-      {
-        "cidade": "Santa Clara d'Oeste",
-        "uf": "São Paulo",
         "valor": 33.4,
         "hora": "00:37"
       }
