@@ -1962,6 +1962,12 @@
         "hora": "05:38"
       },
       {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 15,
+        "hora": "06:45"
+      },
+      {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 15.1,
@@ -1975,12 +1981,6 @@
       },
       {
         "cidade": "Canguçu",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.3,
-        "hora": "05:38"
-      },
-      {
-        "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
         "valor": 15.3,
         "hora": "05:38"
