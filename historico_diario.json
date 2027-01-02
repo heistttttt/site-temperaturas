@@ -1956,6 +1956,12 @@
         "hora": "04:42"
       },
       {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 15,
+        "hora": "05:38"
+      },
+      {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
         "valor": 15.1,
@@ -1968,10 +1974,16 @@
         "hora": "04:42"
       },
       {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
-        "valor": 15.2,
-        "hora": "04:42"
+        "cidade": "Canguçu",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.3,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.3,
+        "hora": "05:38"
       },
       {
         "cidade": "Piratini",
@@ -1980,28 +1992,16 @@
         "hora": "04:42"
       },
       {
-        "cidade": "Canguçu",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.5,
-        "hora": "04:42"
-      },
-      {
-        "cidade": "São Francisco de Paula",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.6,
-        "hora": "04:42"
-      },
-      {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
-        "valor": 15.6,
-        "hora": "04:42"
-      },
-      {
         "cidade": "Canela",
         "uf": "Rio Grande do Sul",
-        "valor": 15.6,
-        "hora": "04:42"
+        "valor": 15.5,
+        "hora": "05:38"
+      },
+      {
+        "cidade": "Gramado",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.5,
+        "hora": "05:38"
       }
     ],
     "sensacao": [
