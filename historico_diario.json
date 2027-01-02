@@ -1900,15 +1900,15 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Isaías Coelho",
+        "uf": "Piauí",
+        "valor": 31.3,
+        "hora": "01:36"
+      },
+      {
         "cidade": "Itainópolis",
         "uf": "Piauí",
         "valor": 31.2,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Isaías Coelho",
-        "uf": "Piauí",
-        "valor": 31.1,
         "hora": "00:38"
       },
       {
@@ -1946,8 +1946,8 @@
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 15.5,
-        "hora": "00:38"
+        "valor": 15.4,
+        "hora": "01:36"
       },
       {
         "cidade": "São Joaquim",
@@ -1958,8 +1958,8 @@
       {
         "cidade": "Cambará do Sul",
         "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "00:38"
+        "valor": 15.7,
+        "hora": "01:36"
       },
       {
         "cidade": "São José dos Ausentes",
@@ -1970,14 +1970,26 @@
       {
         "cidade": "São Francisco de Paula",
         "uf": "Rio Grande do Sul",
+        "valor": 16.1,
+        "hora": "01:36"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
         "valor": 16.3,
-        "hora": "00:38"
+        "hora": "01:36"
+      },
+      {
+        "cidade": "Senador Amaral",
+        "uf": "Minas Gerais",
+        "valor": 16.3,
+        "hora": "01:36"
       },
       {
         "cidade": "Aceguá",
         "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
+        "valor": 16.4,
+        "hora": "01:36"
       },
       {
         "cidade": "Canela",
@@ -1988,18 +2000,6 @@
       {
         "cidade": "Gramado",
         "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Jaguarão",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Urupema",
-        "uf": "Santa Catarina",
         "valor": 16.5,
         "hora": "00:38"
       }
