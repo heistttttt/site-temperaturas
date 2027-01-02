@@ -1884,8 +1884,8 @@
       {
         "cidade": "Ibotirama",
         "uf": "Bahia",
-        "valor": 39.6,
-        "hora": "14:38"
+        "valor": 39.9,
+        "hora": "15:36"
       },
       {
         "cidade": "Domingos Mourão",
@@ -1896,14 +1896,38 @@
       {
         "cidade": "Avelino Lopes",
         "uf": "Piauí",
-        "valor": 39,
-        "hora": "14:38"
+        "valor": 39.2,
+        "hora": "15:36"
+      },
+      {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 39.1,
+        "hora": "15:36"
       },
       {
         "cidade": "Novo Santo Antônio",
         "uf": "Piauí",
+        "valor": 38.9,
+        "hora": "15:36"
+      },
+      {
+        "cidade": "Ibipitanga",
+        "uf": "Bahia",
+        "valor": 38.9,
+        "hora": "15:36"
+      },
+      {
+        "cidade": "Morpará",
+        "uf": "Bahia",
+        "valor": 38.9,
+        "hora": "15:36"
+      },
+      {
+        "cidade": "Júlio Borges",
+        "uf": "Piauí",
         "valor": 38.8,
-        "hora": "13:39"
+        "hora": "15:36"
       },
       {
         "cidade": "Aroeiras do Itaim",
@@ -1912,34 +1936,10 @@
         "hora": "13:39"
       },
       {
-        "cidade": "Ibipitanga",
+        "cidade": "Buritirama",
         "uf": "Bahia",
         "valor": 38.7,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Júlio Borges",
-        "uf": "Piauí",
-        "valor": 38.7,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Barra",
-        "uf": "Bahia",
-        "valor": 38.7,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Morpará",
-        "uf": "Bahia",
-        "valor": 38.7,
-        "hora": "14:38"
-      },
-      {
-        "cidade": "Paratinga",
-        "uf": "Bahia",
-        "valor": 38.6,
-        "hora": "13:39"
+        "hora": "15:36"
       }
     ],
     "frias": [
@@ -2030,6 +2030,12 @@
         "hora": "12:41"
       },
       {
+        "cidade": "Bonfim",
+        "uf": "Roraima",
+        "valor": 40,
+        "hora": "15:36"
+      },
+      {
         "cidade": "Grossos",
         "uf": "Rio Grande do Norte",
         "valor": 39.9,
@@ -2042,6 +2048,12 @@
         "hora": "11:36"
       },
       {
+        "cidade": "Ibotirama",
+        "uf": "Bahia",
+        "valor": 39.9,
+        "hora": "15:36"
+      },
+      {
         "cidade": "Alvorada",
         "uf": "Tocantins",
         "valor": 39.8,
@@ -2052,18 +2064,6 @@
         "uf": "Maranhão",
         "valor": 39.7,
         "hora": "10:42"
-      },
-      {
-        "cidade": "Nina Rodrigues",
-        "uf": "Maranhão",
-        "valor": 39.7,
-        "hora": "10:42"
-      },
-      {
-        "cidade": "Bacabal",
-        "uf": "Maranhão",
-        "valor": 39.7,
-        "hora": "12:41"
       }
     ]
   }
