@@ -1878,5 +1878,193 @@
         "hora": "12:37"
       }
     ]
+  },
+  "2027-01-02": {
+    "quentes": [
+      {
+        "cidade": "João Costa",
+        "uf": "Piauí",
+        "valor": 32.2,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Conceição do Canindé",
+        "uf": "Piauí",
+        "valor": 31.4,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 31.3,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Itainópolis",
+        "uf": "Piauí",
+        "valor": 31.2,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Isaías Coelho",
+        "uf": "Piauí",
+        "valor": 31.1,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Campinas do Piauí",
+        "uf": "Piauí",
+        "valor": 31,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Nova Santa Rita",
+        "uf": "Piauí",
+        "valor": 31,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Simplício Mendes",
+        "uf": "Piauí",
+        "valor": 30.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Campo Alegre do Fidalgo",
+        "uf": "Piauí",
+        "valor": 30.8,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Jacobina do Piauí",
+        "uf": "Piauí",
+        "valor": 30.8,
+        "hora": "00:38"
+      }
+    ],
+    "frias": [
+      {
+        "cidade": "Bom Jardim da Serra",
+        "uf": "Santa Catarina",
+        "valor": 15.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São Joaquim",
+        "uf": "Santa Catarina",
+        "valor": 15.7,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São José dos Ausentes",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "São Francisco de Paula",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.3,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Aceguá",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Canela",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Gramado",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Jaguarão",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Urupema",
+        "uf": "Santa Catarina",
+        "valor": 16.5,
+        "hora": "00:38"
+      }
+    ],
+    "sensacao": [
+      {
+        "cidade": "Curuá",
+        "uf": "Pará",
+        "valor": 36.7,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Oriximiná",
+        "uf": "Pará",
+        "valor": 35.5,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Monte Alegre",
+        "uf": "Pará",
+        "valor": 34.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Terra Santa",
+        "uf": "Pará",
+        "valor": 34.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Palmas",
+        "uf": "Tocantins",
+        "valor": 33.9,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Faro",
+        "uf": "Pará",
+        "valor": 33.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Nhamundá",
+        "uf": "Amazonas",
+        "valor": 33.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Óbidos",
+        "uf": "Pará",
+        "valor": 33.6,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Alenquer",
+        "uf": "Pará",
+        "valor": 33.3,
+        "hora": "00:38"
+      },
+      {
+        "cidade": "Janduís",
+        "uf": "Rio Grande do Norte",
+        "valor": 33.3,
+        "hora": "00:38"
+      }
+    ]
   }
 }
