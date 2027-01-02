@@ -1884,62 +1884,62 @@
       {
         "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 35.5,
-        "hora": "09:37"
+        "valor": 37,
+        "hora": "10:42"
       },
       {
-        "cidade": "Picos",
+        "cidade": "Santa Cruz do Piauí",
         "uf": "Piauí",
-        "valor": 35,
-        "hora": "09:37"
+        "valor": 36.7,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Wall Ferraz",
+        "uf": "Piauí",
+        "valor": 36.5,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Santo Inácio do Piauí",
+        "uf": "Piauí",
+        "valor": 36.4,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 36.3,
+        "hora": "10:42"
       },
       {
         "cidade": "São José do Bonfim",
         "uf": "Paraíba",
-        "valor": 34.8,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Santana do Matos",
-        "uf": "Rio Grande do Norte",
-        "valor": 34.8,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São Lourenço do Piauí",
-        "uf": "Piauí",
-        "valor": 34.7,
-        "hora": "09:37"
+        "valor": 36.1,
+        "hora": "10:42"
       },
       {
         "cidade": "Santo Antônio de Lisboa",
         "uf": "Piauí",
-        "valor": 34.6,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Redenção do Gurguéia",
-        "uf": "Piauí",
-        "valor": 34.5,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São Desidério",
-        "uf": "Bahia",
-        "valor": 34.5,
-        "hora": "09:37"
+        "valor": 36.1,
+        "hora": "10:42"
       },
       {
         "cidade": "Várzea",
         "uf": "Paraíba",
-        "valor": 34.5,
-        "hora": "09:37"
+        "valor": 36.1,
+        "hora": "10:42"
       },
       {
-        "cidade": "Sussuapara",
+        "cidade": "Parelhas",
+        "uf": "Rio Grande do Norte",
+        "valor": 36.1,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Parnaguá",
         "uf": "Piauí",
-        "valor": 34.4,
-        "hora": "09:37"
+        "valor": 36.1,
+        "hora": "10:42"
       }
     ],
     "frias": [
@@ -2008,62 +2008,62 @@
       {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
-        "valor": 39.1,
-        "hora": "09:37"
+        "valor": 42,
+        "hora": "10:42"
       },
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 38.9,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Santana do Matos",
-        "uf": "Rio Grande do Norte",
-        "valor": 38.7,
-        "hora": "09:37"
+        "valor": 40.7,
+        "hora": "10:42"
       },
       {
         "cidade": "Vargem Grande",
         "uf": "Maranhão",
-        "valor": 38,
-        "hora": "09:37"
+        "valor": 39.7,
+        "hora": "10:42"
       },
       {
-        "cidade": "Santa Quitéria do Maranhão",
+        "cidade": "Nina Rodrigues",
         "uf": "Maranhão",
-        "valor": 37.8,
-        "hora": "09:37"
+        "valor": 39.7,
+        "hora": "10:42"
       },
       {
-        "cidade": "Porto",
-        "uf": "Piauí",
-        "valor": 37.8,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Pinheiro",
-        "uf": "Maranhão",
-        "valor": 37.8,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "Santa Rita",
-        "uf": "Maranhão",
-        "valor": 37.7,
-        "hora": "09:37"
-      },
-      {
-        "cidade": "São Bento",
-        "uf": "Maranhão",
-        "valor": 37.6,
-        "hora": "09:37"
+        "cidade": "Triunfo Potiguar",
+        "uf": "Rio Grande do Norte",
+        "valor": 39.5,
+        "hora": "10:42"
       },
       {
         "cidade": "Vitória do Mearim",
         "uf": "Maranhão",
-        "valor": 37.6,
-        "hora": "09:37"
+        "valor": 39.3,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Cajueiro da Praia",
+        "uf": "Piauí",
+        "valor": 39.3,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Pirapemas",
+        "uf": "Maranhão",
+        "valor": 39.2,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Upanema",
+        "uf": "Rio Grande do Norte",
+        "valor": 39.1,
+        "hora": "10:42"
+      },
+      {
+        "cidade": "Miguel Alves",
+        "uf": "Piauí",
+        "valor": 39,
+        "hora": "10:42"
       }
     ]
   }
