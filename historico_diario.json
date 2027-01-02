@@ -1888,6 +1888,12 @@
         "hora": "15:36"
       },
       {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 39.4,
+        "hora": "16:36"
+      },
+      {
         "cidade": "Domingos Mourão",
         "uf": "Piauí",
         "valor": 39.2,
@@ -1897,12 +1903,6 @@
         "cidade": "Avelino Lopes",
         "uf": "Piauí",
         "valor": 39.2,
-        "hora": "15:36"
-      },
-      {
-        "cidade": "Barra",
-        "uf": "Bahia",
-        "valor": 39.1,
         "hora": "15:36"
       },
       {
