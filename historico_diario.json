@@ -1882,14 +1882,26 @@
   "2027-01-02": {
     "quentes": [
       {
-        "cidade": "Novo Santo Antônio",
-        "uf": "Piauí",
-        "valor": 38.8,
-        "hora": "13:39"
-      },
-      {
         "cidade": "Ibotirama",
         "uf": "Bahia",
+        "valor": 39.6,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Domingos Mourão",
+        "uf": "Piauí",
+        "valor": 39.2,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Avelino Lopes",
+        "uf": "Piauí",
+        "valor": 39,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Novo Santo Antônio",
+        "uf": "Piauí",
         "valor": 38.8,
         "hora": "13:39"
       },
@@ -1900,45 +1912,33 @@
         "hora": "13:39"
       },
       {
-        "cidade": "Domingos Mourão",
+        "cidade": "Ibipitanga",
+        "uf": "Bahia",
+        "valor": 38.7,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Júlio Borges",
         "uf": "Piauí",
         "valor": 38.7,
-        "hora": "13:39"
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Barra",
+        "uf": "Bahia",
+        "valor": 38.7,
+        "hora": "14:38"
+      },
+      {
+        "cidade": "Morpará",
+        "uf": "Bahia",
+        "valor": 38.7,
+        "hora": "14:38"
       },
       {
         "cidade": "Paratinga",
         "uf": "Bahia",
         "valor": 38.6,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Avelino Lopes",
-        "uf": "Piauí",
-        "valor": 38.5,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Santa Cruz do Piauí",
-        "uf": "Piauí",
-        "valor": 38.3,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Serra do Ramalho",
-        "uf": "Bahia",
-        "valor": 38.3,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Ibipitanga",
-        "uf": "Bahia",
-        "valor": 38.3,
-        "hora": "13:39"
-      },
-      {
-        "cidade": "Júlio Borges",
-        "uf": "Piauí",
-        "valor": 38.3,
         "hora": "13:39"
       }
     ],
