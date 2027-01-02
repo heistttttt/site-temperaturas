@@ -1884,62 +1884,62 @@
       {
         "cidade": "Aroeiras do Itaim",
         "uf": "Piauí",
-        "valor": 33.8,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santo Antônio de Lisboa",
-        "uf": "Piauí",
-        "valor": 33.6,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "São João do Piauí",
-        "uf": "Piauí",
-        "valor": 33.4,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Sussuapara",
-        "uf": "Piauí",
-        "valor": 33.4,
-        "hora": "08:37"
+        "valor": 35.5,
+        "hora": "09:37"
       },
       {
         "cidade": "Picos",
         "uf": "Piauí",
-        "valor": 33.2,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Redenção do Gurguéia",
-        "uf": "Piauí",
-        "valor": 33,
-        "hora": "08:37"
+        "valor": 35,
+        "hora": "09:37"
       },
       {
         "cidade": "São José do Bonfim",
         "uf": "Paraíba",
-        "valor": 32.9,
-        "hora": "08:37"
+        "valor": 34.8,
+        "hora": "09:37"
       },
       {
         "cidade": "Santana do Matos",
         "uf": "Rio Grande do Norte",
-        "valor": 32.8,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "São Desidério",
-        "uf": "Bahia",
-        "valor": 32.7,
-        "hora": "08:37"
+        "valor": 34.8,
+        "hora": "09:37"
       },
       {
         "cidade": "São Lourenço do Piauí",
         "uf": "Piauí",
-        "valor": 32.7,
-        "hora": "08:37"
+        "valor": 34.7,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Santo Antônio de Lisboa",
+        "uf": "Piauí",
+        "valor": 34.6,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Redenção do Gurguéia",
+        "uf": "Piauí",
+        "valor": 34.5,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "São Desidério",
+        "uf": "Bahia",
+        "valor": 34.5,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Várzea",
+        "uf": "Paraíba",
+        "valor": 34.5,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Sussuapara",
+        "uf": "Piauí",
+        "valor": 34.4,
+        "hora": "09:37"
       }
     ],
     "frias": [
@@ -2006,64 +2006,64 @@
     ],
     "sensacao": [
       {
-        "cidade": "Curuá",
-        "uf": "Pará",
-        "valor": 36.7,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Santana do Matos",
-        "uf": "Rio Grande do Norte",
-        "valor": 36.7,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Terra Santa",
-        "uf": "Pará",
-        "valor": 36.2,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Açu",
-        "uf": "Rio Grande do Norte",
-        "valor": 36.2,
-        "hora": "08:37"
-      },
-      {
         "cidade": "Galinhos",
         "uf": "Rio Grande do Norte",
-        "valor": 36.1,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Santa Quitéria do Maranhão",
-        "uf": "Maranhão",
-        "valor": 36,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Triunfo Potiguar",
-        "uf": "Rio Grande do Norte",
-        "valor": 36,
-        "hora": "08:37"
-      },
-      {
-        "cidade": "Porto",
-        "uf": "Piauí",
-        "valor": 35.9,
-        "hora": "08:37"
+        "valor": 39.1,
+        "hora": "09:37"
       },
       {
         "cidade": "Cabo Frio",
         "uf": "Rio de Janeiro",
-        "valor": 35.8,
-        "hora": "08:37"
+        "valor": 38.9,
+        "hora": "09:37"
       },
       {
-        "cidade": "Santana do Maranhão",
+        "cidade": "Santana do Matos",
+        "uf": "Rio Grande do Norte",
+        "valor": 38.7,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Vargem Grande",
         "uf": "Maranhão",
-        "valor": 35.8,
-        "hora": "08:37"
+        "valor": 38,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Santa Quitéria do Maranhão",
+        "uf": "Maranhão",
+        "valor": 37.8,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Porto",
+        "uf": "Piauí",
+        "valor": 37.8,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Pinheiro",
+        "uf": "Maranhão",
+        "valor": 37.8,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Santa Rita",
+        "uf": "Maranhão",
+        "valor": 37.7,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "São Bento",
+        "uf": "Maranhão",
+        "valor": 37.6,
+        "hora": "09:37"
+      },
+      {
+        "cidade": "Vitória do Mearim",
+        "uf": "Maranhão",
+        "valor": 37.6,
+        "hora": "09:37"
       }
     ]
   }
