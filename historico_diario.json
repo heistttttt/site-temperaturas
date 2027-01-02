@@ -1888,16 +1888,28 @@
         "hora": "00:38"
       },
       {
+        "cidade": "São João do Piauí",
+        "uf": "Piauí",
+        "valor": 31.8,
+        "hora": "07:45"
+      },
+      {
         "cidade": "Conceição do Canindé",
         "uf": "Piauí",
         "valor": 31.4,
         "hora": "00:38"
       },
       {
-        "cidade": "São João do Piauí",
+        "cidade": "Santo Antônio de Lisboa",
         "uf": "Piauí",
-        "valor": 31.3,
-        "hora": "00:38"
+        "valor": 31.4,
+        "hora": "07:45"
+      },
+      {
+        "cidade": "Aroeiras do Itaim",
+        "uf": "Piauí",
+        "valor": 31.4,
+        "hora": "07:45"
       },
       {
         "cidade": "Isaías Coelho",
@@ -1912,6 +1924,12 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Sussuapara",
+        "uf": "Piauí",
+        "valor": 31.1,
+        "hora": "07:45"
+      },
+      {
         "cidade": "Campinas do Piauí",
         "uf": "Piauí",
         "valor": 31,
@@ -1921,24 +1939,6 @@
         "cidade": "Nova Santa Rita",
         "uf": "Piauí",
         "valor": 31,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Simplício Mendes",
-        "uf": "Piauí",
-        "valor": 30.9,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Campo Alegre do Fidalgo",
-        "uf": "Piauí",
-        "valor": 30.8,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Jacobina do Piauí",
-        "uf": "Piauí",
-        "valor": 30.8,
         "hora": "00:38"
       }
     ],
@@ -2012,10 +2012,28 @@
         "hora": "00:38"
       },
       {
+        "cidade": "Terra Santa",
+        "uf": "Pará",
+        "valor": 35.8,
+        "hora": "07:45"
+      },
+      {
         "cidade": "Oriximiná",
         "uf": "Pará",
         "valor": 35.5,
         "hora": "00:38"
+      },
+      {
+        "cidade": "Salvador",
+        "uf": "Bahia",
+        "valor": 35.1,
+        "hora": "07:45"
+      },
+      {
+        "cidade": "Vera Cruz",
+        "uf": "Bahia",
+        "valor": 35.1,
+        "hora": "07:45"
       },
       {
         "cidade": "Monte Alegre",
@@ -2024,46 +2042,28 @@
         "hora": "00:38"
       },
       {
-        "cidade": "Terra Santa",
-        "uf": "Pará",
-        "valor": 34.6,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Palmas",
-        "uf": "Tocantins",
-        "valor": 33.9,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Faro",
-        "uf": "Pará",
-        "valor": 33.6,
-        "hora": "00:38"
-      },
-      {
         "cidade": "Nhamundá",
         "uf": "Amazonas",
-        "valor": 33.6,
-        "hora": "00:38"
+        "valor": 34.7,
+        "hora": "07:45"
       },
       {
-        "cidade": "Óbidos",
-        "uf": "Pará",
-        "valor": 33.6,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Alenquer",
-        "uf": "Pará",
-        "valor": 33.3,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Janduís",
+        "cidade": "Santana do Matos",
         "uf": "Rio Grande do Norte",
-        "valor": 33.3,
-        "hora": "00:38"
+        "valor": 34.6,
+        "hora": "07:45"
+      },
+      {
+        "cidade": "São Gonçalo do Amarante",
+        "uf": "Ceará",
+        "valor": 34.4,
+        "hora": "07:45"
+      },
+      {
+        "cidade": "Tutóia",
+        "uf": "Maranhão",
+        "valor": 34.2,
+        "hora": "07:45"
       }
     ]
   }
