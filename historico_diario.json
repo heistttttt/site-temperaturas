@@ -1946,20 +1946,20 @@
       {
         "cidade": "Bom Jardim da Serra",
         "uf": "Santa Catarina",
-        "valor": 15.4,
-        "hora": "01:36"
+        "valor": 15.3,
+        "hora": "02:38"
+      },
+      {
+        "cidade": "Cambará do Sul",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.6,
+        "hora": "02:38"
       },
       {
         "cidade": "São Joaquim",
         "uf": "Santa Catarina",
         "valor": 15.7,
         "hora": "00:38"
-      },
-      {
-        "cidade": "Cambará do Sul",
-        "uf": "Rio Grande do Sul",
-        "valor": 15.7,
-        "hora": "01:36"
       },
       {
         "cidade": "São José dos Ausentes",
@@ -1972,6 +1972,12 @@
         "uf": "Rio Grande do Sul",
         "valor": 16.1,
         "hora": "01:36"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 16.2,
+        "hora": "02:38"
       },
       {
         "cidade": "Urupema",
@@ -1992,16 +1998,10 @@
         "hora": "01:36"
       },
       {
-        "cidade": "Canela",
+        "cidade": "Chuí",
         "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
-      },
-      {
-        "cidade": "Gramado",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.5,
-        "hora": "00:38"
+        "valor": 16.4,
+        "hora": "02:38"
       }
     ],
     "sensacao": [
