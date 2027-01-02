@@ -1952,8 +1952,8 @@
       {
         "cidade": "Cambará do Sul",
         "uf": "Rio Grande do Sul",
-        "valor": 15.6,
-        "hora": "02:38"
+        "valor": 15.5,
+        "hora": "03:39"
       },
       {
         "cidade": "São Joaquim",
@@ -1964,8 +1964,20 @@
       {
         "cidade": "São José dos Ausentes",
         "uf": "Rio Grande do Sul",
-        "valor": 15.9,
-        "hora": "00:38"
+        "valor": 15.8,
+        "hora": "03:39"
+      },
+      {
+        "cidade": "Campos do Jordão",
+        "uf": "São Paulo",
+        "valor": 15.8,
+        "hora": "03:39"
+      },
+      {
+        "cidade": "Chuí",
+        "uf": "Rio Grande do Sul",
+        "valor": 15.8,
+        "hora": "03:39"
       },
       {
         "cidade": "São Francisco de Paula",
@@ -1974,34 +1986,22 @@
         "hora": "01:36"
       },
       {
-        "cidade": "Campos do Jordão",
-        "uf": "São Paulo",
+        "cidade": "Canguçu",
+        "uf": "Rio Grande do Sul",
+        "valor": 16.1,
+        "hora": "03:39"
+      },
+      {
+        "cidade": "Piratini",
+        "uf": "Rio Grande do Sul",
         "valor": 16.2,
-        "hora": "02:38"
+        "hora": "03:39"
       },
       {
         "cidade": "Urupema",
         "uf": "Santa Catarina",
         "valor": 16.3,
         "hora": "01:36"
-      },
-      {
-        "cidade": "Senador Amaral",
-        "uf": "Minas Gerais",
-        "valor": 16.3,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Aceguá",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.4,
-        "hora": "01:36"
-      },
-      {
-        "cidade": "Chuí",
-        "uf": "Rio Grande do Sul",
-        "valor": 16.4,
-        "hora": "02:38"
       }
     ],
     "sensacao": [
